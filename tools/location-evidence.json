@@ -1,0 +1,2140 @@
+{
+ "discover:tablet:forge#0": {
+  "room": "room_forge",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "59984e1d54ce492476ebdbcfec8a5cae5e0182dd5a36c91e21f2dbaa93eca9b8",
+  "point": [
+   1435.81,
+   1526.37
+  ],
+  "inside": true,
+  "relative": [
+   19.58,
+   25.1
+  ]
+ },
+ "discover:tablet:marrow#0": {
+  "room": "bone_18",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "f82a31430fff62571ea2fea3f8ca66fa97410a90f89ff9353616ed1534558960",
+  "point": [
+   963.54,
+   1326.84
+  ],
+  "inside": true,
+  "relative": [
+   63.16,
+   22.12
+  ]
+ },
+ "discover:tablet:east#0": {
+  "room": "belltown_06",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "f982c4626c31fff0ea54973028488290485896eacc26dd07b74a3985b870a3ca",
+  "point": [
+   1231.65,
+   1234.66
+  ],
+  "inside": true,
+  "relative": [
+   18.65,
+   10.08
+  ]
+ },
+ "discover:tablet:west#0": {
+  "room": "belltown_07",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "166f89da8edc9b6ac0a793cfa0d571f1c396848d63e9c717d8c298264611a223",
+  "point": [
+   1135.84,
+   1238.22
+  ],
+  "inside": true,
+  "relative": [
+   82.23,
+   24.62
+  ]
+ },
+ "discover:tablet:worker#0": {
+  "room": "greymoor_16",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "38f411cc7b519eb3df90f9788853ba6117a14e8ae2c97bef5096c79b83d20731",
+  "point": [
+   1443.84,
+   1216.93
+  ],
+  "inside": true,
+  "relative": [
+   33.26,
+   87.0
+  ]
+ },
+ "discover:tablet:atla#0": {
+  "room": "weave_08",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "cc8d5ffae4d4771274837dd2b6a32ece368913d4e602b32d3d7422f37ecc5a64",
+  "point": [
+   851.29,
+   1543.42
+  ],
+  "inside": true,
+  "relative": [
+   52.48,
+   45.32
+  ]
+ },
+ "discover:tablet:foundations#0": {
+  "room": "bone_01c",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "449c46ed57eb92a6b3aa4478b7f7d9f3fc5fdee770bbdfeb3be2a4540f63fc3a",
+  "point": [
+   889.62,
+   1467.07
+  ],
+  "inside": true,
+  "relative": [
+   93.82,
+   9.21
+  ]
+ },
+ "discover:tablet:harvest#0": {
+  "room": "greymoor_03",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "cd77da64b6603008f90e7d8686ed988b128434391d1d7df23fa83f3819229e42",
+  "point": [
+   1563.51,
+   1077.83
+  ],
+  "inside": true,
+  "relative": [
+   12.91,
+   91.75
+  ]
+ },
+ "discover:tablet:grave#0": {
+  "room": "shellgrave",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "5837452951a2dfdcded82270ca314d677bb62df8dd6e319e130e332e106c09f9",
+  "point": [
+   776.56,
+   1204.72
+  ],
+  "inside": true,
+  "relative": [
+   66.14,
+   24.27
+  ]
+ },
+ "discover:tablet:judgement#0": {
+  "room": "coral_19",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "6cd36982b2d97e615de1e6db286e151ffe736bd22cb8ccb36bc47f274f907d79",
+  "point": [
+   537.45,
+   1128.47
+  ],
+  "inside": true,
+  "relative": [
+   69.99,
+   66.15
+  ]
+ },
+ "discover:tablet:arbiter#0": {
+  "room": "coral_36",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "25efcb816e1a7d72d88e7b25ff5209af8140ac8af0727860d136f5be86b81750",
+  "point": [
+   529.7,
+   911.23
+  ],
+  "inside": true,
+  "relative": [
+   24.39,
+   55.14
+  ]
+ },
+ "discover:tablet:playbill#0": {
+  "room": "library_13",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "472b87dfe56323c36cf7ad51ad2c140c39de8e8dbbd76fb251e8590566efcbc6",
+  "point": [
+   1527.71,
+   693.66
+  ],
+  "inside": true,
+  "relative": [
+   15.78,
+   27.45
+  ]
+ },
+ "discover:tablet:hatred#0": {
+  "room": "shadow_18",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "fa4e42f7a2c257bbd627d81dab766df0e436766718b7ef87643c381faa3d0159",
+  "point": [
+   2071.77,
+   606.07
+  ],
+  "inside": true,
+  "relative": [
+   80.81,
+   80.64
+  ]
+ },
+ "discover:tablet:shells#0": {
+  "room": "shadow_08",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "fe6a60552ecafa912979d4d51ac3925b928432654a7524ddfd49d77a7714c3f4",
+  "point": [
+   2216.32,
+   722.43
+  ],
+  "inside": false,
+  "relative": [
+   38.27,
+   15.4
+  ]
+ },
+ "discover:tablet:fay#0": {
+  "room": "peak_10",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "5069cd3fde1b7900a94fe5d5f9affb3d141d419f303646cb10c0627530f17d3f",
+  "point": [
+   467.85,
+   690.8
+  ],
+  "inside": true,
+  "relative": [
+   18.85,
+   67.92
+  ]
+ },
+ "discover:tablet:first#0": {
+  "room": "slab_10c",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "a152d9b5cd17d5e9020d4255ea6ccb488a7d6338f5da4ed44f8ca2a4192aac85",
+  "point": [
+   842.48,
+   708.96
+  ],
+  "inside": true,
+  "relative": [
+   54.32,
+   19.72
+  ]
+ },
+ "discover:tablet:tubes#0": {
+  "room": "tube_hub",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "555df5253e46ed274ce9bf3302ab382524183c4d133f5229bcae83347c69daad",
+  "point": [
+   1486.29,
+   294.42
+  ],
+  "inside": true,
+  "relative": [
+   87.61,
+   27.48
+  ]
+ },
+ "discover:tablet:failure#0": {
+  "room": "arborium_03",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "52de513f9d6ca0e0047faafa7961eedd90db3cebd15e5767e548c608bc56a9d7",
+  "point": [
+   1610.88,
+   440.82
+  ],
+  "inside": true,
+  "relative": [
+   61.76,
+   89.34
+  ]
+ },
+ "discover:tablet:roots#0": {
+  "room": "shellwood_10",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "d04a9a7cbcb00b40ea27429153fcd40786b9fd803e9551616e1cf5df2f3617ff",
+  "point": [
+   886.37,
+   1139.49
+  ],
+  "inside": true,
+  "relative": [
+   51.07,
+   11.94
+  ]
+ },
+ "discover:tablet:fonts#0": {
+  "room": "clover_18",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "07be2974b76b43be99f326891a3de044e0f1be076e5362dc6378c7dbc8953665",
+  "point": [
+   2565.07,
+   1125.95
+  ],
+  "inside": true,
+  "relative": [
+   58.5,
+   11.69
+  ]
+ },
+ "discover:tablet:station#0": {
+  "room": "bone_east_10",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "15fae96a6969695c4e69f2e289bb4408129b629d9fc4de3e1435fc9bdfec76c1",
+  "point": [
+   1887.03,
+   1386.98
+  ],
+  "inside": true,
+  "relative": [
+   25.28,
+   15.42
+  ]
+ },
+ "discover:tablet:whiteward#0": {
+  "room": "ward_07",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "2b87e34534aabe5d9c253d00af3f9b6796fd39ac243abd564f041ef62ef4f4c6",
+  "point": [
+   1511.4,
+   748.38
+  ],
+  "inside": true,
+  "relative": [
+   93.62,
+   54.1
+  ]
+ },
+ "discover:tablet:silence#0": {
+  "room": "abyss_02b",
+  "feature": "Inscription reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "c6e2764837791ef86965dce56fad4e38eb903efa9108267b33a580b09353b51d",
+  "point": [
+   1333.78,
+   1789.81
+  ],
+  "inside": true,
+  "relative": [
+   65.25,
+   85.55
+  ]
+ },
+ "discover:tablet:confess#0": {
+  "room": "under_08",
+  "feature": "Confession booth",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "f938b641eaefe5215bdc8e7470ae47f9fe176764e0a362bf13dfd3ccbd042a19",
+  "point": [
+   1222.03,
+   861.04
+  ],
+  "inside": true,
+  "relative": [
+   86.79,
+   31.34
+  ]
+ },
+ "discover:tablet:river#0": {
+  "room": "coral_25",
+  "feature": "Coral inscription",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "26bf4002c44a0efe46b7ea2970ab37e80f7890cfebdc7374c9e16de7cc2d1fbf",
+  "point": [
+   265.39,
+   888.68
+  ],
+  "inside": false,
+  "relative": [
+   86.9,
+   88.22
+  ]
+ },
+ "discover:tablet:offering#0": {
+  "room": "mosstown_02",
+  "feature": "Moss plaque",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "db0330ce5e1c9941569527cf209f42af9e4b72ffeada31f75dc366be1dc294ce",
+  "point": [
+   696.95,
+   1342.36
+  ],
+  "inside": true,
+  "relative": [
+   54.3,
+   53.99
+  ]
+ },
+ "discover:tablet:void#0": {
+  "room": "abyss_06",
+  "feature": "Abyss inscription",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "b672497d943ae7a38483a5dcbaffb923ab1317b25ee5aff6568d521affe18b5f",
+  "point": [
+   1159.12,
+   1879.11
+  ],
+  "inside": false,
+  "relative": [
+   65.38,
+   83.06
+  ]
+ },
+ "discover:tablet:verses#0": {
+  "room": "library_13b",
+  "feature": "Desk shared by the Act 2 and Act 3 readings",
+  "kind": "landmark",
+  "source": "Room Atlas",
+  "sha256": "d764512652814a3492694e4144c08d7ac59ebcb184cf86bbae2fa6129a90deb4",
+  "point": [
+   1619.43,
+   675.65
+  ],
+  "inside": true,
+  "relative": [
+   30.01,
+   29.48
+  ]
+ },
+ "discover:tablet:protest#0": {
+  "room": "library_13b",
+  "feature": "Desk shared by the Act 2 and Act 3 readings",
+  "kind": "landmark",
+  "source": "Room Atlas",
+  "sha256": "d764512652814a3492694e4144c08d7ac59ebcb184cf86bbae2fa6129a90deb4",
+  "point": [
+   1619.43,
+   675.65
+  ],
+  "inside": true,
+  "relative": [
+   30.01,
+   29.48
+  ]
+ },
+ "lore:cindril#0": {
+  "room": "bone_east_weavehome",
+  "feature": "Weavenest inscription",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "4ab5a4acf5917f463cebd76a54348f58949ac542d1c08ad20759edb8852985dd",
+  "point": [
+   2340.67,
+   1560.79
+  ],
+  "inside": true,
+  "relative": [
+   28.58,
+   54.54
+  ]
+ },
+ "lore:murglin#0": {
+  "room": "shadow_weavehome",
+  "feature": "Weavenest inscription",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "55ed59909827ac6d58e1ad65c934286391b42811ea62a945bfe3aeeb530a5cf9",
+  "point": [
+   2362.78,
+   970.88
+  ],
+  "inside": true,
+  "relative": [
+   97.2,
+   57.85
+  ]
+ },
+ "discover:needolin:zango#0": {
+  "room": "crawl_10",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "2d0b29e0cfe475f147b08b6989d503424103a1f72081cabd7a6a18df57e66db3",
+  "point": [
+   249.15,
+   1402.7
+  ],
+  "inside": true,
+  "relative": [
+   34.14,
+   24.03
+  ]
+ },
+ "discover:needolin:gurr#0": {
+  "room": "bone_east_18b",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "c45fbf81c7af43e16374fbad0ffa84d27024360c96b651391d741a1e3d39c82d",
+  "point": [
+   2212.79,
+   1422.46
+  ],
+  "inside": true,
+  "relative": [
+   41.4,
+   5.65
+  ]
+ },
+ "discover:needolin:choir#0": {
+  "room": "song_07",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "b0088440a4eb4e44364de959563a29b373e6b87a5f2a2aa823f9707b1f068f24",
+  "point": [
+   1201.72,
+   689.98
+  ],
+  "inside": true,
+  "relative": [
+   57.12,
+   16.58
+  ]
+ },
+ "discover:needolin:kitchen#0": {
+  "room": "song_09b",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "8424223d5d310e2ff01fd2fb50dc219aa5861573721d5ac3f08b7b0c8276a0aa",
+  "point": [
+   1333.21,
+   618.61
+  ],
+  "inside": true,
+  "relative": [
+   90.13,
+   87.18
+  ]
+ },
+ "discover:needolin:cages#0": {
+  "room": "cradle_02b",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "42e54b1482546a7e7327f0387cb6879f4f078ec8fad245ae746bf166db09e9ba",
+  "point": [
+   1278.29,
+   298.1
+  ],
+  "inside": true,
+  "relative": [
+   26.04,
+   9.32
+  ]
+ },
+ "discover:needolin:hang#0": {
+  "room": "shadow_16",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "8bcf8ce6c062a16fa2d8d060914c9b1ae8bb758c8b4dd543d130a63e69689c23",
+  "point": [
+   2075.76,
+   672.53
+  ],
+  "inside": true,
+  "relative": [
+   80.99,
+   64.25
+  ]
+ },
+ "discover:needolin:warden#0": {
+  "room": "shadow_21",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "62c3abcafdf6bd46e8390f37a91ca80a7ceeb476da8b13db726b43d60b44c28a",
+  "point": [
+   2076.61,
+   867.95
+  ],
+  "inside": true,
+  "relative": [
+   92.51,
+   45.58
+  ]
+ },
+ "discover:needolin:wisp#0": {
+  "room": "wisp_05",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "f05b8c66e461b951c7046fa86e88a0c514f18dea6977ffe18d83c468db1efe72",
+  "point": [
+   1328.18,
+   980.43
+  ],
+  "inside": true,
+  "relative": [
+   72.69,
+   82.97
+  ]
+ },
+ "discover:needolin:prison#0": {
+  "room": "slab_12",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "53e97671dfd26f307adbdda8d88804aa995b61f8c33e65fc06d552591ae2293f",
+  "point": [
+   868.73,
+   727.08
+  ],
+  "inside": true,
+  "relative": [
+   86.48,
+   70.55
+  ]
+ },
+ "discover:needolin:loam#0": {
+  "room": "under_03d",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "14575887f03344e423953b4ad3ea9ce254feeb7b7e5621ad8e8923066b0352bf",
+  "point": [
+   1189.79,
+   904.01
+  ],
+  "inside": true,
+  "relative": [
+   63.09,
+   54.83
+  ]
+ },
+ "discover:needolin:styx#0": {
+  "room": "dust_11",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "ad024302ee2df6931eb8030251881a14e48b9b13fe11a1bf112a342e52fa94f5",
+  "point": [
+   2025.96,
+   1041.53
+  ],
+  "inside": true,
+  "relative": [
+   73.91,
+   59.52
+  ]
+ },
+ "discover:needolin:chef#0": {
+  "room": "dust_chef",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "aadff6a8691ff0d2992c23c53efb6a29947b890a1d9317cea18ce532cdff2da1",
+  "point": [
+   1878.39,
+   1013.21
+  ],
+  "inside": true,
+  "relative": [
+   32.97,
+   78.38
+  ]
+ },
+ "discover:needolin:desk#0": {
+  "room": "aqueduct_07",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "887f738105656be273216e3ee89e4f2d0a60372116d48061ca070dca67faee2d",
+  "point": [
+   1982.79,
+   525.99
+  ],
+  "inside": true,
+  "relative": [
+   60.27,
+   71.33
+  ]
+ },
+ "discover:needolin:worm#0": {
+  "room": "crawl_01",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "432f5a0a86f61d330d6abe308472d8921ae0ce5f3e21cde338390b56432cd5a2",
+  "point": [
+   493.62,
+   1283.53
+  ],
+  "inside": true,
+  "relative": [
+   36.11,
+   65.57
+  ]
+ },
+ "discover:needolin:threshold#0": {
+  "room": "clover_01",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "d4222a48badace6e03d52ea017bfe299ea4b29ca6d98077f553c84ffec7a51c9",
+  "point": [
+   2241.76,
+   1166.61
+  ],
+  "inside": true,
+  "relative": [
+   68.13,
+   37.09
+  ]
+ },
+ "discover:needolin:crank#0": {
+  "room": "library_12b",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "4959fe8cd6545b037ffb7ca0184eddbbf4370f9156c0651c695e7d551a2f2be9",
+  "point": [
+   1800.24,
+   785.56
+  ],
+  "inside": true,
+  "relative": [
+   95.29,
+   35.28
+  ]
+ },
+ "discover:needolin:steps#0": {
+  "room": "coral_19",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "6cd36982b2d97e615de1e6db286e151ffe736bd22cb8ccb36bc47f274f907d79",
+  "point": [
+   506.51,
+   1122.89
+  ],
+  "inside": false,
+  "relative": [
+   60.51,
+   80.17
+  ]
+ },
+ "discover:needolin:pilgrim#0": {
+  "room": "greymoor_21",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "4a63b206e799e9f35f0505ecf7af6ec3db83cd9fb9c949d1f918cc44f58f9435",
+  "point": [
+   1754.17,
+   1186.29
+  ],
+  "inside": true,
+  "relative": [
+   89.01,
+   36.12
+  ]
+ },
+ "discover:needolin:sister#0": {
+  "room": "aqueduct_06",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "0ec3516f717bf7648a99aeeaf8c400d78e756fda60ad39e15ca9d8df8834151b",
+  "point": [
+   2163.59,
+   540.55
+  ],
+  "inside": true,
+  "relative": [
+   83.49,
+   7.55
+  ]
+ },
+ "discover:needolin:white#0": {
+  "room": "ward_05",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "0356bb705d7b8ae45747896d2d13fa98e39fad6c0b9b74e5209712b5804b3ba2",
+  "point": [
+   1390.99,
+   737.23
+  ],
+  "inside": true,
+  "relative": [
+   58.59,
+   23.91
+  ]
+ },
+ "discover:needolin:organ#0": {
+  "room": "organ_01",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "f7fe1fa05646d90fafd1ca54289b6a57918fdb7a5ad55ff167a39e4e0a42a09f",
+  "relative": [
+   36.74,
+   23.17
+  ]
+ },
+ "discover:needolin:khann#0": {
+  "room": "coral_tower_01",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "b43721b309b05628d4b5be0931ae6abd480a3617d8c7f06112ccc19cb6100262",
+  "relative": [
+   58.27,
+   35.0
+  ]
+ },
+ "discover:needolin:architect#0": {
+  "room": "under_20",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "7495747e095e060fc04b1b92218b0a58a94d89a047fb87ceabb78b9a3f913b65",
+  "relative": [
+   89.04,
+   54.5
+  ]
+ },
+ "discover:needolin:palace#0": {
+  "room": "clover_10",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "102a6b412bd18741d3d17b71df4814fc6aa5946c8d8fcdd90fb251d0172e239f",
+  "relative": [
+   63.68,
+   68.57
+  ]
+ },
+ "discover:needolin:seed#0": {
+  "room": "shellwood_11b",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "2c3187a6839a592b6f360ff03f6cb6651a32e4a04d2fe3c923d961f7700082a2",
+  "relative": [
+   16.79,
+   87.84
+  ]
+ },
+ "lore:diet#0": {
+  "room": "halfway_01",
+  "feature": "Indoor reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "5ae58d5293967278abff7c235f085d09d79b95c2022a12722bbd5590c49f706e",
+  "relative": [
+   42.14,
+   65.81
+  ]
+ },
+ "discover:tablet:princes#0": {
+  "room": "clover_10",
+  "feature": "Indoor reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "102a6b412bd18741d3d17b71df4814fc6aa5946c8d8fcdd90fb251d0172e239f",
+  "relative": [
+   41.18,
+   15.48
+  ]
+ },
+ "discover:tablet:seed#0": {
+  "room": "shellwood_11b",
+  "feature": "Indoor reading zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "2c3187a6839a592b6f360ff03f6cb6651a32e4a04d2fe3c923d961f7700082a2",
+  "relative": [
+   49.22,
+   87.67
+  ]
+ },
+ "misc:bed#0": {
+  "room": "belltown_room_spare",
+  "feature": "Bellhome bed interaction",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "bf56fed277fd5e55f321014ea414b7a5e83a898ab801249353aebabe3519a2e6",
+  "relative": [
+   50.45,
+   26.27
+  ]
+ },
+ "misc:spa#0": {
+  "room": "belltown_room_spare",
+  "feature": "Bellhome spa interaction",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "bf56fed277fd5e55f321014ea414b7a5e83a898ab801249353aebabe3519a2e6",
+  "relative": [
+   40.31,
+   46.78
+  ]
+ },
+ "misc:display#0": {
+  "room": "belltown_room_spare",
+  "feature": "Bellhome display interaction",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "bf56fed277fd5e55f321014ea414b7a5e83a898ab801249353aebabe3519a2e6",
+  "relative": [
+   42.76,
+   31.85
+  ]
+ },
+ "misc:gramophone#0": {
+  "room": "belltown_room_spare",
+  "feature": "Bellhome gramophone interaction",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "bf56fed277fd5e55f321014ea414b7a5e83a898ab801249353aebabe3519a2e6",
+  "relative": [
+   60.16,
+   40.13
+  ]
+ },
+ "discover:miscellaneous:palace#0": {
+  "room": "clover_04b",
+  "feature": "Seated Green Prince",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "2de662b7ca2a3e12282468fa3bdb235f417174a1849477c71237cba856b813d8",
+  "point": [
+   2391.7,
+   1060.6
+  ],
+  "inside": true,
+  "relative": [
+   63.27,
+   64.82
+  ]
+ },
+ "discover:miscellaneous:silk-east#0": {
+  "room": "song_29",
+  "feature": "Silk ration dispenser",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "374dc3bb118fabd2025a9776ecdae54aacfd7b761aa1690192411446804bf420",
+  "point": [
+   1457.39,
+   557.85
+  ],
+  "inside": true,
+  "relative": [
+   58.51,
+   35.1
+  ]
+ },
+ "discover:miscellaneous:silk#0": {
+  "room": "song_28",
+  "feature": "Centre of the row of ration machines",
+  "kind": "landmark",
+  "source": "Room Atlas",
+  "sha256": "e5111877dcc031aa26b52c43f5eb0e78c75f802db747c6b9e7e3fef4f0db16f0",
+  "point": [
+   1059.77,
+   618.12
+  ],
+  "inside": true,
+  "relative": [
+   45.15,
+   35.33
+  ]
+ },
+ "discover:miscellaneous:statue-west#0": {
+  "room": "clover_02c",
+  "feature": "Orb trail statue",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "0f33759b124348376b385a7469ba59aa3bca83e6fb2562defaf0cd96bac3b3f2",
+  "point": [
+   2388.7,
+   1157.39
+  ],
+  "inside": false,
+  "relative": [
+   61.43,
+   24.4
+  ]
+ },
+ "discover:miscellaneous:statue#0": {
+  "room": "clover_21",
+  "feature": "Orb trail statue",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "5811b6c805f45739beb0f3f7f6c6930332d700c3d9fbb7c97952e6675dfaf044",
+  "point": [
+   2147.59,
+   1114.93
+  ],
+  "inside": true,
+  "relative": [
+   11.88,
+   62.81
+  ]
+ },
+ "discover:miscellaneous:statue-four#0": {
+  "room": "clover_03",
+  "feature": "Orb trail statue",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "842e88c6237a2054638b9527cb27cffbe6e47d88916fa9fa2ae47336ede539c0",
+  "point": [
+   2461.06,
+   1048.14
+  ],
+  "inside": true,
+  "relative": [
+   43.42,
+   96.1
+  ]
+ },
+ "discover:miscellaneous:statue-two#0": {
+  "room": "clover_16",
+  "feature": "Orb trail statue",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "db8b19402ea78232a551df00088a658c800f8a1e59fa7494fcf9beaf00143f33",
+  "point": [
+   2164.07,
+   1074.69
+  ],
+  "inside": false,
+  "relative": [
+   6.43,
+   55.26
+  ]
+ },
+ "discover:miscellaneous:flower#0": {
+  "room": "clover_06",
+  "feature": "Orb trail flower",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "dd4377ea15b971a44fdfc0e4a505d5a844fd7c95185283416b0d4e0cf5f65c12",
+  "point": [
+   2172.42,
+   1027.14
+  ],
+  "inside": true,
+  "relative": [
+   7.23,
+   63.73
+  ]
+ },
+ "discover:miscellaneous:flower-two#0": {
+  "room": "clover_16",
+  "feature": "Orb trail flower",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "db8b19402ea78232a551df00088a658c800f8a1e59fa7494fcf9beaf00143f33",
+  "point": [
+   2253.33,
+   1060.92
+  ],
+  "inside": true,
+  "relative": [
+   87.65,
+   72.86
+  ]
+ },
+ "discover:miscellaneous:cocoon#0": {
+  "room": "clover_11",
+  "feature": "First collectible in this trail",
+  "kind": "landmark",
+  "source": "Room Atlas",
+  "sha256": "1cb517148de96300363b1b9b8dc8323629aed44097040e104079e672e49be057",
+  "point": [
+   2339.58,
+   1079.38
+  ],
+  "inside": true,
+  "relative": [
+   36.16,
+   48.1
+  ]
+ },
+ "task:94#0": {
+  "room": "aqueduct_05",
+  "feature": "Vassal resting site",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "b1b76f158957ca933f7ff11f21e903deeeb465fb313a45cebc70e5a9c5105edf",
+  "point": [
+   2439.53,
+   556.28
+  ],
+  "inside": true,
+  "relative": [
+   83.08,
+   32.72
+  ]
+ },
+ "task:95#0": {
+  "room": "aspid_01",
+  "feature": "Vassal resting site",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "ed5661245906db7853eba9be22109d3c3f43cbd857239bf5a87824e8af8cddb9",
+  "point": [
+   617.35,
+   1199.0
+  ],
+  "inside": true,
+  "relative": [
+   84.96,
+   89.7
+  ]
+ },
+ "task:96#0": {
+  "room": "bone_east_14",
+  "feature": "Vassal resting site",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "59bf954fbb80d812c67a0bfecf179be377ebc9ed7464f3c50aa6968a821e7c23",
+  "point": [
+   2148.97,
+   1493.42
+  ],
+  "inside": true,
+  "relative": [
+   79.59,
+   84.76
+  ]
+ },
+ "task:97#0": {
+  "room": "coral_28",
+  "feature": "Vassal resting site",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "d40b0d6b32dc54ceb2f729f08872fdd8e8018c2a7aa9dce30ae2a76696833f2b",
+  "point": [
+   262.54,
+   740.15
+  ],
+  "inside": true,
+  "relative": [
+   19.41,
+   17.59
+  ]
+ },
+ "task:99#0": {
+  "room": "hang_08",
+  "feature": "Vassal resting site",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "c594c5dd2774b95ebc8d7c613d0e8a4463f2ffddd68dac25b8af4bdef4ef1c87",
+  "point": [
+   1276.27,
+   354.66
+  ],
+  "inside": true,
+  "relative": [
+   42.37,
+   78.7
+  ]
+ },
+ "task:101#0": {
+  "room": "shellwood_26",
+  "feature": "Vassal resting site",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "683478eb5fa37db79b9e17fdd8f63d022940d15181ac2220d43987b870f4a1c4",
+  "point": [
+   1015.84,
+   1083.22
+  ],
+  "inside": true,
+  "relative": [
+   89.27,
+   43.74
+  ]
+ },
+ "discover:miscellaneous:trap#0": {
+  "room": "shadow_15",
+  "feature": "Bench",
+  "kind": "point",
+  "source": "Room Atlas + Calculator",
+  "sha256": "0e922e544c006b753e89f1328446d888dc8b9988464246e43d99041d9b7a404a",
+  "point": [
+   1923.88,
+   656.2
+  ],
+  "inside": true,
+  "relative": [
+   25.91,
+   69.56
+  ]
+ },
+ "discover:easter-egg:widow#0": {
+  "room": "belltown",
+  "feature": "Bench",
+  "kind": "point",
+  "source": "Room Atlas + Calculator",
+  "sha256": "09975e51442ddd0390c3e08739b4ef6869b78a2ed84099c44d4993acf2c3979f",
+  "point": [
+   1185.22,
+   1239.01
+  ],
+  "inside": true,
+  "relative": [
+   63.22,
+   8.41
+  ]
+ },
+ "discover:miscellaneous:cage#0": {
+  "room": "slab_03",
+  "feature": "Arrival point inside the cage",
+  "kind": "point",
+  "source": "Room Atlas + Calculator",
+  "sha256": "9bc98303a4ff0bc20f8ac79aa48a4dac2ed1c51a8f57b1a52994d1a5da223e8d",
+  "point": [
+   779.66,
+   511.78
+  ],
+  "inside": true,
+  "relative": [
+   49.66,
+   95.79
+  ]
+ },
+ "extra:52#0": {
+  "room": "bone_east_10_church",
+  "feature": "Rhinogrund spawn",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   1968.57,
+   1385.66
+  ],
+  "inside": true,
+  "relative": [
+   69.66,
+   36.57
+  ]
+ },
+ "extra:59#0": {
+  "room": "greymoor_17",
+  "feature": "Fossil mimic",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   1975.94,
+   1086.02
+  ],
+  "inside": false,
+  "relative": [
+   24.88,
+   58.95
+  ]
+ },
+ "extra:62#0": {
+  "room": "coral_38",
+  "feature": "Fossil mimic",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   735.73,
+   837.97
+  ],
+  "inside": false,
+  "relative": [
+   48.46,
+   50.04
+  ]
+ },
+ "extra:858#0": {
+  "room": "clover_18",
+  "feature": "Pressure plate",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   2565.13,
+   1127.63
+  ],
+  "inside": true,
+  "relative": [
+   58.54,
+   9.01
+  ]
+ },
+ "extra:859#0": {
+  "room": "clover_18",
+  "feature": "Pressure plate",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   2621.13,
+   1127.63
+  ],
+  "inside": false,
+  "relative": [
+   95.24,
+   9.01
+  ]
+ },
+ "extra:860#0": {
+  "room": "clover_18",
+  "feature": "Pressure plate",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   2525.31,
+   1082.03
+  ],
+  "inside": true,
+  "relative": [
+   32.44,
+   81.51
+  ]
+ },
+ "extra:861#0": {
+  "room": "clover_18",
+  "feature": "Pressure plate",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   2589.75,
+   1097.75
+  ],
+  "inside": true,
+  "relative": [
+   74.67,
+   56.51
+  ]
+ },
+ "extra:886#0": {
+  "room": "library_07",
+  "feature": "Sliding gate ring",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   1837.94,
+   629.51
+  ],
+  "inside": true,
+  "relative": [
+   52.97,
+   76.58
+  ]
+ },
+ "extra:970#0": {
+  "room": "hang_06b",
+  "feature": "Map vending machine",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   1328.42,
+   518.44
+  ],
+  "inside": true,
+  "relative": [
+   82.26,
+   13.95
+  ]
+ },
+ "extra:971#0": {
+  "room": "song_19_entrance",
+  "feature": "Map vending machine",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   919.08,
+   892.96
+  ],
+  "inside": true,
+  "relative": [
+   53.47,
+   6.43
+  ]
+ },
+ "extra:972#0": {
+  "room": "bellway_city",
+  "feature": "Map vending machine",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   1592.18,
+   732.6
+  ],
+  "inside": true,
+  "relative": [
+   91.6,
+   27.89
+  ]
+ },
+ "extra:972#1": {
+  "room": "song_01b",
+  "feature": "Map vending machine",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   1062.38,
+   728.2
+  ],
+  "inside": true,
+  "relative": [
+   82.84,
+   15.05
+  ]
+ },
+ "extra:974#0": {
+  "room": "ward_01",
+  "feature": "Map vending machine",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   1306.73,
+   784.23
+  ],
+  "inside": true,
+  "relative": [
+   72.68,
+   18.0
+  ]
+ },
+ "extra:976#0": {
+  "room": "library_04",
+  "feature": "Map vending machine",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   1667.08,
+   571.73
+  ],
+  "inside": true,
+  "relative": [
+   15.33,
+   93.56
+  ]
+ },
+ "extra:979#0": {
+  "room": "arborium_11",
+  "feature": "Map vending machine",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   1630.13,
+   507.22
+  ],
+  "inside": true,
+  "relative": [
+   6.01,
+   18.3
+  ]
+ },
+ "extra:977#0": {
+  "room": "cradle_02",
+  "feature": "Map vending machine",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   1316.5,
+   239.85
+  ],
+  "inside": true,
+  "relative": [
+   66.77,
+   61.06
+  ]
+ },
+ "extra:852#0": {
+  "room": "bay_fort_14",
+  "feature": "Passage mechanism",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   3408.81,
+   715.8
+  ],
+  "inside": true,
+  "relative": [
+   60.1,
+   71.26
+  ]
+ },
+ "extra:926#0": {
+  "room": "bay_04",
+  "feature": "Passage mechanism",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   2042.99,
+   849.22
+  ],
+  "inside": false,
+  "relative": [
+   1.8,
+   46.04
+  ]
+ },
+ "extra:929#0": {
+  "room": "bay_mansion_interior",
+  "feature": "Passage mechanism",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   2848.95,
+   1457.18
+  ],
+  "inside": false,
+  "relative": [
+   80.4,
+   64.33
+  ]
+ },
+ "extra:1467#0": {
+  "room": "bay_cave_sub",
+  "feature": "Passage mechanism",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   2878.52,
+   1827.65
+  ],
+  "inside": true,
+  "relative": [
+   2.31,
+   28.69
+  ]
+ },
+ "extra:1468#0": {
+  "room": "bay_fort_01",
+  "feature": "Passage mechanism",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   3266.0,
+   881.72
+  ],
+  "inside": true,
+  "relative": [
+   99.5,
+   23.24
+  ]
+ },
+ "extra:1471#0": {
+  "room": "bay_fort_11",
+  "feature": "Passage mechanism",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   3340.02,
+   811.08
+  ],
+  "inside": true,
+  "relative": [
+   4.23,
+   18.2
+  ]
+ },
+ "extra:1472#0": {
+  "room": "bay_fort_13",
+  "feature": "Passage mechanism",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   3427.2,
+   699.13
+  ],
+  "inside": true,
+  "relative": [
+   97.84,
+   32.08
+  ]
+ },
+ "extra:1042#0": {
+  "room": "bay_island_basement_03",
+  "feature": "Submersible lever",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   3168.76,
+   479.35
+  ],
+  "inside": true,
+  "relative": [
+   17.76,
+   13.24
+  ]
+ },
+ "extra:722#0": {
+  "room": "song_19_entrance",
+  "feature": "Passage mechanism",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   937.08,
+   843.44
+  ],
+  "inside": true,
+  "relative": [
+   85.77,
+   61.88
+  ]
+ },
+ "extra:504#0": {
+  "room": "belltown_basement_03",
+  "feature": "Passage mechanism",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   1175.98,
+   1322.7
+  ],
+  "inside": true,
+  "relative": [
+   56.94,
+   45.45
+  ]
+ },
+ "extra:505#0": {
+  "room": "belltown_basement_03",
+  "feature": "Passage mechanism",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   1196.12,
+   1306.92
+  ],
+  "inside": true,
+  "relative": [
+   74.35,
+   58.99
+  ]
+ },
+ "extra:506#0": {
+  "room": "belltown_basement_03",
+  "feature": "Passage mechanism",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   1194.34,
+   1345.78
+  ],
+  "inside": true,
+  "relative": [
+   72.81,
+   25.66
+  ]
+ },
+ "extra:507#0": {
+  "room": "belltown_basement_03",
+  "feature": "Passage mechanism",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   1161.49,
+   1355.94
+  ],
+  "inside": false,
+  "relative": [
+   44.41,
+   16.95
+  ]
+ },
+ "extra:1456#0": {
+  "room": "bay_cave_05",
+  "feature": "Passage mechanism",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   2897.7,
+   1750.29
+  ],
+  "inside": true,
+  "relative": [
+   3.0,
+   71.06
+  ]
+ },
+ "tools:curveclaw#1": {
+  "room": "ant_21",
+  "feature": "Alternate pickup",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   1555.66,
+   1283.7
+  ],
+  "inside": true,
+  "relative": [
+   32.45,
+   86.44
+  ]
+ },
+ "tools:weighted-belt#1": {
+  "room": "bone_east_07",
+  "feature": "Alternate pickup",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   1840.1,
+   1445.0
+  ],
+  "inside": true,
+  "relative": [
+   33.75,
+   58.59
+  ]
+ },
+ "piece:44#1": {
+  "room": "bone_10",
+  "feature": "Alternate pickup",
+  "kind": "match",
+  "source": "Calculator",
+  "point": [
+   959.16,
+   1428.49
+  ],
+  "inside": true,
+  "relative": [
+   16.36,
+   23.55
+  ]
+ },
+ "route:bay_01#0": {
+  "room": "bay_01",
+  "feature": "Boatbug ferry",
+  "kind": "point",
+  "source": "Calculator",
+  "point": [
+   2421.64,
+   900.66
+  ],
+  "inside": true,
+  "relative": [
+   55.62,
+   9.15
+  ]
+ },
+ "route:bay_fort_01#0": {
+  "room": "bay_fort_01",
+  "feature": "Boatbug ferry",
+  "kind": "point",
+  "source": "Calculator",
+  "point": [
+   3206.97,
+   885.77
+  ],
+  "inside": true,
+  "relative": [
+   82.11,
+   14.75
+  ]
+ },
+ "route:bay_island#0": {
+  "room": "bay_island",
+  "feature": "Boatbug ferry",
+  "kind": "point",
+  "source": "Calculator",
+  "point": [
+   3283.48,
+   275.01
+  ],
+  "inside": true,
+  "relative": [
+   31.51,
+   4.1
+  ]
+ },
+ "route:bay_island_clam#0": {
+  "room": "bay_island_clam",
+  "feature": "Boatbug ferry",
+  "kind": "point",
+  "source": "Calculator",
+  "point": [
+   2828.21,
+   1042.28
+  ],
+  "inside": true,
+  "relative": [
+   47.53,
+   3.24
+  ]
+ },
+ "route:bay_island_pillars#0": {
+  "room": "bay_island_pillars",
+  "feature": "Boatbug ferry",
+  "kind": "point",
+  "source": "Calculator",
+  "point": [
+   2861.48,
+   306.29
+  ],
+  "inside": true,
+  "relative": [
+   23.21,
+   3.96
+  ]
+ },
+ "route:bay_island_tavern#0": {
+  "room": "bay_island_tavern",
+  "feature": "Boatbug ferry",
+  "kind": "point",
+  "source": "Calculator",
+  "point": [
+   2853.84,
+   518.61
+  ],
+  "inside": true,
+  "relative": [
+   40.75,
+   5.41
+  ]
+ },
+ "route:bay_island_test#0": {
+  "room": "bay_island_test",
+  "feature": "Boatbug ferry",
+  "kind": "point",
+  "source": "Calculator",
+  "point": [
+   2699.44,
+   1229.03
+  ],
+  "inside": true,
+  "relative": [
+   24.14,
+   5.41
+  ]
+ },
+ "route:bay_island_twins#0": {
+  "room": "bay_island_twins",
+  "feature": "Boatbug ferry",
+  "kind": "point",
+  "source": "Calculator",
+  "point": [
+   2804.41,
+   747.01
+  ],
+  "inside": true,
+  "relative": [
+   23.24,
+   5.79
+  ]
+ },
+ "route:bay_mansion#0": {
+  "room": "bay_mansion",
+  "feature": "Boatbug ferry",
+  "kind": "point",
+  "source": "Calculator",
+  "point": [
+   2803.89,
+   1482.87
+  ],
+  "inside": true,
+  "relative": [
+   50.29,
+   5.41
+  ]
+ },
+ "platform:tall#0": {
+  "room": "library_05",
+  "feature": "Sliding platform stop 1",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "d2ebc4b82aa8779c34c899f5c8c00c4cb538fc179aaed9a2f466defb1f2f5877",
+  "point": [
+   1732.42,
+   668.2
+  ],
+  "inside": true,
+  "relative": [
+   52.1,
+   53.62
+  ]
+ },
+ "platform:tall#1": {
+  "room": "library_05",
+  "feature": "Sliding platform stop 2",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "d2ebc4b82aa8779c34c899f5c8c00c4cb538fc179aaed9a2f466defb1f2f5877",
+  "point": [
+   1732.42,
+   652.88
+  ],
+  "inside": true,
+  "relative": [
+   52.1,
+   77.8
+  ]
+ },
+ "platform:upper#0": {
+  "room": "library_06",
+  "feature": "Sliding platform stop 1",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "d2e18e7617feea075d3708e0a4777748554bc88cb14448ceb63963aabd89a39b",
+  "point": [
+   1766.59,
+   667.33
+  ],
+  "inside": true,
+  "relative": [
+   32.41,
+   59.16
+  ]
+ },
+ "platform:upper#1": {
+  "room": "library_06",
+  "feature": "Sliding platform stop 2",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "d2e18e7617feea075d3708e0a4777748554bc88cb14448ceb63963aabd89a39b",
+  "point": [
+   1766.59,
+   657.93
+  ],
+  "inside": true,
+  "relative": [
+   32.41,
+   75.34
+  ]
+ },
+ "platform:upper#2": {
+  "room": "library_06",
+  "feature": "Sliding platform stop 3",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "d2e18e7617feea075d3708e0a4777748554bc88cb14448ceb63963aabd89a39b",
+  "point": [
+   1785.17,
+   658.25
+  ],
+  "inside": true,
+  "relative": [
+   68.27,
+   74.78
+  ]
+ },
+ "platform:middle#0": {
+  "room": "library_06",
+  "feature": "Sliding platform stop 1",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "d2e18e7617feea075d3708e0a4777748554bc88cb14448ceb63963aabd89a39b",
+  "point": [
+   1763.48,
+   686.22
+  ],
+  "inside": true,
+  "relative": [
+   26.41,
+   26.65
+  ]
+ },
+ "platform:middle#1": {
+  "room": "library_06",
+  "feature": "Sliding platform stop 2",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "d2e18e7617feea075d3708e0a4777748554bc88cb14448ceb63963aabd89a39b",
+  "point": [
+   1786.55,
+   686.22
+  ],
+  "inside": true,
+  "relative": [
+   70.95,
+   26.65
+  ]
+ },
+ "platform:middle#2": {
+  "room": "library_06",
+  "feature": "Sliding platform stop 3",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "d2e18e7617feea075d3708e0a4777748554bc88cb14448ceb63963aabd89a39b",
+  "point": [
+   1786.55,
+   660.23
+  ],
+  "inside": true,
+  "relative": [
+   70.95,
+   71.37
+  ]
+ },
+ "platform:lower#0": {
+  "room": "library_06",
+  "feature": "Sliding platform stop 1",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "d2e18e7617feea075d3708e0a4777748554bc88cb14448ceb63963aabd89a39b",
+  "point": [
+   1764.03,
+   696.05
+  ],
+  "inside": true,
+  "relative": [
+   27.47,
+   9.72
+  ]
+ },
+ "platform:lower#1": {
+  "room": "library_06",
+  "feature": "Sliding platform stop 2",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "d2e18e7617feea075d3708e0a4777748554bc88cb14448ceb63963aabd89a39b",
+  "point": [
+   1786.87,
+   696.05
+  ],
+  "inside": true,
+  "relative": [
+   71.56,
+   9.72
+  ]
+ },
+ "platform:lower#2": {
+  "room": "library_06",
+  "feature": "Sliding platform stop 3",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "d2e18e7617feea075d3708e0a4777748554bc88cb14448ceb63963aabd89a39b",
+  "point": [
+   1782.61,
+   686.98
+  ],
+  "inside": true,
+  "relative": [
+   63.33,
+   25.33
+  ]
+ },
+ "other:gate#0": {
+  "room": "greymoor_15b",
+  "feature": "Verdania gate",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "c2968f1c8be30ee9d587349fcd8061cd6fd45bf7e0a22be6b5a202898220f206",
+  "point": [
+   2130.33,
+   1166.69
+  ],
+  "inside": true,
+  "relative": [
+   94.91,
+   19.58
+  ]
+ },
+ "other:palace#0": {
+  "room": "clover_04b",
+  "feature": "Palace entrance",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "2de662b7ca2a3e12282468fa3bdb235f417174a1849477c71237cba856b813d8",
+  "point": [
+   2384.05,
+   1050.29
+  ],
+  "inside": true,
+  "relative": [
+   58.42,
+   80.73
+  ]
+ },
+ "other:magnetite#0": {
+  "room": "peak_05e",
+  "feature": "Mineral inspection point",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "1e8e02b83c3d1017482cd1ab99ec2628dff6365167bd21518efe13b2e7631e23",
+  "point": [
+   449.06,
+   512.21
+  ],
+  "inside": true,
+  "relative": [
+   17.47,
+   77.33
+  ]
+ },
+ "other:flint#0": {
+  "room": "dock_02",
+  "feature": "Mineral inspection point",
+  "kind": "point",
+  "source": "Room Atlas",
+  "sha256": "06aa4f218903bd05360da6bdd9451f6b3cd49e72a83295604f1aff9694b5766a",
+  "point": [
+   1545.74,
+   1584.67
+  ],
+  "inside": false,
+  "relative": [
+   21.08,
+   8.33
+  ]
+ },
+ "other:cogs#0": {
+  "room": "cog_09",
+  "feature": "Cog puzzle assembly",
+  "kind": "landmark",
+  "source": "Room Atlas",
+  "sha256": "60c1ece9746e4b9670f9a3c608f060f6a0d6fa38c05d6467a9f1f5f8903fd823",
+  "point": [
+   1368.59,
+   352.55
+  ],
+  "inside": true,
+  "relative": [
+   41.47,
+   58.65
+  ]
+ }
+}

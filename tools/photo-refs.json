@@ -1,0 +1,2041 @@
+{
+ "P007": {
+  "id": "extra:dc27353f899bbc5787",
+  "index": 0,
+  "previous": [
+   2172.09,
+   653.0
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154016",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     562,
+     143
+    ],
+    "point": [
+     2191.0,
+     663.6
+    ]
+   }
+  ]
+ },
+ "P008": {
+  "id": "discover:tablet:shells",
+  "index": 0,
+  "previous": [
+   2214.5,
+   722.5
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154016",
+    "symbol": "Lore",
+    "pixel": [
+     612,
+     255
+    ],
+    "point": [
+     2217.2,
+     722.4
+    ]
+   }
+  ]
+ },
+ "P009": {
+  "id": "discover:reveal:shadow_18",
+  "index": 0,
+  "previous": [
+   2056.14,
+   604.28
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154016",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     350,
+     49
+    ],
+    "point": [
+     2079.7,
+     614.2
+    ]
+   }
+  ]
+ },
+ "P012": {
+  "id": "extra:b88f2f833737f7d45d",
+  "index": 0,
+  "previous": [
+   718.65,
+   877.2
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154044",
+    "symbol": "Breakable surface",
+    "pixel": [
+     1393,
+     79
+    ],
+    "point": [
+     735.2,
+     872.3
+    ]
+   }
+  ]
+ },
+ "P013": {
+  "id": "extra:380148a935bedeb546",
+  "index": 0,
+  "previous": [
+   532.25,
+   913.25
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154044",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     888,
+     241
+    ],
+    "point": [
+     553.0,
+     930.7
+    ]
+   }
+  ]
+ },
+ "P014": {
+  "id": "discover:needolin:steps",
+  "index": 0,
+  "previous": [
+   512.5,
+   1123.5
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154044",
+    "symbol": "Lore",
+    "pixel": [
+     770,
+     785
+    ],
+    "point": [
+     510.5,
+     1126.9
+    ]
+   }
+  ]
+ },
+ "P022": {
+  "id": "extra:f5118a3bc82539f832",
+  "index": 0,
+  "previous": [
+   1256.38,
+   574.81
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154129",
+    "symbol": "Breakable surface",
+    "pixel": [
+     160,
+     350
+    ],
+    "point": [
+     1250.7,
+     604.4
+    ]
+   }
+  ]
+ },
+ "P023": {
+  "id": "discover:miscellaneous:silk",
+  "index": 0,
+  "previous": [
+   1059.77,
+   618.12
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154138",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     115,
+     75
+    ],
+    "point": [
+     1059.5,
+     617.7
+    ]
+   }
+  ]
+ },
+ "P024": {
+  "id": "extra:28d4c2819e02f8f41b",
+  "index": 0,
+  "previous": [
+   2869.18,
+   1018.6
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154159",
+    "symbol": "Breakable surface",
+    "pixel": [
+     422,
+     616
+    ],
+    "point": [
+     2876.9,
+     1021.1
+    ]
+   }
+  ]
+ },
+ "P025": {
+  "id": "extra:650402785ebc0be57b",
+  "index": 0,
+  "previous": [
+   1423.12,
+   660.21
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154218",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     351,
+     463
+    ],
+    "point": [
+     1423.4,
+     638.2
+    ]
+   }
+  ]
+ },
+ "P026": {
+  "id": "discover:other:cogs",
+  "index": 0,
+  "previous": [
+   1368.59,
+   352.55
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "154253",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     170,
+     173
+    ],
+    "point": [
+     1371.8,
+     353.3
+    ]
+   },
+   {
+    "time": "154253",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     254,
+     264
+    ],
+    "point": [
+     1395.2,
+     378.7
+    ]
+   }
+  ]
+ },
+ "P027": {
+  "id": "lore:birth",
+  "index": 0,
+  "previous": [
+   287.0,
+   742.28
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154308",
+    "symbol": "Lore",
+    "pixel": [
+     258,
+     331
+    ],
+    "point": [
+     282.0,
+     733.0
+    ]
+   },
+   {
+    "time": "154308",
+    "symbol": "Lore",
+    "pixel": [
+     298,
+     331
+    ],
+    "point": [
+     289.6,
+     733.0
+    ]
+   }
+  ]
+ },
+ "P028": {
+  "id": "discover:needolin:khann",
+  "index": 0,
+  "previous": [
+   287.0,
+   742.28
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154308",
+    "symbol": "Lore",
+    "pixel": [
+     258,
+     331
+    ],
+    "point": [
+     282.0,
+     733.0
+    ]
+   },
+   {
+    "time": "154308",
+    "symbol": "Lore",
+    "pixel": [
+     298,
+     331
+    ],
+    "point": [
+     289.6,
+     733.0
+    ]
+   }
+  ]
+ },
+ "P029": {
+  "id": "discover:needolin:forge",
+  "index": 0,
+  "previous": [
+   1647.25,
+   1512.75
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "154326",
+    "symbol": "Lore",
+    "pixel": [
+     188,
+     62
+    ],
+    "point": [
+     1647.3,
+     1503.5
+    ]
+   }
+  ]
+ },
+ "P031": {
+  "id": "extra:d7867cbc7d4222f48b",
+  "index": 0,
+  "previous": [
+   3299.75,
+   1759.25
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "154350",
+    "symbol": "Breakable surface",
+    "pixel": [
+     1466,
+     316
+    ],
+    "point": [
+     3301.4,
+     1760.5
+    ]
+   }
+  ]
+ },
+ "P033": {
+  "id": "extra:afd8e3d6147986f446",
+  "index": 0,
+  "previous": [
+   3060.25,
+   1912.25
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154350",
+    "symbol": "Breakable surface",
+    "pixel": [
+     1005,
+     618
+    ],
+    "point": [
+     3058.2,
+     1919.8
+    ]
+   }
+  ]
+ },
+ "P034": {
+  "id": "discover:needolin:organ",
+  "index": 0,
+  "previous": [
+   1719.92,
+   904.77
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154404",
+    "symbol": "Lore",
+    "pixel": [
+     465,
+     252
+    ],
+    "point": [
+     1735.5,
+     919.8
+    ]
+   }
+  ]
+ },
+ "P035": {
+  "id": "extra:9416109aeffffda0fe",
+  "index": 0,
+  "previous": [
+   1967.75,
+   1518.75
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154425",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     340,
+     134
+    ],
+    "point": [
+     1965.0,
+     1511.0
+    ]
+   }
+  ]
+ },
+ "P036": {
+  "id": "extra:99023ae6d98c588438",
+  "index": 0,
+  "previous": [
+   2082.25,
+   1354.25
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154434",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     223,
+     171
+    ],
+    "point": [
+     2066.0,
+     1354.5
+    ]
+   }
+  ]
+ },
+ "P042": {
+  "id": "extra:3b566fd10ad39743dd",
+  "index": 0,
+  "previous": [
+   3386.33,
+   237.94
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154511",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     363,
+     448
+    ],
+    "point": [
+     3400.4,
+     233.3
+    ]
+   }
+  ]
+ },
+ "P044": {
+  "id": "extra:a6deae9b9aa390fa71",
+  "index": 0,
+  "previous": [
+   961.22,
+   905.6
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154535",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     256,
+     111
+    ],
+    "point": [
+     970.5,
+     870.8
+    ]
+   }
+  ]
+ },
+ "P046": {
+  "id": "discover:needolin:seed",
+  "index": 0,
+  "previous": [
+   768.5,
+   990.5
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154606",
+    "symbol": "Lore",
+    "pixel": [
+     80,
+     268
+    ],
+    "point": [
+     700.6,
+     993.9
+    ]
+   },
+   {
+    "time": "154606",
+    "symbol": "Lore",
+    "pixel": [
+     115,
+     271
+    ],
+    "point": [
+     707.3,
+     994.5
+    ]
+   }
+  ]
+ },
+ "P047": {
+  "id": "discover:tablet:seed",
+  "index": 0,
+  "previous": [
+   768.5,
+   990.5
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154606",
+    "symbol": "Lore",
+    "pixel": [
+     80,
+     268
+    ],
+    "point": [
+     700.6,
+     993.9
+    ]
+   },
+   {
+    "time": "154606",
+    "symbol": "Lore",
+    "pixel": [
+     115,
+     271
+    ],
+    "point": [
+     707.3,
+     994.5
+    ]
+   }
+  ]
+ },
+ "P049": {
+  "id": "extra:707906c4ec4b7d6d5f",
+  "index": 0,
+  "previous": [
+   1724.5,
+   1167.9
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "154626",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     243,
+     125
+    ],
+    "point": [
+     1730.9,
+     1167.6
+    ]
+   }
+  ]
+ },
+ "P050": {
+  "id": "extra:9b6385156cce811bda",
+  "index": 0,
+  "previous": [
+   2098.25,
+   1114.75
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154634",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     270,
+     177
+    ],
+    "point": [
+     2101.5,
+     1109.2
+    ]
+   }
+  ]
+ },
+ "P051": {
+  "id": "extra:b5e3c3f46b8e312a9f",
+  "index": 0,
+  "previous": [
+   2005.5,
+   1085.8
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "154640",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     189,
+     85
+    ],
+    "point": [
+     1998.4,
+     1076.1
+    ]
+   }
+  ]
+ },
+ "P053": {
+  "id": "lore:diet",
+  "index": 1,
+  "previous": [
+   1584.64,
+   1164.54
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154704",
+    "symbol": "Lore",
+    "pixel": [
+     184,
+     204
+    ],
+    "point": [
+     1588.6,
+     1151.3
+    ]
+   }
+  ]
+ },
+ "P054": {
+  "id": "discover:needolin:reaper",
+  "index": 0,
+  "previous": [
+   1312.34,
+   1181.22
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154711",
+    "symbol": "Lore",
+    "pixel": [
+     118,
+     142
+    ],
+    "point": [
+     1304.4,
+     1176.4
+    ]
+   }
+  ]
+ },
+ "P059": {
+  "id": "extra:5d48663f181a757b4b",
+  "index": 0,
+  "previous": [
+   1680.59,
+   1328.01
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "154736",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     291,
+     207
+    ],
+    "point": [
+     1681.2,
+     1312.0
+    ]
+   }
+  ]
+ },
+ "P064": {
+  "id": "extra:5c97de13bee672666f",
+  "index": 0,
+  "previous": [
+   2172.6,
+   1083.8
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154822",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     179,
+     243
+    ],
+    "point": [
+     2196.2,
+     1089.6
+    ]
+   },
+   {
+    "time": "154822",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     68,
+     192
+    ],
+    "point": [
+     2171.0,
+     1078.1
+    ]
+   }
+  ]
+ },
+ "P065": {
+  "id": "extra:9155383ac4e6dcea3b",
+  "index": 0,
+  "previous": [
+   2606.75,
+   1126.75
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "154829",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     430,
+     311
+    ],
+    "point": [
+     2605.9,
+     1125.7
+    ]
+   }
+  ]
+ },
+ "P066": {
+  "id": "discover:miscellaneous:statue-west",
+  "index": 0,
+  "previous": [
+   2390.5,
+   1157.5
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154834",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     444,
+     167
+    ],
+    "point": [
+     2408.5,
+     1158.3
+    ]
+   }
+  ]
+ },
+ "P070": {
+  "id": "discover:miscellaneous:cocoon",
+  "index": 0,
+  "previous": [
+   2339.58,
+   1079.38
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "154848",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     96,
+     353
+    ],
+    "point": [
+     2334.3,
+     1079.4
+    ]
+   }
+  ]
+ },
+ "P072": {
+  "id": "discover:tablet:memorium",
+  "index": 0,
+  "previous": [
+   1480.5,
+   460.5
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "154908",
+    "symbol": "Lore",
+    "pixel": [
+     239,
+     637
+    ],
+    "point": [
+     1479.9,
+     509.8
+    ]
+   }
+  ]
+ },
+ "P073": {
+  "id": "extra:8e1b3dc302670374ff",
+  "index": 0,
+  "previous": [
+   582.14,
+   1513.9
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "154919",
+    "symbol": "Breakable surface",
+    "pixel": [
+     218,
+     195
+    ],
+    "point": [
+     593.6,
+     1521.6
+    ]
+   },
+   {
+    "time": "154927",
+    "symbol": "Breakable surface",
+    "pixel": [
+     531,
+     385
+    ],
+    "point": [
+     593.5,
+     1521.8
+    ]
+   },
+   {
+    "time": "154939",
+    "symbol": "Breakable surface",
+    "pixel": [
+     125,
+     160
+    ],
+    "point": [
+     593.4,
+     1521.6
+    ]
+   }
+  ]
+ },
+ "P074": {
+  "id": "extra:2c8e8d1611f0ba9698",
+  "index": 0,
+  "previous": [
+   460.9,
+   1570.16
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154923",
+    "symbol": "Breakable surface",
+    "pixel": [
+     169,
+     191
+    ],
+    "point": [
+     482.0,
+     1558.7
+    ]
+   },
+   {
+    "time": "154923",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     160,
+     266
+    ],
+    "point": [
+     480.3,
+     1572.9
+    ]
+   }
+  ]
+ },
+ "P081": {
+  "id": "extra:f92990c61a1192f4de",
+  "index": 0,
+  "previous": [
+   414.0,
+   517.1
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "154957",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     70,
+     260
+    ],
+    "point": [
+     408.5,
+     531.4
+    ]
+   },
+   {
+    "time": "154952",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     91,
+     150
+    ],
+    "point": [
+     409.0,
+     531.5
+    ]
+   }
+  ]
+ },
+ "P082": {
+  "id": "extra:4f6ab86db472d81f6e",
+  "index": 0,
+  "previous": [
+   496.2,
+   513.8
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "154957",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     296,
+     253
+    ],
+    "point": [
+     476.6,
+     529.2
+    ]
+   },
+   {
+    "time": "154957",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     202,
+     192
+    ],
+    "point": [
+     448.3,
+     510.9
+    ]
+   }
+  ]
+ },
+ "P084": {
+  "id": "extra:113e1c5d7aeaad45c3",
+  "index": 0,
+  "previous": [
+   2043.0,
+   849.2
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "155014",
+    "symbol": "Breakable surface",
+    "pixel": [
+     210,
+     192
+    ],
+    "point": [
+     2047.4,
+     851.8
+    ]
+   }
+  ]
+ },
+ "P087": {
+  "id": "discover:tablet:herald",
+  "index": 0,
+  "previous": [
+   2409.8,
+   515.0
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "155041",
+    "symbol": "Lore",
+    "pixel": [
+     942,
+     269
+    ],
+    "point": [
+     2408.7,
+     515.6
+    ]
+   }
+  ]
+ },
+ "P090": {
+  "id": "discover:tablet:lake",
+  "index": 0,
+  "previous": [
+   2372.5,
+   562.5
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "155041",
+    "symbol": "Lore",
+    "pixel": [
+     714,
+     580
+    ],
+    "point": [
+     2365.3,
+     574.8
+    ]
+   }
+  ]
+ },
+ "P091": {
+  "id": "extra:9abac8049b7fcd8cea",
+  "index": 0,
+  "previous": [
+   2910.78,
+   1475.47
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "155050",
+    "symbol": "Breakable surface",
+    "pixel": [
+     531,
+     225
+    ],
+    "point": [
+     2904.0,
+     1465.7
+    ]
+   }
+  ]
+ },
+ "P092": {
+  "id": "extra:75307c27d44e4bb367",
+  "index": 0,
+  "previous": [
+   2863.36,
+   1472.55
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "155050",
+    "symbol": "Breakable surface",
+    "pixel": [
+     256,
+     189
+    ],
+    "point": [
+     2851.7,
+     1458.8
+    ]
+   }
+  ]
+ },
+ "P093": {
+  "id": "extra:c621927a4c29777fcb",
+  "index": 0,
+  "previous": [
+   2852.25,
+   1457.25
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "155050",
+    "symbol": "Breakable surface",
+    "pixel": [
+     256,
+     189
+    ],
+    "point": [
+     2851.7,
+     1458.8
+    ]
+   }
+  ]
+ },
+ "P098": {
+  "id": "extra:692b603ad2be9caa41",
+  "index": 0,
+  "previous": [
+   578.82,
+   772.96
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "155128",
+    "symbol": "Breakable surface",
+    "pixel": [
+     248,
+     188
+    ],
+    "point": [
+     581.1,
+     773.9
+    ]
+   },
+   {
+    "time": "155128",
+    "symbol": "Breakable surface",
+    "pixel": [
+     205,
+     215
+    ],
+    "point": [
+     572.9,
+     779.0
+    ]
+   }
+  ]
+ },
+ "P099": {
+  "id": "discover:tablet:river",
+  "index": 0,
+  "previous": [
+   262.5,
+   892.5
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "155133",
+    "symbol": "Lore",
+    "pixel": [
+     205,
+     135
+    ],
+    "point": [
+     257.1,
+     892.2
+    ]
+   },
+   {
+    "time": "154044",
+    "symbol": "Lore",
+    "pixel": [
+     66,
+     133
+    ],
+    "point": [
+     256.6,
+     891.7
+    ]
+   }
+  ]
+ },
+ "P100": {
+  "id": "discover:needolin:karak",
+  "index": 0,
+  "previous": [
+   287.0,
+   742.28
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "155139",
+    "symbol": "Lore",
+    "pixel": [
+     323,
+     339
+    ],
+    "point": [
+     282.0,
+     733.0
+    ]
+   },
+   {
+    "time": "155139",
+    "symbol": "Lore",
+    "pixel": [
+     362,
+     339
+    ],
+    "point": [
+     289.5,
+     733.0
+    ]
+   }
+  ]
+ },
+ "P101": {
+  "id": "discover:needolin:tower",
+  "index": 0,
+  "previous": [
+   287.0,
+   742.28
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "155139",
+    "symbol": "Lore",
+    "pixel": [
+     323,
+     339
+    ],
+    "point": [
+     282.0,
+     733.0
+    ]
+   },
+   {
+    "time": "155139",
+    "symbol": "Lore",
+    "pixel": [
+     362,
+     339
+    ],
+    "point": [
+     289.5,
+     733.0
+    ]
+   }
+  ]
+ },
+ "P107": {
+  "id": "extra:9683af72e50df01ca0",
+  "index": 0,
+  "previous": [
+   990.45,
+   1139.01
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "155259",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     182,
+     206
+    ],
+    "point": [
+     1004.5,
+     1138.4
+    ]
+   }
+  ]
+ },
+ "P108": {
+  "id": "extra:6280dca3ecc21e4ced",
+  "index": 0,
+  "previous": [
+   1080.9,
+   1077.2
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "155303",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     144,
+     177
+    ],
+    "point": [
+     1081.7,
+     1088.1
+    ]
+   }
+  ]
+ },
+ "P110": {
+  "id": "extra:4f0be71fd8023870e1",
+  "index": 0,
+  "previous": [
+   1867.54,
+   1071.02
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "155331",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     314,
+     160
+    ],
+    "point": [
+     1884.5,
+     1074.5
+    ]
+   }
+  ]
+ },
+ "P112": {
+  "id": "discover:tablet:void",
+  "index": 0,
+  "previous": [
+   1158.5,
+   1879.5
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "155337",
+    "symbol": "Lore",
+    "pixel": [
+     165,
+     102
+    ],
+    "point": [
+     1155.3,
+     1880.6
+    ]
+   }
+  ]
+ },
+ "P114": {
+  "id": "discover:tablet:black",
+  "index": 0,
+  "previous": [
+   1285.5,
+   275.5
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "155351",
+    "symbol": "Lore",
+    "pixel": [
+     287,
+     845
+    ],
+    "point": [
+     1274.8,
+     278.9
+    ]
+   },
+   {
+    "time": "155351",
+    "symbol": "Lore",
+    "pixel": [
+     284,
+     906
+    ],
+    "point": [
+     1274.2,
+     290.5
+    ]
+   },
+   {
+    "time": "155351",
+    "symbol": "Lore",
+    "pixel": [
+     343,
+     938
+    ],
+    "point": [
+     1285.4,
+     296.5
+    ]
+   },
+   {
+    "time": "155351",
+    "symbol": "Lore",
+    "pixel": [
+     377,
+     942
+    ],
+    "point": [
+     1291.8,
+     297.3
+    ]
+   }
+  ]
+ },
+ "P115": {
+  "id": "discover:tablet:sandsea",
+  "index": 0,
+  "previous": [
+   1285.5,
+   275.5
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "155351",
+    "symbol": "Lore",
+    "pixel": [
+     287,
+     845
+    ],
+    "point": [
+     1274.8,
+     278.9
+    ]
+   },
+   {
+    "time": "155351",
+    "symbol": "Lore",
+    "pixel": [
+     284,
+     906
+    ],
+    "point": [
+     1274.2,
+     290.5
+    ]
+   },
+   {
+    "time": "155351",
+    "symbol": "Lore",
+    "pixel": [
+     343,
+     938
+    ],
+    "point": [
+     1285.4,
+     296.5
+    ]
+   },
+   {
+    "time": "155351",
+    "symbol": "Lore",
+    "pixel": [
+     377,
+     942
+    ],
+    "point": [
+     1291.8,
+     297.3
+    ]
+   }
+  ]
+ },
+ "P116": {
+  "id": "discover:tablet:city",
+  "index": 0,
+  "previous": [
+   1285.5,
+   275.5
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "155351",
+    "symbol": "Lore",
+    "pixel": [
+     287,
+     845
+    ],
+    "point": [
+     1274.8,
+     278.9
+    ]
+   },
+   {
+    "time": "155351",
+    "symbol": "Lore",
+    "pixel": [
+     284,
+     906
+    ],
+    "point": [
+     1274.2,
+     290.5
+    ]
+   },
+   {
+    "time": "155351",
+    "symbol": "Lore",
+    "pixel": [
+     343,
+     938
+    ],
+    "point": [
+     1285.4,
+     296.5
+    ]
+   },
+   {
+    "time": "155351",
+    "symbol": "Lore",
+    "pixel": [
+     377,
+     942
+    ],
+    "point": [
+     1291.8,
+     297.3
+    ]
+   }
+  ]
+ },
+ "P123": {
+  "id": "extra:7dd7857d59fef748ce",
+  "index": 0,
+  "previous": [
+   1082.96,
+   1386.19
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "155435",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     180,
+     278
+    ],
+    "point": [
+     1068.7,
+     1386.4
+    ]
+   }
+  ]
+ },
+ "P124": {
+  "id": "extra:7f5af37de6f5b5fe2f",
+  "index": 0,
+  "previous": [
+   1156.25,
+   1394.75
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "155439",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     178,
+     275
+    ],
+    "point": [
+     1154.2,
+     1399.4
+    ]
+   }
+  ]
+ },
+ "P125": {
+  "id": "extra:48a5e9087edd7f7a45",
+  "index": 0,
+  "previous": [
+   1069.75,
+   1445.25
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "155444",
+    "symbol": "Breakable surface",
+    "pixel": [
+     142,
+     170
+    ],
+    "point": [
+     1053.8,
+     1439.6
+    ]
+   },
+   {
+    "time": "155444",
+    "symbol": "Breakable surface",
+    "pixel": [
+     173,
+     123
+    ],
+    "point": [
+     1059.7,
+     1430.7
+    ]
+   }
+  ]
+ },
+ "P126": {
+  "id": "discover:miscellaneous:pebb",
+  "index": 0,
+  "previous": [
+   1201.5,
+   1458.5
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "155449",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     229,
+     149
+    ],
+    "point": [
+     1187.2,
+     1449.9
+    ]
+   },
+   {
+    "time": "155524",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     239,
+     91
+    ],
+    "point": [
+     1186.6,
+     1449.9
+    ]
+   }
+  ]
+ },
+ "P127": {
+  "id": "discover:needolin:cell",
+  "index": 0,
+  "previous": [
+   842.48,
+   709.73
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "155643",
+    "symbol": "Lore",
+    "pixel": [
+     288,
+     300
+    ],
+    "point": [
+     842.6,
+     714.9
+    ]
+   }
+  ]
+ },
+ "P131": {
+  "id": "extra:6a3f5d2919e9b1b36d",
+  "index": 0,
+  "previous": [
+   1613.58,
+   718.62
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "155718",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     101,
+     120
+    ],
+    "point": [
+     1612.3,
+     719.1
+    ]
+   }
+  ]
+ },
+ "P132": {
+  "id": "extra:bc7dfc5c6d37fb7dc7",
+  "index": 0,
+  "previous": [
+   1196.11,
+   859.88
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "155744",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     220,
+     139
+    ],
+    "point": [
+     1201.4,
+     846.3
+    ]
+   }
+  ]
+ },
+ "P135": {
+  "id": "discover:needolin:architect",
+  "index": 0,
+  "previous": [
+   1400.44,
+   849.47
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "155754",
+    "symbol": "Lore",
+    "pixel": [
+     70,
+     139
+    ],
+    "point": [
+     1392.4,
+     838.5
+    ]
+   },
+   {
+    "time": "155754",
+    "symbol": "Lore",
+    "pixel": [
+     149,
+     139
+    ],
+    "point": [
+     1407.4,
+     838.5
+    ]
+   }
+  ]
+ },
+ "P136": {
+  "id": "extra:f9d48148a53c0b7667",
+  "index": 0,
+  "previous": [
+   709.8,
+   1581.7
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "155808",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     274,
+     132
+    ],
+    "point": [
+     720.3,
+     1585.6
+    ]
+   }
+  ]
+ },
+ "P137": {
+  "id": "extra:5316f51f335646c823",
+  "index": 0,
+  "previous": [
+   737.8,
+   1551.0
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "155813",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     216,
+     222
+    ],
+    "point": [
+     738.9,
+     1553.9
+    ]
+   }
+  ]
+ },
+ "P138": {
+  "id": "extra:5b05e1eb912d2a0a1c",
+  "index": 0,
+  "previous": [
+   2369.3,
+   1555.5
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "155822",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     435,
+     204
+    ],
+    "point": [
+     2394.5,
+     1551.6
+    ]
+   }
+  ]
+ },
+ "P139": {
+  "id": "lore:murglin",
+  "index": 0,
+  "previous": [
+   2362.5,
+   971.5
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "155840",
+    "symbol": "Lore",
+    "pixel": [
+     422,
+     138
+    ],
+    "point": [
+     2359.5,
+     970.4
+    ]
+   }
+  ]
+ },
+ "P140": {
+  "id": "extra:fe9685daa3f176833c",
+  "index": 0,
+  "previous": [
+   1798.3,
+   649.0
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "155916",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     213,
+     164
+    ],
+    "point": [
+     1792.9,
+     646.9
+    ]
+   },
+   {
+    "time": "155922",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     22,
+     67
+    ],
+    "point": [
+     1792.5,
+     647.1
+    ]
+   }
+  ]
+ },
+ "P141": {
+  "id": "extra:c61ce3005bc02dc288",
+  "index": 0,
+  "previous": [
+   1827.1,
+   700.6
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "155916",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     411,
+     346
+    ],
+    "point": [
+     1847.7,
+     697.2
+    ]
+   }
+  ]
+ },
+ "P143": {
+  "id": "discover:tablet:protest",
+  "index": 0,
+  "previous": [
+   1619.43,
+   675.65
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "155929",
+    "symbol": "Lore",
+    "pixel": [
+     552,
+     93
+    ],
+    "point": [
+     1609.0,
+     675.3
+    ]
+   },
+   {
+    "time": "155929",
+    "symbol": "Lore",
+    "pixel": [
+     588,
+     93
+    ],
+    "point": [
+     1615.9,
+     675.3
+    ]
+   }
+  ]
+ },
+ "P144": {
+  "id": "discover:tablet:verses",
+  "index": 0,
+  "previous": [
+   1619.43,
+   675.65
+  ],
+  "adjusted": false,
+  "refs": [
+   {
+    "time": "155929",
+    "symbol": "Lore",
+    "pixel": [
+     552,
+     93
+    ],
+    "point": [
+     1609.0,
+     675.3
+    ]
+   },
+   {
+    "time": "155929",
+    "symbol": "Lore",
+    "pixel": [
+     588,
+     93
+    ],
+    "point": [
+     1615.9,
+     675.3
+    ]
+   }
+  ]
+ },
+ "P145": {
+  "id": "extra:7229db35c2e69a8093",
+  "index": 0,
+  "previous": [
+   1299.94,
+   756.55
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "155940",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     223,
+     254
+    ],
+    "point": [
+     1315.1,
+     749.5
+    ]
+   }
+  ]
+ },
+ "P146": {
+  "id": "extra:fdaa202875b6b9f656",
+  "index": 0,
+  "previous": [
+   1456.44,
+   759.42
+  ],
+  "adjusted": true,
+  "refs": [
+   {
+    "time": "155948",
+    "symbol": "Miscellaneous",
+    "pixel": [
+     370,
+     209
+    ],
+    "point": [
+     1474.5,
+     760.6
+    ]
+   }
+  ]
+ }
+}

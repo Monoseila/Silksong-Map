@@ -1,0 +1,13 @@
+# Architecture
+
+The static data lives in data/ and is never modified by the service. A Python standard-library server binds only IPv4 loopback. The browser draws local pixels on two high-DPI canvases. The terrain and markers share a single animation frame and camera transform. Every site gets independent placement and hit testing, with no density culling. See [the new connection and rendering notes](update.md) for the background worker, save reader and separation algorithm.
+
+Progress and timer are stored as separate versioned JSON files using flushed temporary writes and atomic replacement under a process lock. A previous valid generation and rotating snapshots limit damage from interrupted writes. Imports and restores validate before replacement. A revision guard rejects stale writes from a second tab. Stable source keys and condition fingerprints retain progress across data reorderings. Save loading retains unknown keys, notes and filter states.
+
+A dedicated monitor takes read-only Windows Toolhelp process snapshots once per second. It credits only adjacent matching observations with a shared process ID. Unbiased interrupt time excludes sleep. Long sampling gaps and errors break continuity. It never opens the game, scans files or reads memory. The connection worker reads authorized local files separately.
+
+100% mode selects contributing map inputs. A separate checklist estimator applies whole fragment sets, tool equivalents, version gates and an off-map confirmation. Progress denominators never depend on search, map position or alternate sites.
+
+The geometry build uses a signed distance field over numerical occupancy measurements and compares the final contours to the original sample grid. The renderer caches Path2D objects. The SVG writer reads those same world paths and coordinates. Region boundaries follow the room outlines. The geography overlay is independent of progress and the Act switch persists in saves. Older saves default to the early layout. The migration merges duplicate vendor histories by replaying each stack with a shared logical check. See [geography.md](geography.md) for confidence levels.
+
+The display pass in tools/surfaces.py merges measurements region by region before fitting walls. See [rendering.md](rendering.md). Region hit testing shares the active surface paths. The pointer uses the inverse of the same camera transform as the pins. A cached overscan canvas handles transient wheel and drag frames. On settle the application renders the paths again at screen resolution. The geographic display reference, the original marker position and the icon collision offset remain separate.

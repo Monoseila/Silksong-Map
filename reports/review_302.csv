@@ -1,0 +1,303 @@
+﻿Original ID,Source key,Name,Scene,Previous X,Previous Y,Current X,Current Y,Classification,Evidence,Local X % from left,Local Y % from bottom,Local evidence
+piece:85dc81673b3af342dc,piece:16,Mask Shard,sprintmaster_cave,2362.2,1356.5,2359.65,1352.21,Interior entrance,entrances / sprintmaster_cave,17.6,26.9,SilksongCompletionMap / sprintmaster_cave:Sprintmaster
+piece:15f9e866fe3f25a2b6,piece:19,Mask Shard,peak_06,542.6,500.6,548.17,505.21,Interior entrance,entrances / peak_06,55.1,97.1,SilksongCompletionMap / peak_06:Heart Piece
+piece:2652832e8a4fe1bf6b,piece:32,Spool Fragment,ward_09,1421.8,772.1,1420.33,770.26,Interior entrance,entrances / ward_09,40.5,29.4,SilksongCompletionMap / ward_09:Sherma Rescue NPC
+piece:d0210138352c5f7b52,piece:38,Memory Locket,bone_east_10_room,1914.6,1382.3,1918.6,1388.67,Interior entrance,entrances / bone_east_10_room,,,
+piece:19aed070a6fc231202,piece:41,Memory Locket,halfway_01,1595.9,1163.3,1606.54,1164.54,Interior entrance,entrances / halfway_01,14.8,40.6,SilksongCompletionMap / halfway_01:Collectable Item Pickup
+piece:2d3753733782be9eff,piece:83,Lost Flea,slab_cell,719.8,605.1,716.71,609.65,Interior entrance,entrances / slab_cell,53.5,29.7,pickups / Flea Rescue Activation
+piece:c0d09f6abd17153121,piece:103,Tool Pouch,bone_east_10_room,1914.6,1382.3,1918.6,1388.67,Interior entrance,entrances / bone_east_10_room,,,
+piece:8feabbac1a8d069766,piece:104,Tool Pouch,bone_12,1159.6,1417.0,1158.61,1420.66,Interior entrance,entrances / bone_12,39.7,12.4,SilksongCompletionMap / bone_12:Ladybug Craft Pickup
+piece:763b34fa0c6486e21f,piece:105,Tool Pouch,halfway_01,1595.9,1163.3,1606.54,1164.54,Interior entrance,entrances / halfway_01,,,
+piece:a7a0779ebb92a25e9d,piece:108,Crafting Kit,halfway_01,1595.9,1163.3,1606.54,1164.54,Interior entrance,entrances / halfway_01,,,
+piece:494ea1b80396b398c6,piece:114,Pollen Heart,shellwood_11b,713.3,993.6,712.53,995.18,Interior entrance,entrances / shellwood_11b,18.3,87.6,SilksongCompletionMap / shellwood_11b:Collectable Item Pickup
+piece:98c2f818aeba7db3a5,piece:115,Encrusted Heart,coral_tower_01,283.4,741.6,287.0,742.28,Interior entrance,entrances / coral_tower_01,59.8,28.9,SilksongCompletionMap / coral_tower_01:Collectable Item Pickup Heart
+piece:9736f6a5b9cbdd6975,piece:116,Hunter's Heart,ant_queen,2155.5,1297.3,2157.35,1297.5,Interior entrance,entrances / ant_queen,59.7,59.3,SilksongCompletionMap / ant_queen:Collectable Item Pickup
+piece:e7ae935aadfc744405,piece:121,Memory Locket,bay_shop,2395.6,896.6,2393.75,900.47,Interior entrance,entrances / bay_shop,,,
+piece:1e65ef959450f88147,piece:122,Memory Locket,bay_fort_sub,3422.3,884.5,3424.22,883.94,Interior entrance,entrances / bay_fort_sub,31.3,36.0,SilksongCompletionMap / bay_fort_sub:Collectable Item Pickup
+tools:straight-pin,tools:straight-pin,Straight Pin,bone_12,1159.6,1417.0,1158.61,1420.66,Interior entrance,entrances / bone_12,70.9,64.7,SilksongCompletionMap / bone_12:Collectable Item Pickup Pin
+tools:tacks,tools:tacks,Tacks,dust_shack,1847.4,1009.4,1846.27,1011.12,Interior entrance,entrances / dust_shack,41.3,18.2,SilksongCompletionMap / dust_shack:Collectable Item Dustpilo
+tools:conchcutter,tools:conchcutter,Conchcutter,coral_tower_01,283.4,741.6,287.0,742.28,Interior entrance,entrances / coral_tower_01,58.6,33.2,SilksongCompletionMap / coral_tower_01:Collectable Item Pickup Stand
+tools:rosary-cannon,tools:rosary-cannon,Rosary Cannon,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,31.7,26.9,SilksongCompletionMap / hang_06_bank:Rosary Cannon Pickup
+tools:volt-filament,tools:volt-filament,Volt Filament,coral_29,504.1,720.3,505.16,720.61,Interior entrance,entrances / coral_29,57.7,34.4,SilksongCompletionMap / coral_29:Collectable Item Pickup
+tools:longclaw,tools:longclaw,Longclaw,room_huntress,1919.0,579.8,1925.54,579.68,Interior entrance,entrances / room_huntress,,,
+tools:weighted-belt,tools:weighted-belt,Weighted Belt,bone_east_10_room,1914.6,1382.3,1918.6,1388.67,Interior entrance,entrances / bone_east_10_room,,,
+tools:trextant,tools:trextant,Trextant,bay_shop,2395.6,896.6,2393.75,900.47,Interior entrance,entrances / bay_shop,,,
+crests:reaper,crests:reaper,Reaper Crest,greymoor_20c,1311.8,1179.5,1312.34,1181.22,Interior entrance,entrances / greymoor_20c,72.6,87.2,SilksongCompletionMap / greymoor_20c:Crest Get Shrine
+crests:wanderer,crests:wanderer,Wanderer Crest,chapel_wanderer,344.7,1479.6,345.26,1481.71,Interior entrance,entrances / chapel_wanderer,50.4,42.7,SilksongCompletionMap / chapel_wanderer:Crest Get Shrine
+crests:beast,crests:beast,Beast Crest,ant_19,1765.7,1350.0,1758.39,1349.99,Interior entrance,entrances / ant_19,11.7,32.4,SilksongCompletionMap / ant_19:Crest Get Shrine
+crests:architect,crests:architect,Architect Crest,under_20,1397.2,847.4,1400.44,849.47,Interior entrance,entrances / under_20,43.0,36.4,SilksongCompletionMap / under_20:Crest Get Shrine
+crests:shaman,crests:shaman,Shaman Crest,tut_04,479.1,1483.9,480.51,1488.16,Interior entrance,entrances / tut_04,54.4,17.3,SilksongCompletionMap / tut_04:Crest Get Shrine
+arts:needle-strike,arts:needle-strike,Needle Strike,room_pinstress,303.5,1005.6,302.08,1009.24,Interior entrance,entrances / room_pinstress,61.4,28.1,SilksongCompletionMap / room_pinstress:Pinstress
+arts:drifters-cloak,arts:drifters-cloak,Drifter's Cloak,bone_east_umbrella,2019.1,1513.6,2015.95,1512.39,Interior entrance,entrances / bone_east_umbrella,50.2,32.2,SilksongCompletionMap / bone_east_umbrella:Seamstress
+arts:beastling-call,arts:beastling-call,Beastling Call,belltown_basement,1196.6,1242.4,1198.23,1238.74,Interior entrance,entrances / belltown_basement,,,
+arts:elegy-of-the-deep,arts:elegy-of-the-deep,Elegy of the Deep,tut_04,479.1,1483.9,480.51,1488.16,Interior entrance,entrances / tut_04,,,
+skills:cross-stitch,skills:cross-stitch,Cross Stitch,organ_01,1727.2,917.3,1719.92,904.77,Interior entrance,entrances / organ_01,48.4,45.5,SilksongCompletionMap / organ_01:Phantom
+skills:rune-rage,skills:rune-rage,Rune Rage,slab_10b,842.3,712.4,842.48,709.73,Interior entrance,entrances / slab_10b,64.1,31.7,SilksongCompletionMap / slab_10b:Shrine First Weaver NPC
+everbloom,everbloom,Everbloom,tut_04,479.1,1483.9,480.51,1488.16,Interior entrance,entrances / tut_04,,,
+extra:6f466f293eaae16ae3,extra:31,Silkeater,organ_01,1727.2,917.3,1719.92,904.77,Interior entrance,entrances / organ_01,84.7,17.6,pickups / Silk Grub Large Cocoon
+extra:adf65e779b66f767e9,extra:39,Surface Memento,abandoned_town,1372.5,112.0,1372.5,112.0,Room anchor,No unique target measured. Retained original room reference.,97.1,10.4,SilksongCompletionMap / abandoned_town:Collectable Item Pickup
+extra:d66ba98c8d06e69906,extra:40,Hunter's Memento,halfway_01,1595.9,1163.3,1606.54,1164.54,Interior entrance,entrances / halfway_01,,,
+extra:ce519003435beed5f3,extra:42,Sprintmaster Memento,sprintmaster_cave,2362.2,1356.5,2359.65,1352.21,Interior entrance,entrances / sprintmaster_cave,,,
+extra:2983c927ea31b7cf2e,extra:52,Rhinogrund,bone_east_10_church,1938.75,1383.15,1968.57,1385.66,Projected object,pickups / NAME_RHINO,,,
+extra:77989685046de0c2c5,extra:146,Rosary Cache,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,56.8,59.6,pickups / Chest
+extra:8fb1160e1f751ed1e2,extra:147,Rosary Cache,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,72.1,59.6,pickups / Chest (1)
+extra:5ce10ce15c6c0f8c80,extra:148,Rosary Cache,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,69.3,43.0,pickups / Chest (2)
+extra:eb7c64a6b0fc84d3f7,extra:156,Rosary Cache,tut_04,479.1,1483.9,480.51,1488.16,Interior entrance,entrances / tut_04,17.0,26.8,pickups / churchkeeper_rosary
+extra:cec44e677d20f0927e,extra:213,Rosary Cache,chapel_wanderer,344.7,1479.6,345.26,1481.71,Interior entrance,entrances / chapel_wanderer,,,
+extra:7dc2fb8542623730bb,extra:214,Rosary Cache,chapel_wanderer,344.7,1479.6,345.26,1481.71,Interior entrance,entrances / chapel_wanderer,,,
+extra:bf803bb9df36a05f99,extra:215,Rosary Cache,chapel_wanderer,344.7,1479.6,345.26,1481.71,Interior entrance,entrances / chapel_wanderer,,,
+extra:b96849063cf27d0666,extra:216,Rosary Cache,chapel_wanderer,344.7,1479.6,345.26,1481.71,Interior entrance,entrances / chapel_wanderer,,,
+extra:2b725ea6652ac2fcd2,extra:249,Rosary Cache,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,,,
+extra:aaf0c8143ebefb8345,extra:250,Rosary Cache,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,,,
+extra:8a41dab7ccad0c21b7,extra:251,Rosary Cache,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,,,
+extra:37ed7594803eb53bbf,extra:252,Rosary Cache,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,,,
+extra:a790638d47aa7b649e,extra:253,Rosary Cache,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,,,
+extra:b9df58ce3f117e0bfa,extra:254,Rosary Cache,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,,,
+extra:564c900718600a9536,extra:426,Shell Shards,peak_06,542.6,500.6,548.17,505.21,Interior entrance,entrances / peak_06,20.9,19.5,pickups / Shell Shard Fossil Tiny Front
+extra:b29acf33635eca0a85,extra:427,Shell Shards,peak_06,542.6,500.6,548.17,505.21,Interior entrance,entrances / peak_06,17.4,19.0,pickups / Shell Shard Fossil Tiny Egg
+extra:a6da757545b498d6b3,extra:548,Breakable Surface,chapel_wanderer,344.7,1479.6,345.26,1481.71,Interior entrance,entrances / chapel_wanderer,23.4,71.7,pickups / One Way Wall
+extra:7f415e4b1c936ad884,extra:619,Breakable Surface,cradle_destroyed_challenge_bench,1372.5,126.0,1372.5,126.0,Room anchor,No unique target measured. Retained original room reference.,64.0,75.0,pickups / plank_wall_cluster
+extra:5a59a138991611c082,extra:657,Breakable Surface,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,39.5,56.4,pickups / Breakable Wall
+extra:596a4131124f0bafeb,extra:658,Breakable Surface,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,54.2,11.8,pickups / Breakable Wall (1)
+extra:ca1396b67bcecdd164,extra:661,Breakable Surface,hang_14,1255.9,484.4,1253.38,483.46,Interior entrance,entrances / hang_14,85.2,39.7,pickups / Breakable Wall
+extra:e37ea7f92442e2640d,extra:670,Breakable Surface,peak_06,542.6,500.6,548.17,505.21,Interior entrance,entrances / peak_06,55.3,97.5,pickups / charm_break_wall
+extra:4a942909be27932132,extra:742,Breakable Surface,under_20,1397.2,847.4,1400.44,849.47,Interior entrance,entrances / under_20,57.6,56.6,pickups / Breakable Wall
+extra:2d984d22865de3b903,extra:758,Lever,ant_19,1765.7,1350.0,1758.39,1349.99,Interior entrance,entrances / ant_19,,,
+extra:51939c5fc7c835be04,extra:794,Lever,cog_bench,1352.2,555.6,1351.12,552.85,Interior entrance,entrances / cog_bench,,,
+extra:25e2344f9f7619f74c,extra:818,Lever,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,,,
+extra:eba01fa9b18a2a325a,extra:862,Pressure Plate,cog_bench,1352.2,555.6,1351.12,552.85,Interior entrance,entrances / cog_bench,,,
+extra:9305e464765d76f40d,extra:866,Pressure Plate,halfway_01,1595.9,1163.3,1606.54,1164.54,Interior entrance,entrances / halfway_01,,,
+extra:a7125889ac2fa25cff,extra:889,Gate,room_diving_bell_abyss,1600.1,1778.8,1604.01,1781.28,Interior entrance,entrances / room_diving_bell_abyss,,,
+extra:28fb25d0f5ab1a2be4,extra:904,Gate,under_13,1359.0,905.2,1358.62,891.3,Projected object,pickups / Innerworks Trap Bridge Large,,,
+extra:de0119c86ea80c8f58,extra:925,Shortcut,aqueduct_04,1925.0,567.2,1925.0,567.2,Room anchor,No unique target measured. Retained original room reference.,,,
+extra:3b138cbc6ba2736a2a,extra:937,Shortcut,greymoor_20c,1311.8,1179.5,1312.34,1181.22,Interior entrance,entrances / greymoor_20c,,,
+extra:0f26447106bb1422a9,extra:950,Breakable Surface,bone_12,1159.6,1417.0,1158.61,1420.66,Interior entrance,entrances / bone_12,,,
+extra:60cebad3d01d96cb9c,extra:951,Breakable Surface,bone_12,1159.6,1417.0,1158.61,1420.66,Interior entrance,entrances / bone_12,,,
+extra:701de992c3fcfd687e,extra:975,Cogwork Core Map,cog_bench,1352.2,555.6,1351.12,552.85,Interior entrance,entrances / cog_bench,,,
+extra:e35d7d18a7ce449b3f,extra:982,Pharloom Bay Map,bay_shop,2395.6,896.6,2393.75,900.47,Interior entrance,entrances / bay_shop,,,
+extra:1fd80b6627b493da31,extra:983,Island Maps,bay_shop,2395.6,896.6,2393.75,900.47,Interior entrance,entrances / bay_shop,,,
+extra:199d6288b479c2c676,extra:1037,Pale Rosary Necklace,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,,,
+extra:7bdfeece9c6885f7d5,extra:1103,Rosary,bone_east_10_room,1914.6,1382.3,1918.6,1388.67,Interior entrance,entrances / bone_east_10_room,,,
+extra:74d5e37a7b4d97dcd5,extra:1104,Rosary,bone_east_10_room,1914.6,1382.3,1918.6,1388.67,Interior entrance,entrances / bone_east_10_room,,,
+extra:af24fb951f12f70f7f,extra:1105,Rosary,bone_east_10_room,1914.6,1382.3,1918.6,1388.67,Interior entrance,entrances / bone_east_10_room,,,
+extra:7649ff706a79a68e62,extra:1116,Rosary,chapel_wanderer,344.7,1479.6,345.26,1481.71,Interior entrance,entrances / chapel_wanderer,,,
+extra:254e85e6adff205706,extra:1117,Rosary,chapel_wanderer,344.7,1479.6,345.26,1481.71,Interior entrance,entrances / chapel_wanderer,,,
+extra:0dcca5729d641417ff,extra:1118,Rosary,chapel_wanderer,344.7,1479.6,345.26,1481.71,Interior entrance,entrances / chapel_wanderer,,,
+extra:0bd0e3176ca88efa55,extra:1146,Rosary,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,,,
+extra:d16f74fe9d91c4ede1,extra:1147,Rosary,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,,,
+extra:6d753b2199730752cd,extra:1148,Rosary,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,,,
+extra:429c07730e0a8c86e3,extra:1149,Rosary,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,,,
+extra:008863533a21db501a,extra:1150,Rosary,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,,,
+extra:662300ef39b52bff44,extra:1151,Rosary,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,,,
+extra:1157fc23b82b052f2f,extra:1152,Rosary,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,,,
+extra:5d9dc22e200210ae2b,extra:1153,Rosary,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,,,
+extra:9a09b3fe0e33b59036,extra:1154,Rosary,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,,,
+extra:8a48604de056ddfe1b,extra:1184,Silk Cocoon,organ_01,1727.2,917.3,1719.92,904.77,Interior entrance,entrances / organ_01,,,
+extra:8e45aedb1b38cd594b,extra:1185,Silk Cocoon,organ_01,1727.2,917.3,1719.92,904.77,Interior entrance,entrances / organ_01,,,
+extra:7beb26f951d12f2ad9,extra:1199,Hidden Passage,abandoned_town,1372.5,112.0,1372.5,112.0,Room anchor,No unique target measured. Retained original room reference.,,,
+extra:8a8d43616643d177e1,extra:1204,Hidden Passage,ant_19,1765.7,1350.0,1758.39,1349.99,Interior entrance,entrances / ant_19,,,
+extra:cb49e202f83a8a85d3,extra:1242,Hidden Passage,belltown_basement,1196.6,1242.4,1198.23,1238.74,Interior entrance,entrances / belltown_basement,,,
+extra:7e125ce63db4f98319,extra:1273,Hidden Passage,chapel_wanderer,344.7,1479.6,345.26,1481.71,Interior entrance,entrances / chapel_wanderer,23.4,71.7,pickups / One Way Wall
+extra:18b9de43ce1fe50cf6,extra:1275,Hidden Passage,clover_10,2383.1,1050.3,2383.1,1050.3,Room anchor,No unique target measured. Retained original room reference.,,,
+extra:ba56c95e021aa5f17f,extra:1285,Hidden Passage,coral_29,504.1,720.3,505.16,720.61,Interior entrance,entrances / coral_29,,,
+extra:8f84327fd19e5bcc06,extra:1290,Hidden Passage,coral_tower_01,283.4,741.6,287.0,742.28,Interior entrance,entrances / coral_tower_01,,,
+extra:b08ff58f7536b759c7,extra:1293,Hidden Passage,cradle_destroyed_challenge_01,1372.5,132.8,1372.5,132.8,Room anchor,No unique target measured. Retained original room reference.,,,
+extra:24da7f2a8494947479,extra:1316,Hidden Passage,halfway_01,1595.9,1163.3,1606.54,1164.54,Interior entrance,entrances / halfway_01,,,
+extra:bc0538a1a300dce699,extra:1317,Hidden Passage,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,,,
+extra:c4b5fd1d828eaab187,extra:1320,Hidden Passage,hang_14,1255.9,484.4,1253.38,483.46,Interior entrance,entrances / hang_14,,,
+extra:3d57118efb45a43708,extra:1337,Hidden Passage,memory_coral_tower,283.4,741.6,287.0,742.28,Memory access,entrances / coral_tower_01,,,
+extra:cd6e0643f3bff62226,extra:1340,Hidden Passage,organ_01,1727.2,917.3,1719.92,904.77,Interior entrance,entrances / organ_01,,,
+extra:73cda04f71b788ce73,extra:1345,Hidden Passage,peak_06,542.6,500.6,548.17,505.21,Interior entrance,entrances / peak_06,,,
+extra:1d8a4bb68ec60219e7,extra:1360,Hidden Passage,shellwood_11b_memory,713.3,993.6,712.53,995.18,Memory access,entrances / shellwood_11b,,,
+extra:f77be922f574a41024,extra:1393,Hidden Passage,tut_04,479.1,1483.9,480.51,1488.16,Interior entrance,entrances / tut_04,,,
+extra:174fe353bb9c272a0c,extra:1403,Hidden Passage,under_13,1359.0,905.2,1359.0,905.2,Room anchor,No unique target measured. Retained original room reference.,,,
+extra:b04a0903a5ec5ee2cf,extra:1408,Hidden Passage,under_20,1397.2,847.4,1400.44,849.47,Interior entrance,entrances / under_20,,,
+extra:4cbd3ad9d9f53f4afe,extra:1433,Rosary Necklace,sprintmaster_cave,2362.2,1356.5,2359.65,1352.21,Interior entrance,entrances / sprintmaster_cave,,,
+extra:3653e33dec5011f4e4,extra:1434,Beast Shard,sprintmaster_cave,2362.2,1356.5,2359.65,1352.21,Interior entrance,entrances / sprintmaster_cave,,,
+boss:savage-beastfly-chapel-of-the-beast,boss:savage-beastfly-chapel-of-the-beast,Savage Beastfly,ant_19,1765.7,1350.0,1758.39,1349.99,Interior entrance,entrances / ant_19,,,
+boss:last-judge,boss:last-judge,Last Judge,coral_judge_arena,777.45,897.8,777.45,897.8,Room anchor,No unique target measured. Retained original room reference.,,,
+boss:phantom,boss:phantom,Phantom,organ_01,1727.2,917.3,1719.92,904.77,Interior entrance,entrances / organ_01,48.4,45.5,SilksongCompletionMap / organ_01:Phantom
+boss:cogwork-dancers,boss:cogwork-dancers,Cogwork Dancers,cog_dancers,1373.1,526.7,1373.1,526.7,Room anchor,No unique target measured. Retained original room reference.,,,
+boss:forebrothers-signis-and-gron,boss:forebrothers-signis-and-gron,Forebrothers Signis & Gron,dock_09,1493.8,1587.6,1493.8,1587.6,Room anchor,No unique target measured. Retained original room reference.,,,
+boss:voltvyrm,boss:voltvyrm,Voltvyrm,coral_29,504.1,720.3,505.16,720.61,Interior entrance,entrances / coral_29,,,
+boss:first-sinner,boss:first-sinner,First Sinner,slab_10b,842.3,712.4,842.48,709.73,Interior entrance,entrances / slab_10b,,,
+boss:broodmother,boss:broodmother,Broodmother,slab_16b,716.4,526.4,710.77,532.63,Interior entrance,entrances / slab_16b,,,
+boss:bell-eater,boss:bell-eater,Bell Eater,belltown_basement,1196.6,1242.4,1198.23,1238.74,Interior entrance,entrances / belltown_basement,,,
+boss:clover-dancers,boss:clover-dancers,Clover Dancers,clover_10,2383.1,1050.3,2383.1,1050.3,Room anchor,No unique target measured. Retained original room reference.,,,
+boss:nyleth,boss:nyleth,Nyleth,shellwood_11b_memory,713.3,993.6,712.53,995.18,Memory access,entrances / shellwood_11b,,,
+boss:skarrsinger-karmelita,boss:skarrsinger-karmelita,Skarrsinger Karmelita,memory_ant_queen,2155.5,1297.3,2157.35,1297.5,Memory access,entrances / ant_queen,,,
+boss:crust-king-khann,boss:crust-king-khann,Crust King Khann,memory_coral_tower,283.4,741.6,287.0,742.28,Memory access,entrances / coral_tower_01,,,
+boss:savage-beastfly-far-fields,boss:savage-beastfly-far-fields,Savage Beastfly,bone_east_08,1921.55,1515.3,1921.55,1515.3,Room anchor,No unique target measured. Retained original room reference.,,,
+gaunt:bone-bottom,gaunt:bone-bottom,Chapel of the Wanderer,chapel_wanderer,344.7,1479.6,345.26,1481.71,Interior entrance,entrances / chapel_wanderer,,,
+gaunt:karmelita,gaunt:karmelita,Arena Battle,memory_ant_queen,2155.5,1297.3,2157.35,1297.5,Memory access,entrances / ant_queen,,,
+gaunt:greymoor-4,gaunt:greymoor-4,Halfway Home,ant_08,1595.7,1184.3,1595.7,1184.3,Room anchor,No unique target measured. Retained original room reference.,,,
+gaunt:greymoor-5,gaunt:greymoor-5,Chapel of the Reaper,greymoor_20c,1311.8,1179.5,1312.34,1181.22,Interior entrance,entrances / greymoor_20c,,,
+gaunt:coral-tower-1,gaunt:coral-tower-1,Coral Tower,memory_coral_tower,283.4,741.6,287.0,742.28,Memory access,entrances / coral_tower_01,,,
+gaunt:coral-tower-2,gaunt:coral-tower-2,Coral Tower,memory_coral_tower,283.4,741.6,287.0,742.28,Memory access,entrances / coral_tower_01,,,
+gaunt:coral-tower-3,gaunt:coral-tower-3,Coral Tower,memory_coral_tower,283.4,741.6,287.0,742.28,Memory access,entrances / coral_tower_01,,,
+gaunt:khann,gaunt:khann,Coral Tower,memory_coral_tower,283.4,741.6,287.0,742.28,Memory access,entrances / coral_tower_01,,,
+gaunt:sinners-road-1,gaunt:sinners-road-1,Arena Battle,dust_06,1932.0,982.3,1932.0,982.3,Room anchor,No unique target measured. Retained original room reference.,,,
+gaunt:whiteward-1,gaunt:whiteward-1,Arena Battle,ward_09,1421.8,772.1,1420.33,770.26,Interior entrance,entrances / ward_09,,,
+gaunt:unravelled,gaunt:unravelled,Arena Battle,ward_02_boss,1204.25,795.8,1184.8,822.6,Arena reference,boss:the-unravelled and piece:112 / Ward_02_Boss,,,
+journal:savage-beastfly,journal:savage-beastfly,Savage Beastfly,ant_19,1765.7,1350.0,1758.39,1349.99,Interior entrance,entrances / ant_19,26.0,34.8,pickups / NAME_BONE_FLYER_GIANT
+journal:vicious-caranid,journal:vicious-caranid,Vicious Caranid,ant_19,1765.7,1350.0,1758.39,1349.99,Interior entrance,entrances / ant_19,60.8,54.1,pickups / NAME_BONE_CIRCLER_VICIOUS
+journal:winged-pilgrim,journal:winged-pilgrim,Winged Pilgrim,chapel_wanderer,344.7,1479.6,345.26,1481.71,Interior entrance,entrances / chapel_wanderer,48.4,57.7,pickups / NAME_PILGRIM_FLY
+journal:forebrothers-signis-and-gron,journal:forebrothers-signis-and-gron,Forebrothers Signis & Gron,dock_09,1493.8,1587.6,1493.8,1587.6,Room anchor,No unique target measured. Retained original room reference.,,,
+journal:skarrlid,journal:skarrlid,Skarrlid,ant_08,1595.7,1184.3,1595.7,1184.3,Room anchor,No unique target measured. Retained original room reference.,39.0,60.9,pickups / NAME_BONE_HUNTER_TINY
+journal:last-claw,journal:last-claw,Last Claw,memory_ant_queen,2155.5,1297.3,2157.35,1297.5,Memory access,entrances / ant_queen,78.1,39.7,pickups / NAME_BONE_HUNTER_CHIEF
+journal:skarrsinger-karmelita,journal:skarrsinger-karmelita,Skarrsinger Karmelita,memory_ant_queen,2155.5,1297.3,2157.35,1297.5,Memory access,entrances / ant_queen,74.5,43.0,pickups / NAME_HUNTER_QUEEN
+journal:mite,journal:mite,Mite,ant_08,1595.7,1184.3,1595.7,1184.3,Room anchor,No unique target measured. Retained original room reference.,48.7,54.5,pickups / NAME_MITE
+journal:wraith,journal:wraith,Wraith,dust_maze_01,1587.9,973.3,1587.9,973.3,Room anchor,No unique target measured. Retained original room reference.,,,
+journal:shellwood-gnat,journal:shellwood-gnat,Shellwood Gnat,shellwood_01,1038.75,1206.85,1038.75,1206.85,Room anchor,No unique target measured. Retained original room reference.,,,
+journal:nyleth,journal:nyleth,Nyleth,shellwood_11b_memory,713.3,993.6,712.53,995.18,Memory access,entrances / shellwood_11b,8.4,68.2,pickups / NAME_FLOWER_QUEEN
+journal:last-judge,journal:last-judge,Last Judge,coral_judge_arena,777.45,897.8,777.45,897.8,Room anchor,No unique target measured. Retained original room reference.,,,
+journal:driznarga,journal:driznarga,Driznarga,memory_coral_tower,283.4,741.6,287.0,742.28,Memory access,entrances / coral_tower_01,55.6,64.1,pickups / NAME_CORAL_CONCH_SHOOTER_HEAVY
+journal:crustcrawler,journal:crustcrawler,Crustcrawler,memory_coral_tower,283.4,741.6,287.0,742.28,Memory access,entrances / coral_tower_01,57.5,54.3,pickups / NAME_CORAL_GOOMBAS
+journal:kai,journal:kai,Kai,memory_coral_tower,283.4,741.6,287.0,742.28,Memory access,entrances / coral_tower_01,49.2,59.2,pickups / NAME_CORAL_SWIMMER_FAT
+journal:spinebeak-kai,journal:spinebeak-kai,Spinebeak Kai,memory_coral_tower,283.4,741.6,287.0,742.28,Memory access,entrances / coral_tower_01,47.8,64.9,pickups / NAME_POKE_SWIMMER
+journal:steelspine-kai,journal:steelspine-kai,Steelspine Kai,memory_coral_tower,283.4,741.6,287.0,742.28,Memory access,entrances / coral_tower_01,51.2,51.2,pickups / NAME_SPIKE_SWIMMER
+journal:yuma,journal:yuma,Yuma,memory_coral_tower,283.4,741.6,287.0,742.28,Memory access,entrances / coral_tower_01,84.9,46.0,pickups / NAME_CORAL_SWIMMER_SMALL
+journal:yumama,journal:yumama,Yumama,memory_coral_tower,283.4,741.6,287.0,742.28,Memory access,entrances / coral_tower_01,56.4,59.9,pickups / NAME_CORAL_BIG_JELLYFISH
+journal:karaka,journal:karaka,Karaka,memory_coral_tower,283.4,741.6,287.0,742.28,Memory access,entrances / coral_tower_01,56.2,50.8,pickups / NAME_CORAL_WARRIOR
+journal:kakri,journal:kakri,Kakri,memory_coral_tower,283.4,741.6,287.0,742.28,Memory access,entrances / coral_tower_01,38.3,51.8,pickups / NAME_CORAL_FLYER
+journal:yago,journal:yago,Yago,memory_coral_tower,283.4,741.6,287.0,742.28,Memory access,entrances / coral_tower_01,50.5,60.3,pickups / NAME_CORAL_FLYER_THROW
+journal:karak-gor,journal:karak-gor,Karak Gor,memory_coral_tower,283.4,741.6,287.0,742.28,Memory access,entrances / coral_tower_01,59.6,51.2,pickups / NAME_CORAL_BRAWLER
+journal:alita,journal:alita,Alita,memory_coral_tower,283.4,741.6,287.0,742.28,Memory access,entrances / coral_tower_01,37.8,60.2,pickups / NAME_CORAL_HUNTER
+journal:corrcrust-karaka,journal:corrcrust-karaka,Corrcrust Karaka,memory_coral_tower,283.4,741.6,287.0,742.28,Memory access,entrances / coral_tower_01,49.4,65.0,pickups / NAME_CORAL_BUBBLE_BRUTE
+journal:crust-king-khann,journal:crust-king-khann,Crust King Khann,memory_coral_tower,283.4,741.6,287.0,742.28,Memory access,entrances / coral_tower_01,55.2,97.9,pickups / NAME_CORAL_KING
+journal:voltvyrm,journal:voltvyrm,Voltvyrm,coral_29,504.1,720.3,505.16,720.61,Interior entrance,entrances / coral_29,57.3,36.0,pickups / NAME_ZAP_CORE_ENEMY
+journal:giant-drapemite,journal:giant-drapemite,Giant Drapemite,hang_06_bank,1234.6,507.6,1234.73,507.36,Interior entrance,entrances / hang_06_bank,82.0,24.3,pickups / NAME_UNDERSTORE_MITE_GIANT
+journal:clawmaiden,journal:clawmaiden,Clawmaiden,hang_14,1255.9,484.4,1253.38,483.46,Interior entrance,entrances / hang_14,24.6,22.4,pickups / NAME_SONG_HANDMAIDEN
+journal:surgeon,journal:surgeon,Surgeon,ward_09,1421.8,772.1,1420.33,770.26,Interior entrance,entrances / ward_09,34.7,22.9,pickups / NAME_SONG_PILGRIM_02
+journal:cogwork-underfly,journal:cogwork-underfly,Cogwork Underfly,under_13,1359.0,905.2,1354.05,869.29,Projected object,pickups / NAME_UNDERSTORE_AUTOMATON,,,
+journal:cogwork-dancers,journal:cogwork-dancers,Cogwork Dancers,cog_dancers,1373.1,526.7,1373.1,526.7,Room anchor,No unique target measured. Retained original room reference.,,,
+journal:freshfly,journal:freshfly,Freshfly,slab_16b,716.4,526.4,710.77,532.63,Interior entrance,entrances / slab_16b,76.1,48.4,pickups / NAME_SLAB_FLY_SMALL_FRESH
+journal:broodmother,journal:broodmother,Broodmother,slab_16b,716.4,526.4,710.77,532.63,Interior entrance,entrances / slab_16b,,,
+journal:mnemonord,journal:mnemonord,Mnemonord,peak_06,542.6,500.6,548.17,505.21,Interior entrance,entrances / peak_06,,,
+journal:winged-lifeseed,journal:winged-lifeseed,Winged Lifeseed,bay_island_basement_03,3240.4,455.9,3240.4,455.9,Room anchor,No unique target measured. Retained original room reference.,,,
+journal:clover-dancers,journal:clover-dancers,Clover Dancers,clover_10,2383.1,1050.3,2383.1,1050.3,Room anchor,No unique target measured. Retained original room reference.,,,
+journal:gloomsac,journal:gloomsac,Gloomsac,abyss_02,1477.45,1804.55,1477.45,1804.55,Room anchor,No unique target measured. Retained original room reference.,,,
+journal:wingmould,journal:wingmould,Wingmould,tut_04,479.1,1483.9,480.51,1488.16,Interior entrance,entrances / tut_04,,,
+journal:garpid,journal:garpid,Garpid,cradle_destroyed_challenge_01,1372.5,132.8,1372.5,132.8,Room anchor,No unique target measured. Retained original room reference.,,,
+journal:imoba,journal:imoba,Imoba,cradle_destroyed_challenge_01,1372.5,132.8,1372.5,132.8,Room anchor,No unique target measured. Retained original room reference.,68.5,78.8,pickups / NAME_SPIKE_LAZY_FLYER
+journal:skrill,journal:skrill,Skrill,abandoned_town,1372.5,112.0,1372.5,112.0,Room anchor,No unique target measured. Retained original room reference.,44.9,19.4,pickups / NAME_SURFACE_SCUTTLER
+journal:bell-eater,journal:bell-eater,Bell Eater,belltown_basement,1196.6,1242.4,1198.23,1238.74,Interior entrance,entrances / belltown_basement,,,
+journal:first-sinner,journal:first-sinner,First Sinner,slab_10b,842.3,712.4,842.48,709.73,Interior entrance,entrances / slab_10b,,,
+journal:phantom,journal:phantom,Phantom,organ_01,1727.2,917.3,1719.92,904.77,Interior entrance,entrances / organ_01,48.4,45.5,pickups / NAME_PHANTOM
+npc:gilly:ant_queen:None,npc:gilly:ant_queen:None,Gilly,ant_queen,2155.5,1297.3,2157.35,1297.5,Interior entrance,entrances / ant_queen,,,
+npc:hh-patron-left:halfway_01:None,npc:hh-patron-left:halfway_01:None,Aged Pilgrim,halfway_01,1595.9,1163.3,1606.54,1164.54,Interior entrance,entrances / halfway_01,,,
+npc:hh-patron-right:halfway_01:None,npc:hh-patron-right:halfway_01:None,Exhausted Pilgrim,halfway_01,1595.9,1163.3,1606.54,1164.54,Interior entrance,entrances / halfway_01,,,
+npc:hunter-fan:coral_29:None,npc:hunter-fan:coral_29:None,Nuu,coral_29,504.1,720.3,505.16,720.61,Interior entrance,entrances / coral_29,,,
+npc:huntress-runt:room_huntress:None,npc:huntress-runt:room_huntress:None,Runt,room_huntress,1919.0,579.8,1925.54,579.68,Interior entrance,entrances / room_huntress,,,
+npc:little-pilgrim-n:bone_east_10_room:None,npc:little-pilgrim-n:bone_east_10_room:None,Pilby,bone_east_10_room,1914.6,1382.3,1918.6,1388.67,Interior entrance,entrances / bone_east_10_room,,,
+npc:mask-maker:peak_mask_maker:None,npc:mask-maker:peak_mask_maker:None,Mask Maker,peak_mask_maker,295.5,351.7,296.92,352.38,Interior entrance,entrances / peak_mask_maker,,,
+npc:mr-mushroom:cradle_destroyed_challenge_01:None,npc:mr-mushroom:cradle_destroyed_challenge_01:None,Mister Mushroom,cradle_destroyed_challenge_01,1372.5,132.8,1372.5,132.8,Room anchor,No unique target measured. Retained original room reference.,60.7,93.6,SilksongCompletionMap / cradle_destroyed_challenge_01:Mr Mushroom NPC
+npc:sherma:ward_09:None,npc:sherma:ward_09:None,Sherma,ward_09,1421.8,772.1,1420.33,770.26,Interior entrance,entrances / ward_09,,,
+npc:sherma-pilgrim:halfway_01:None,npc:sherma-pilgrim:halfway_01:None,Weary Pilgrim,halfway_01,1595.9,1163.3,1606.54,1164.54,Interior entrance,entrances / halfway_01,,,
+npc:slab-prisoner:slab_cell_creature:None,npc:slab-prisoner:slab_cell_creature:None,Old Penitent,slab_cell_creature,816.5,605.5,820.69,609.88,Interior entrance,entrances / slab_cell_creature,,,
+npc:snail-shamans:tut_04:None,npc:snail-shamans:tut_04:None,Snail Shamans,tut_04,479.1,1483.9,480.51,1488.16,Interior entrance,entrances / tut_04,,,
+person:pinstress,person:pinstress,Pinstress,room_pinstress,303.5,1005.6,302.08,1009.24,Interior entrance,entrances / room_pinstress,,,
+person:loddie,person:loddie,Loddie,bone_12,1159.6,1417.0,1158.61,1420.66,Interior entrance,entrances / bone_12,,,
+shop:mort:0,shop:mort:0,Mort,bone_east_10_room,1914.6,1382.3,1918.6,1388.67,Interior entrance,entrances / bone_east_10_room,,,
+shop:shakra:0,shop:shakra:0,Shakra,ant_04_mid,1402.1,1355.45,1462.3,1358.7,Merged duplicate,shakra:0,,,
+shop:shakra:1,shop:shakra:1,Shakra,ant_20,1707.6,1357.55,1682.7,1370.4,Merged duplicate,shakra:1,,,
+shop:shakra:2,shop:shakra:2,Shakra,belltown,1173.3,1213.85,1214.3,1225.8,Merged duplicate,shakra:2,,,
+shop:shakra:3,shop:shakra:3,Shakra,bone_04,821.55,1385.3,773.5,1386,Merged duplicate,shakra:3,,,
+shop:shakra:4,shop:shakra:4,Shakra,bone_east_01,1401.45,1461.2,1396.9,1486.3,Merged duplicate,shakra:4,,,
+shop:shakra:5,shop:shakra:5,Shakra,bone_east_21,1878.7,1487.8,1877.7,1492.3,Merged duplicate,shakra:5,,,
+shop:shakra:6,shop:shakra:6,Shakra,bonetown,583.15,1437.65,701.9,1454.4,Merged duplicate,shakra:6,,,
+shop:shakra:7,shop:shakra:7,Shakra,coral_12,656.3,1042.2,671.7,1064.1,Merged duplicate,shakra:7,,,
+shop:shakra:8,shop:shakra:8,Shakra,coral_40,471.0,832.15,458.6,833.6,Merged duplicate,shakra:8,,,
+shop:shakra:9,shop:shakra:9,Shakra,crawl_01,509.55,1299.6,475.8,1304.8,Merged duplicate,shakra:9,,,
+shop:shakra:10,shop:shakra:10,Shakra,dust_10,1688.25,1036.15,1713.1,1032.4,Merged duplicate,shakra:10,,,
+shop:shakra:11,shop:shakra:11,Shakra,greymoor_02,1926.65,1125.65,1944.4,1179.6,Merged duplicate,shakra:11,,,
+shop:shakra:12,shop:shakra:12,Shakra,greymoor_08,1344.9,1229.75,1310.9,1240.8,Merged duplicate,shakra:12,,,
+shop:shakra:13,shop:shakra:13,Shakra,peak_02,565.75,615.5,575.3,693,Merged duplicate,shakra:13,,,
+shop:shakra:14,shop:shakra:14,Shakra,shadow_23,2020.3,847.75,2028.9,849.4,Merged duplicate,shakra:14,,,
+shop:shakra:15,shop:shakra:15,Shakra,shellwood_01,1038.75,1206.85,1078.1,1239.4,Merged duplicate,shakra:15,,,
+shop:shakra:16,shop:shakra:16,Shakra,shellwood_16,890.65,1227.3,892.2,1228,Merged duplicate,shakra:16,,,
+shop:squill:0,shop:squill:0,Squill,bay_shop,2395.6,896.6,2393.75,900.47,Interior entrance,entrances / bay_shop,,,
+bell:bellShrineEnclave,bell:bellShrineEnclave,Bell Shrine,bellshrine_enclave,1659.2,550.7,1658.69,552.91,Interior entrance,entrances / bellshrine_enclave,,,
+giver:Bone_East_Umbrella,giver:Bone_East_Umbrella,Seamstress,bone_east_umbrella,2019.1,1513.6,2015.95,1512.39,Interior entrance,entrances / bone_east_umbrella,,,
+giver:Belltown_Room_doctor,giver:Belltown_Room_doctor,Yarnaby,belltown_room_doctor,1317.75,1119.55,1283.1,1135.5,Giver site,spots.XY / giver:belltown_room_doctor,,,
+giver:Crawl_08,giver:Crawl_08,Alchemist Zylotol,crawl_08,369.7,1288.5,370,1289.2,Giver site,spots.XY / giver:crawl_08,,,
+giver:Song_09b,giver:Song_09b,Loyal Mergwin,song_09b,1285.25,647.35,1304.9,615.7,Giver site,spots.XY / giver:song_09b,,,
+giver:Room_Huntress,giver:Room_Huntress,Huntress,room_huntress,1919.0,579.8,1925.54,579.68,Interior entrance,entrances / room_huntress,,,
+giver:Dust_Shack,giver:Dust_Shack,Crull And Benjin,dust_shack,1847.4,1009.4,1846.27,1011.12,Interior entrance,entrances / dust_shack,,,
+giver:Bone_10,giver:Bone_10,Fleamaster Mooshka,bone_10,987.25,1414.9,973.4,1428,Giver site,spots.XY / giver:bone_10,,,
+giver:Room_Witch,giver:Room_Witch,Greyroot,room_witch,902.25,1189.7,895.5,1197.2,Giver site,spots.XY / giver:room_witch,,,
+giver:Song_Enclave,giver:Song_Enclave,Caretaker,song_enclave,1654.15,544.45,1654.1,552,Giver site,spots.XY / giver:song_enclave,,,
+giver:Sprintmaster_Cave,giver:Sprintmaster_Cave,Sprintmaster Swift,sprintmaster_cave,2362.2,1356.5,2359.65,1352.21,Interior entrance,entrances / sprintmaster_cave,,,
+giver:Coral_37,giver:Coral_37,Steel Seer Zi,coral_37,726.45,1041.6,750.9,1043.4,Giver site,spots.XY / giver:coral_37,,,
+giver:Bone_Steel_Servant,giver:Bone_Steel_Servant,Sula,bone_steel_servant,251.95,1487.4,215.7,1499.8,Giver site,spots.XY / giver:bone_steel_servant,,,
+giver:Bay_Fort_12,giver:Bay_Fort_12,Meego,bay_fort_12,3293.9,669.2,3305,667.2,Giver site,spots.XY / giver:bay_fort_12,,,
+giver:Bay_Island_Tavern,giver:Bay_Island_Tavern,Peep,bay_island_tavern,2899.95,461.0,2887.1,462.4,Giver site,spots.XY / giver:bay_island_tavern,,,
+giver:Halfway_01:hunter_fan,giver:Halfway_01:hunter_fan,Nuu,halfway_01,1595.9,1163.3,1606.54,1164.54,Interior entrance,entrances / halfway_01,,,
+task:b9f45ca4f1cc27a913,task:9,Broodmother's Eye,slab_16b,716.4,526.4,710.77,532.63,Interior entrance,entrances / slab_16b,,,
+task:ad46af7e250168448b,task:12,Steel Spines,dust_shack,1847.4,1009.4,1846.27,1011.12,Interior entrance,entrances / dust_shack,,,
+task:4d851d6421afcfd327,task:50,Seeker's Soul,shadow_bilehaven_room,2029.3,621.8,2023.66,623.09,Interior entrance,entrances / shadow_bilehaven_room,,,
+task:a911187c59c53bcfb5,task:51,Vintage Nectar,ant_08,1595.7,1184.3,1595.7,1184.3,Room anchor,No unique target measured. Retained original room reference.,52.8,27.7,SilksongCompletionMap / ant_08:Collectable Item Pickup
+task:89cf3d1799203cbfc1,task:108,Passing of the Age,cradle_destroyed_challenge_01,1372.5,132.8,1372.5,132.8,Room anchor,No unique target measured. Retained original room reference.,,,
+task:c77379c5a33c78d1bf,task:116,Balm for the Wounded,ward_09,1421.8,772.1,1420.33,770.26,Interior entrance,entrances / ward_09,,,
+wish:Save the Fleas,wish:Save the Fleas,The Lost Fleas,bone_10,987.25,1414.9,973.4,1428,Giver site,spots.XY / giver:bone_10,,,
+wish:Save Courier Short,wish:Save Courier Short,My Missing Courier,belltown,1173.3,1213.85,1169,1239.2,Wishwall,spots.XY / board:belltown,,,
+wish:Save City Merchant,wish:Save City Merchant,The Wandering Merchant,song_enclave,1654.15,544.45,1663.4,553.5,Wishwall,spots.XY / board:song_enclave,,,
+wish:Wood Witch Curse,wish:Wood Witch Curse,Rite of Rebirth,room_witch,902.25,1189.7,895.5,1197.2,Giver site,spots.XY / giver:room_witch,,,
+wish:Save Courier Tall,wish:Save Courier Tall,My Missing Brother,belltown,1173.3,1213.85,1169,1239.2,Wishwall,spots.XY / board:belltown,,,
+wish:Doctor Curse Cure,wish:Doctor Curse Cure,Infestation Operation,belltown_room_doctor,1317.75,1119.55,1283.1,1135.5,Giver site,spots.XY / giver:belltown_room_doctor,,,
+wish:Save Sherma,wish:Save Sherma,Balm for the Wounded,song_enclave,1654.15,544.45,1663.4,553.5,Wishwall,spots.XY / board:song_enclave,,,
+wish:Shakra Final Quest,wish:Shakra Final Quest,Trail's End,belltown,1173.3,1213.85,1169,1239.2,Wishwall,spots.XY / board:belltown,,,
+wish:Save City Merchant Bridge,wish:Save City Merchant Bridge,The Lost Merchant,song_enclave,1654.15,544.45,1663.4,553.5,Wishwall,spots.XY / board:song_enclave,,,
+wish:Song Knight,wish:Song Knight,Final Audience,song_enclave,1654.15,544.45,1663.4,553.5,Wishwall,spots.XY / board:song_enclave,,,
+wish:Pinstress Battle,wish:Pinstress Battle,Fatal Resolve,room_pinstress,303.5,1005.6,302.08,1009.24,Interior entrance,entrances / room_pinstress,,,
+wish:Garmond Black Threaded,wish:Garmond Black Threaded,Hero's Call,belltown,1173.3,1213.85,1169,1239.2,Wishwall,spots.XY / board:belltown,,,
+wish:Tormented Trobbio,wish:Tormented Trobbio,"Pain, Anguish and Misery",song_enclave,1654.15,544.45,1663.4,553.5,Wishwall,spots.XY / board:song_enclave,,,
+wish:Bay Final Treasure Final,wish:Bay Final Treasure Final,Sea of Sorrow,bay_fort_12,3293.9,669.2,3305,667.2,Giver site,spots.XY / giver:bay_fort_12,,,
+wish:Obtain Lightning Shield,wish:Obtain Lightning Shield,Bugs Adrift,bay_island_tavern,2899.95,461.0,2887.1,462.4,Giver site,spots.XY / giver:bay_island_tavern,,,
+wish:Courier Bay Access Pt2,wish:Courier Bay Access Pt2,The Forgotten Sea,belltown,1173.3,1213.85,1165.2,1226.9,Giver site,spots.XY / giver:belltown,,,
+wish:Mossberry Collection 1,wish:Mossberry Collection 1,Berry Picking,mosstown_02c,781.45,1341.1,795.1,1342.8,Giver site,spots.XY / giver:mosstown_02c,,,
+wish:Shell Flowers,wish:Shell Flowers,Rite of the Pollip,room_witch,902.25,1189.7,895.5,1197.2,Giver site,spots.XY / giver:room_witch,,,
+wish:Shiny Bell Goomba,wish:Shiny Bell Goomba,Silver Bells,belltown,1173.3,1213.85,1169,1239.2,Wishwall,spots.XY / board:belltown,,,
+wish:Extractor Blue,wish:Extractor Blue,Alchemist's Assistant,crawl_08,369.7,1288.5,370,1289.2,Giver site,spots.XY / giver:crawl_08,,,
+wish:Great Gourmand,wish:Great Gourmand,Great Taste of Pharloom,song_09b,1285.25,647.35,1304.9,615.7,Giver site,spots.XY / giver:song_09b,,,
+wish:Extractor Blue Worms,wish:Extractor Blue Worms,Advanced Alchemy,crawl_08,369.7,1288.5,370,1289.2,Giver site,spots.XY / giver:crawl_08,,,
+wish:Bay Gull Eggs,wish:Bay Gull Eggs,Egg Gathering,bay_01,2408.45,866.55,2386.8,898.3,Wishwall,spots.XY / board:bay_01,,,
+wish:Retrieve Fishing Hooks,wish:Retrieve Fishing Hooks,Retrieve Squib Jigs,bay_01,2408.45,866.55,2386.8,898.3,Wishwall,spots.XY / board:bay_01,,,
+wish:Building Materials,wish:Building Materials,Bone Bottom Repairs,bonetown,583.15,1437.65,693.4,1470.1,Wishwall,spots.XY / board:bonetown,,,
+wish:Building Materials (Bridge),wish:Building Materials (Bridge),A Lifesaving Bridge,bonetown,583.15,1437.65,693.4,1470.1,Wishwall,spots.XY / board:bonetown,,,
+wish:Belltown House Start,wish:Belltown House Start,Restoration of Bellhart,belltown,1173.3,1213.85,1169,1239.2,Wishwall,spots.XY / board:belltown,,,
+wish:Belltown House Mid,wish:Belltown House Mid,Bellhart's Glory,belltown,1173.3,1213.85,1169,1239.2,Wishwall,spots.XY / board:belltown,,,
+wish:Building Materials (Statue),wish:Building Materials (Statue),An Icon of Hope,bonetown,583.15,1437.65,693.4,1470.1,Wishwall,spots.XY / board:bonetown,,,
+wish:Songclave Donation 1,wish:Songclave Donation 1,Building Up Songclave,song_enclave,1654.15,544.45,1663.4,553.5,Wishwall,spots.XY / board:song_enclave,,,
+wish:Songclave Donation 2,wish:Songclave Donation 2,Strengthening Songclave,song_enclave,1654.15,544.45,1663.4,553.5,Wishwall,spots.XY / board:song_enclave,,,
+wish:Bay Donation 1,wish:Bay Donation 1,Mercy for the Scoured,bay_01,2408.45,866.55,2386.8,898.3,Wishwall,spots.XY / board:bay_01,,,
+wish:Pilgrim Rags,wish:Pilgrim Rags,Garb of the Pilgrims,bonetown,583.15,1437.65,693.4,1470.1,Wishwall,spots.XY / board:bonetown,,,
+wish:Brolly Get,wish:Brolly Get,Flexile Spines,bone_east_umbrella,2019.1,1513.6,2015.95,1512.39,Interior entrance,entrances / bone_east_umbrella,,,
+wish:Crow Feathers,wish:Crow Feathers,Crawbug Clearing,halfway_01,1595.9,1163.3,1606.54,1164.54,Interior entrance,entrances / halfway_01,,,
+wish:Rock Rollers,wish:Rock Rollers,Volatile Flintbeetles,bonetown,583.15,1437.65,693.4,1470.1,Wishwall,spots.XY / board:bonetown,,,
+wish:Roach Killing,wish:Roach Killing,Roach Guts,dust_shack,1847.4,1009.4,1846.27,1011.12,Interior entrance,entrances / dust_shack,,,
+wish:Fine Pins,wish:Fine Pins,Fine Pins,song_enclave,1654.15,544.45,1663.4,553.5,Wishwall,spots.XY / board:song_enclave,,,
+wish:Song Pilgrim Cloaks,wish:Song Pilgrim Cloaks,Cloaks of the Choir,song_enclave,1654.15,544.45,1663.4,553.5,Wishwall,spots.XY / board:song_enclave,,,
+wish:Huntress Quest,wish:Huntress Quest,Broodfeast,room_huntress,1919.0,579.8,1925.54,579.68,Interior entrance,entrances / room_huntress,,,
+wish:Skull King,wish:Skull King,The Terrible Tyrant,bonetown,583.15,1437.65,693.4,1470.1,Wishwall,spots.XY / board:bonetown,,,
+wish:Beastfly Hunt,wish:Beastfly Hunt,Savage Beastfly,belltown,1173.3,1213.85,1169,1239.2,Wishwall,spots.XY / board:belltown,,,
+wish:Broodmother Hunt,wish:Broodmother Hunt,The Wailing Mother,song_enclave,1654.15,544.45,1663.4,553.5,Wishwall,spots.XY / board:song_enclave,,,
+wish:Destroy Thread Cores,wish:Destroy Thread Cores,Dark Hearts,belltown,1173.3,1213.85,1169,1239.2,Wishwall,spots.XY / board:belltown,,,
+wish:Ant Trapper,wish:Ant Trapper,The Hidden Hunter,belltown,1173.3,1213.85,1169,1239.2,Wishwall,spots.XY / board:belltown,,,
+wish:Giant Gull Hunt,wish:Giant Gull Hunt,Abersham the Insatiable,bay_island_tavern_interior,2888.95,506.85,2888.9,514.2,Giver site,spots.XY / giver:bay_island_tavern_interior,,,
+wish:Courier Delivery Bonebottom,wish:Courier Delivery Bonebottom,Bone Bottom Supplies,belltown,1173.3,1213.85,1165.2,1226.9,Giver site,spots.XY / giver:belltown,,,
+wish:Courier Delivery Pilgrims Rest,wish:Courier Delivery Pilgrims Rest,Pilgrim's Rest Supplies,belltown,1173.3,1213.85,1165.2,1226.9,Giver site,spots.XY / giver:belltown,,,
+wish:Courier Delivery Fleatopia,wish:Courier Delivery Fleatopia,Fleatopia Supplies,belltown,1173.3,1213.85,1165.2,1226.9,Giver site,spots.XY / giver:belltown,,,
+wish:Courier Delivery Songclave,wish:Courier Delivery Songclave,Songclave Supplies,belltown,1173.3,1213.85,1165.2,1226.9,Giver site,spots.XY / giver:belltown,,,
+wish:Courier Delivery Dustpens Slave,wish:Courier Delivery Dustpens Slave,Queen's Egg,belltown,1173.3,1213.85,1165.2,1226.9,Giver site,spots.XY / giver:belltown,,,
+wish:Courier Delivery Mask Maker,wish:Courier Delivery Mask Maker,Liquid Lacquer,belltown,1173.3,1213.85,1165.2,1226.9,Giver site,spots.XY / giver:belltown,,,
+wish:Courier Delivery Fixer,wish:Courier Delivery Fixer,Survivor's Camp Supplies,belltown,1173.3,1213.85,1165.2,1226.9,Giver site,spots.XY / giver:belltown,,,
+wish:Courier Delivery Bay,wish:Courier Delivery Bay,Pharloom Bay Supplies,belltown,1173.3,1213.85,1165.2,1226.9,Giver site,spots.XY / giver:belltown,,,
+wish:Journal,wish:Journal,Bugs of Pharloom,halfway_01,1595.9,1163.3,1606.54,1164.54,Interior entrance,entrances / halfway_01,,,
+wish:Soul Snare Pre,wish:Soul Snare Pre,Silk and Soul,belltown,1173.3,1213.85,1169,1239.2,Wishwall,spots.XY / board:belltown,,,
+wish:Sprintmaster Race,wish:Sprintmaster Race,Fastest in Pharloom,sprintmaster_cave,2362.2,1356.5,2359.65,1352.21,Interior entrance,entrances / sprintmaster_cave,,,
+wish:Mr Mushroom,wish:Mr Mushroom,Passing of the Age,aqueduct_05,2352.35,542.6,2409.8,515,Giver site,spots.XY / giver:aqueduct_05,,,
+wish:Steel Sentinel Pt2,wish:Steel Sentinel Pt2,A Vassal Lost,bone_steel_servant,251.95,1487.4,215.7,1499.8,Giver site,spots.XY / giver:bone_steel_servant,,,
+cocoon:Bonegrave,cocoon:Bonegrave,Plasmium Cocoon,bonegrave,309.8,1452.2,309.8,1452.2,Room anchor,No unique target measured. Retained original room reference.,,,
+cocoon:Crawl_03,cocoon:Crawl_03,Plasmium Cocoon,crawl_03,353.3,1328.95,353.3,1328.95,Room anchor,No unique target measured. Retained original room reference.,,,
+cocoon:Crawl_09,cocoon:Crawl_09,Plasmium Cocoon,crawl_09,314.2,1399.7,314.2,1399.7,Room anchor,No unique target measured. Retained original room reference.,,,

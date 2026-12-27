@@ -1,0 +1,66 @@
+{
+ "Points of Interest": {
+  "Bellway Station": 12,
+  "Bench": 101,
+  "NPC": 155,
+  "Plasmium Cocoon": 5,
+  "Point of Interest": 12,
+  "Vendor": 26,
+  "Ventrica Station": 7,
+  "Void Mass": 46
+ },
+ "Collectibles": {
+  "Arcane Egg": 1,
+  "Bone Scroll": 5,
+  "Choral Commandment": 5,
+  "Lost Flea": 30,
+  "Mask Shard": 20,
+  "Memento": 14,
+  "Memory Locket": 23,
+  "Psalm Cylinder": 7,
+  "Rune Harp": 3,
+  "Silk Heart": 3,
+  "Spool Fragment": 18,
+  "Weaver Effigy": 3,
+  "Reelbug": 60
+ },
+ "Items": {
+  "Area Map": 35,
+  "Craftmetal": 8,
+  "Pale Oil": 3,
+  "Rosary": 122,
+  "Rosary String": 38,
+  "Shard Bundle": 24,
+  "Shell Shards": 89,
+  "Silkeater": 11
+ },
+ "Equipment": {
+  "Ability": 11,
+  "Crest": 7,
+  "Silk Skill": 6,
+  "Tool": 62,
+  "Upgrade": 16
+ },
+ "Enemies": {
+  "Arena Battle": 36,
+  "Boss": 53,
+  "Journal Entry": 264
+ },
+ "Quests": {
+  "Objective": 22,
+  "Quest Item": 84,
+  "Wish": 56
+ },
+ "Other": {
+  "Achievement": 56,
+  "Breakable Surface": 246,
+  "Easter Egg": 5,
+  "Lever": 63,
+  "Locked Door": 101,
+  "Lore": 93,
+  "Miscellaneous": 153,
+  "Needolin Door": 5,
+  "Shortcut": 26,
+  "Silk Wall": 2
+ }
+}

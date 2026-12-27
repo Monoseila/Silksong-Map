@@ -1,0 +1,116 @@
+# Stable slug | scene or measured landmark | short label | independent field note
+[Tablet]
+forge|room_forge|Forge dispatch ledger|Look by the forge for the order listing shipments at two bell tolls.
+marrow|bone_18|A pilgrim’s account of the Haunting|Read the account of an illness spreading through the air and water.
+station|bone_east_10_church|Damaged pilgrim inscription|Check the rest station for the damaged welcome to travellers.
+east|belltown_06|Bellhart welcome · east|Read the settlement notice on the eastern approach.
+west|belltown_07|Bellhart welcome · west|The western approach repeats the welcome for pilgrims.
+worker|greymoor_16|Workers’ litany|Look for the workers’ prayer about gathering and spinning thread.
+atla|weave_08|Atla’s preparations|Inspect the writing about working away from watchful eyes.
+foundations|bone_01c|Foundations of the kingdom|Find the pilgrim inscription about the shells below the road.
+offering|mosstown_02|Offering to a Weaver|Look for the dedication to a protective Weaver in Mosshome.
+harvest|greymoor_03|Harvest ledger|Read the quotas for the two thread shipments near Halfway Home.
+grave|shellgrave|Shellgrave memorial|Find the epitaph asking passers-by to sing for the dead.
+judgement|coral_19|The pilgrims’ trial|Read the warning about the ascent through the Blasted Steps.
+arbiter|coral_36|The arbiter’s duty|Check the side room for the commission to stand guard.
+confess|under_06|Confession booth|Check the booth in Underworks. The response changes with its condition.
+playbill|library_13|Invitation to the Stage|Look for the invitation near Trobbio’s arena.
+verses|library_13b|Trobbio’s theatrical verse|Search the writing in the room adjoining the Stage.
+protest|library_13b|A protest in the Vaults|Look for a separate message of protest near the theatrical writings.
+memorium|arborium_01|Founding of the Memorium|Inspect the dedication to the institution.
+failure|arborium_03|Memorium containment report|Look for the report comparing the condition of preserved habitats.
+hatred|shadow_18|Stilkin inscription · hatred|Find the inscription about the light and its followers.
+shells|shadow_08|Stilkin inscription · shells|Check the writing about taking possession of shells and souls.
+whiteward|ward_03|Whiteward oath|Look for the healers’ pledge in Whiteward.
+fay|peak_10|Summit instructions|Find the Weaver message concerning the summit.
+eighth|slab_19b|Sentence of the eighth penitent|Inspect the prisoner record that prescribes chains.
+fourth|slab_19b|Sentence of the fourth penitent|Inspect the separate sentence concerning gluttony.
+first|slab_10c|Sentence of the first penitent|Look for the First Sinner’s record.
+tubes|tube_hub|Worker safety notice|Read the transit warning in the Cradle.
+sandsea|cradle_02b|Capture record · Sandsea Waste|Check the cages for the Sandsea expedition report.
+black|cradle_02b|Capture record · Blackbarre|Check the cages for the second capture report.
+city|cradle_02b|Capture record · beneath the city|Find the report about the search under a city.
+herald|@wish:Mr Mushroom|The Herald’s riddle|Read the clues to the Herald’s route at Pale Lake.
+lake|aqueduct_05|Pale Lake inscription|Check the lakeshore for writing about three sisters.
+river|coral_25|The river of Karak|Look for the verse about water and coral.
+void|abyss_06|Plea to the Void|Search the inscription about surrendering fear and desire.
+silence|abyss_11|The silent presence|Inspect the writing about a presence in the dark.
+seed|shellwood_22|Tribute to the seed|Read the dedication inside the Grand Gate building.
+roots|shellwood_10|The Weaver and the forest|Look for the protective verse in Shellwood.
+princes|clover_04b|The two princes|Read the account of the paired dancers in Verdania.
+fonts|clover_18|The three fountains|Examine the shrine inscription before and after activating the fountains.
+[Needolin]
+zango|@boss:plasmified-zango|Zango’s last thoughts|Play beside Zango’s remains after the encounter.
+murglin|@extra:1065|Murglin workbench|Play at the bench where the Ruined Tool is collected.
+forge|@tools:flintslate|Flintslate workbench|Play at the workbench used to obtain Flintslate.
+snare|@tools:snare-setter|Snare Setter workbench|Play at the Snare Setter pickup in Weavenest Atla.
+reaper|@crests:reaper|Chapel of the Reaper|Go inside the chapel and play near the crest.
+wanderer|@crests:wanderer|Chapel of the Wanderer|Enter the chapel and listen to its refrain.
+beast|@crests:beast|Chapel of the Beast|Enter the chapel and play near the remains by the crest.
+architect|@crests:architect|Chapel of the Architect|Play inside the chapel where the Architect Crest is obtained.
+chapel|@poi:ruined-chapel|Ruined Chapel|Play inside the ruined sanctuary.
+organ|@poi:organ_01|Phantom’s tank|Enter Exhaust Organ and play by the tank.
+bellhart|belltown|Bellhart refrain|Play in the settlement. Listen again in Act 3 for a different verse.
+bottom|bonetown|Bone Bottom refrain|Play in town before and during Act 3 to compare the two versions.
+song|song_enclave|Songclave refrain|Listen in the settlement. Its song changes in Act 3.
+bonegrave|bonegrave|Bonegrave lament|Play in the graveyard.
+halfway|@poi:halfway_01|Halfway Home refrain|Play inside the inn. The verse changes in Act 3.
+rest|@poi:bone_east_10_room|Pilgrim’s Rest refrain|Play inside the shelter before or during Act 3.
+fleas|@caravan:Aqueduct_05:2326-569|Fleatopia refrain|Listen at the settled caravan. The act and the festival affect the song.
+pilby|tut_01|Pilby’s resting place|Play by Pilby’s remains after the funeral if the Skull Tyrant killed him.
+gurr|@boss:gurr-the-outcast|Gurr’s trophies|Search left of the arena and play by the mounted specimens.
+karmelita|@boss:skarrsinger-karmelita|Karmelita’s memory|Enter the memory and play inside. The marker points to access.
+seed|shellwood_22|Nyleth’s statue|Play at the statue before learning Elegy of the Deep.
+nyleth|@boss:nyleth|Nyleth’s memory|Play inside the memory entered at Grand Gate.
+pilgrim|@extra:0|Fallen pilgrim|Play beside the pilgrim’s remains in Greymoor.
+steps|coral_19|Pilgrims at the ascent|Play by the group of fallen pilgrims near the start of the climb.
+shellgrave|shellgrave|Shellgrave lament|Play at the burial ground near the memorial.
+khann|@poi:coral_tower_01|Crust King’s remains|Play in front of Khann before learning Elegy of the Deep.
+tower|@boss:crust-king-khann|Karak memory · threshold|Play at the entrance inside the memory.
+karak|@boss:crust-king-khann|Karak memory · river song|After crossing the threshold, listen further inside the memory.
+choir|song_07|Choirbugs near Jubilana|Listen at the bodies in the room where Jubilana needs help.
+kitchen|song_09b|Mergwin’s kitchen|Play in the kitchen to the right of the dining room.
+cages|cradle_02b|Voices by the cages|Look for the choirbugs’ remains in the cage room.
+hang|shadow_16|Hanging bodies|Play under the hanging remains in Bilewater.
+warden|shadow_21|Fallen Wardenfly|Check the Wardenfly remains before Act 3 if present. Check after reaching the top of the Slab and before the upper-left gauntlet.
+wisp|@piece:64|Underworkers in Wisp Thicket|Play by the workers’ remains near the Craftmetal.
+prison|slab_12|View from the Slab|Listen beside the corpse at the window looking out at the Citadel.
+cell|@boss:first-sinner|First Sinner’s cell|Enter the cell and play inside.
+crew|@shop:twelfth-architect:0|Workshop choruses|Play beside the Choruses near the Twelfth Architect.
+hidden|@extra:1406|Hidden workshop remains|Search behind the breakable wall for the group of dead Architects.
+loam|@npc:large-cog-work:under_03d:1192.9|Loam’s final refrain|Return to the treadmill after Loam dies and play by his remains.
+styx|dust_11|Above Styx’s farm|Look above the farm for the place to play.
+chef|@boss:disgraced-chef-lugoli|Above Lugoli’s kitchen|Play in the space over the arena.
+sister|aqueduct_03|The third pin-sister|Play beside the pin-sister’s remains.
+desk|aqueduct_07|Bodies near the desk|Locate the desk in the Ducts and play beside the nearby remains.
+white|ward_05|Below the operating theatre|After defeating the Unravelled, play in the pit below the theatre.
+worm|crawl_01|Wormways pilgrim|Play beside the fallen pilgrim.
+zylotol|@giver:Crawl_08|Zylotol in a trance|Listen while the alchemist is catatonic.
+threshold|clover_01|Lost Verdania · entrance|Play just inside the memory.
+palace|@npc:green-prince:clover_04b:2391.7|Verdanian palace|Listen inside the palace in the memory.
+captain|@npc:bay-pirate-boss:bay_fort_12:3305|Captain at the telescope|Play beside Blueblood while he watches Saltbreak Manor through the telescope.
+siphon|@extra:9|Silk Siphon voices|Play around the Silk Siphon, then directly in front of it for a different response.
+crank|library_12b|Above Exhaust Organ|Play beside the Undercrank’s remains above the organ.
+control|hang_06|Clawmaiden control room|Listen at the Silk core in the hidden control room.
+[Easter Egg]
+widow|@bench:Belltown:1158-1215|A strange awakening|Before defeating Widow, rest on the Bellhart bench and reload the game. Look above the bench.
+quill|!quill|Trobbio’s red quill|If you have no quill, inspect Trobbio’s desk beside the Stage. The variant changes in Act 3.
+curse|!cages|The curse fights back|If a Wardenfly catches Hornet while she is Cursed, vines interrupt the capture. Next cycles through possible ambushes.
+sprouts|@npc:green-prince:clover_04b:2391.7|New growth in Verdania|After claiming the Conjoined Heart, return to the princes’ bodies in present-day Verdania and look for new shoots.
+[Miscellaneous]
+start|tut_01|Opening cavern|Return to the cavern where Hornet began her journey. The pin identifies the room.
+trap|shadow_15|Bilewater bench trap|A bench here conceals a trap. Take care when approaching it.
+cage|slab_03|Inside the Slab|The prison where Hornet wakes after being taken by a Wardenfly. Look for the cage.
+pebb|bone_09|Haunted Pebb|After Pebb leaves Bone Bottom, look for her on the pilgrimage route in the Marrow.
+mist|shadow_04|The Mist · eastern approach|Head toward the Mist. Inside, play the Needolin near Silk Flies and follow their movement.
+mist-west|dust_05|The Mist · western approach|Look for the route to the Mist from Sinner’s Road. Its rooms change as you travel.
+palace|@npc:green-prince:clover_04b:2391.7|Entry to the Verdania memory|Play Elegy of the Deep by the Green Prince to visit Lost Verdania.
+silk|song_04|Silk refill · west|Look for a machine that supplies Silk in the western Choral Chambers.
+silk-east|song_29|Silk refill · east|Check the eastern room for a Silk dispenser.
+statue-west|clover_02c|Orb chase · statue in the western caverns|Break the statue and follow the chain of lights before it fades.
+flower|clover_06|Orb chase · flower|Check the flower that releases a timed line of lights.
+statue|clover_21|Orb chase · statue trail|Look for a breakable statue and collect the lights in sequence.
+flower-two|clover_16|Orb chase · second flower|Start the timed sequence at the flower, separate from the statue in this room.
+statue-two|clover_16|Orb chase · statue near the flower|Find the breakable statue and follow the lights.
+cocoon|clover_11|Orb chase · cocoon|Look for the cocoon that starts a timed collection sequence.
+statue-four|clover_03|Orb chase · statue near the palace|Find the statue and collect the lights before the sequence resets.

@@ -1,0 +1,15 @@
+saves/
+backups/
+runtime/
+screenshots/
+*.dat
+*.prev
+*.pyd
+*.dll
+*.exe
+*.zip
+raw.json
+__pycache__/
+*.py[cod]
+.venv/
+.env*

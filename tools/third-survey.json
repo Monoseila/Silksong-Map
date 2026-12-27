@@ -1,0 +1,335 @@
+{
+ "discover:needolin:bellhart#0": {
+  "room": "belltown",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "relative": [
+   61.46,
+   13.71
+  ],
+  "point": [
+   1183.64,
+   1235.81
+  ],
+  "checksum": "09975e51442ddd0390c3e08739b4ef6869b78a2ed84099c44d4993acf2c3979f"
+ },
+ "discover:needolin:bottom#0": {
+  "room": "bonetown",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "relative": [
+   79.21,
+   16.19
+  ],
+  "point": [
+   662.22,
+   1462.97
+  ],
+  "checksum": "8d2898cbee349796f86bd9efeb28e1b6b7949671d7c3b0aa80e15f94fe28b282"
+ },
+ "discover:needolin:song#0": {
+  "room": "song_enclave",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "relative": [
+   45.83,
+   32.42
+  ],
+  "point": [
+   1650.22,
+   549.43
+  ],
+  "checksum": "f04b5bd626955166a0f5b2b41fc0a7f3c166a1c376b9315d0286d8a2ae88e2b7"
+ },
+ "discover:needolin:shellgrave#0": {
+  "room": "shellgrave",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "relative": [
+   41.96,
+   61.32
+  ],
+  "point": [
+   749.05,
+   1192.09
+  ],
+  "checksum": "5837452951a2dfdcded82270ca314d677bb62df8dd6e319e130e332e106c09f9"
+ },
+ "discover:needolin:bonegrave#0": {
+  "room": "bonegrave",
+  "feature": "Needolin listening zone",
+  "kind": "point",
+  "source": "Room Atlas",
+  "relative": [
+   62.79,
+   12.2
+  ],
+  "point": [
+   345.1,
+   1478.89
+  ],
+  "checksum": "5b0aaf185cc2105e6e3cfdab64fd9a6d794820c98557c851081bf50fb33f9b16"
+ },
+ "piece:38#0": {
+  "room": "bone_east_10_room",
+  "feature": "Mort’s shop interaction",
+  "kind": "point",
+  "source": "Room Atlas",
+  "relative": [
+   29.75,
+   23.91
+  ],
+  "point": null,
+  "checksum": "3131f3fb00543fdb0f9bc08a7c3f0988c114e3cf2850b23f28eb813304ec2057"
+ },
+ "piece:103#0": {
+  "room": "bone_east_10_room",
+  "feature": "Mort’s shop interaction",
+  "kind": "point",
+  "source": "Room Atlas",
+  "relative": [
+   29.75,
+   23.91
+  ],
+  "point": null,
+  "checksum": "3131f3fb00543fdb0f9bc08a7c3f0988c114e3cf2850b23f28eb813304ec2057"
+ },
+ "tools:weighted-belt#0": {
+  "room": "bone_east_10_room",
+  "feature": "Mort’s shop interaction",
+  "kind": "point",
+  "source": "Room Atlas",
+  "relative": [
+   29.75,
+   23.91
+  ],
+  "point": null,
+  "checksum": "3131f3fb00543fdb0f9bc08a7c3f0988c114e3cf2850b23f28eb813304ec2057"
+ },
+ "piece:38#1": {
+  "room": "coral_42",
+  "feature": "Grindle’s shop",
+  "kind": "point",
+  "source": "Room Atlas",
+  "relative": [
+   40.31,
+   66.97
+  ],
+  "point": [
+   461.82,
+   909.01
+  ],
+  "checksum": "0895894ba4959e32417c7cb2f0db19cce75cb31257a734599510b782905c7638"
+ },
+ "piece:103#1": {
+  "room": "coral_42",
+  "feature": "Grindle’s shop",
+  "kind": "point",
+  "source": "Room Atlas",
+  "relative": [
+   40.31,
+   66.97
+  ],
+  "point": [
+   461.82,
+   909.01
+  ],
+  "checksum": "0895894ba4959e32417c7cb2f0db19cce75cb31257a734599510b782905c7638"
+ },
+ "tools:curveclaw#0": {
+  "room": "ant_merchant",
+  "feature": "Mottled Skarr’s shop",
+  "kind": "point",
+  "source": "Room Atlas",
+  "relative": [
+   10.11,
+   56.23
+  ],
+  "point": [
+   1502.2,
+   1303.09
+  ],
+  "checksum": "b86362e6c23e6a0f38d1ec220a5c50f8bf32262f9c0d52d98e4830babc5e7912"
+ },
+ "lore:birth#0": {
+  "room": "coral_tower_01",
+  "feature": "Coral Tower tablet",
+  "kind": "point",
+  "source": "Room Atlas",
+  "relative": [
+   17.87,
+   32.77
+  ],
+  "point": null,
+  "checksum": "b43721b309b05628d4b5be0931ae6abd480a3617d8c7f06112ccc19cb6100262"
+ },
+ "discover:miscellaneous:start#0": {
+  "room": "tut_01",
+  "feature": "Original cage in the opening cave",
+  "kind": "point",
+  "source": "Room Atlas",
+  "relative": [
+   44.42,
+   4.36
+  ],
+  "point": [
+   609.89,
+   1568.84
+  ],
+  "checksum": "6df9a10f2f495dea166743fee4e8f2f0ed6dba566b178d07259b9a54543c9f70"
+ },
+ "secret:trobbio#0": {
+  "room": "library_13",
+  "feature": "Trobbio’s original stage position",
+  "kind": "landmark",
+  "source": "Room Atlas",
+  "relative": [
+   59.48,
+   29.25
+  ],
+  "point": [
+   1566.52,
+   693.02
+  ],
+  "checksum": "472b87dfe56323c36cf7ad51ad2c140c39de8e8dbbd76fb251e8590566efcbc6"
+ },
+ "candidate:sandsea#0": {
+  "room": "cradle_02b",
+  "feature": "Cradle inspection zone",
+  "kind": "candidate",
+  "source": "Room Atlas",
+  "relative": [
+   17.21,
+   65.4
+  ],
+  "point": [
+   1273.89,
+   269.84
+  ],
+  "checksum": "42e54b1482546a7e7327f0387cb6879f4f078ec8fad245ae746bf166db09e9ba"
+ },
+ "candidate:sandsea#1": {
+  "room": "cradle_02b",
+  "feature": "Cradle inspection zone",
+  "kind": "candidate",
+  "source": "Room Atlas",
+  "relative": [
+   16.1,
+   33.68
+  ],
+  "point": [
+   1273.34,
+   285.82
+  ],
+  "checksum": "42e54b1482546a7e7327f0387cb6879f4f078ec8fad245ae746bf166db09e9ba"
+ },
+ "candidate:sandsea#2": {
+  "room": "cradle_02b",
+  "feature": "Cradle inspection zone",
+  "kind": "candidate",
+  "source": "Room Atlas",
+  "relative": [
+   49.92,
+   15.98
+  ],
+  "point": [
+   1290.21,
+   294.75
+  ],
+  "checksum": "42e54b1482546a7e7327f0387cb6879f4f078ec8fad245ae746bf166db09e9ba"
+ },
+ "candidate:black#0": {
+  "room": "cradle_02b",
+  "feature": "Cradle inspection zone",
+  "kind": "candidate",
+  "source": "Room Atlas",
+  "relative": [
+   17.21,
+   65.4
+  ],
+  "point": [
+   1273.89,
+   269.84
+  ],
+  "checksum": "42e54b1482546a7e7327f0387cb6879f4f078ec8fad245ae746bf166db09e9ba"
+ },
+ "candidate:black#1": {
+  "room": "cradle_02b",
+  "feature": "Cradle inspection zone",
+  "kind": "candidate",
+  "source": "Room Atlas",
+  "relative": [
+   16.1,
+   33.68
+  ],
+  "point": [
+   1273.34,
+   285.82
+  ],
+  "checksum": "42e54b1482546a7e7327f0387cb6879f4f078ec8fad245ae746bf166db09e9ba"
+ },
+ "candidate:black#2": {
+  "room": "cradle_02b",
+  "feature": "Cradle inspection zone",
+  "kind": "candidate",
+  "source": "Room Atlas",
+  "relative": [
+   49.92,
+   15.98
+  ],
+  "point": [
+   1290.21,
+   294.75
+  ],
+  "checksum": "42e54b1482546a7e7327f0387cb6879f4f078ec8fad245ae746bf166db09e9ba"
+ },
+ "candidate:city#0": {
+  "room": "cradle_02b",
+  "feature": "Cradle inspection zone",
+  "kind": "candidate",
+  "source": "Room Atlas",
+  "relative": [
+   17.21,
+   65.4
+  ],
+  "point": [
+   1273.89,
+   269.84
+  ],
+  "checksum": "42e54b1482546a7e7327f0387cb6879f4f078ec8fad245ae746bf166db09e9ba"
+ },
+ "candidate:city#1": {
+  "room": "cradle_02b",
+  "feature": "Cradle inspection zone",
+  "kind": "candidate",
+  "source": "Room Atlas",
+  "relative": [
+   16.1,
+   33.68
+  ],
+  "point": [
+   1273.34,
+   285.82
+  ],
+  "checksum": "42e54b1482546a7e7327f0387cb6879f4f078ec8fad245ae746bf166db09e9ba"
+ },
+ "candidate:city#2": {
+  "room": "cradle_02b",
+  "feature": "Cradle inspection zone",
+  "kind": "candidate",
+  "source": "Room Atlas",
+  "relative": [
+   49.92,
+   15.98
+  ],
+  "point": [
+   1290.21,
+   294.75
+  ],
+  "checksum": "42e54b1482546a7e7327f0387cb6879f4f078ec8fad245ae746bf166db09e9ba"
+ }
+}

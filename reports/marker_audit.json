@@ -1,0 +1,9099 @@
+{
+  "summary": {
+    "Interior entrance": 159,
+    "Room anchor": 33,
+    "Projected object": 3,
+    "Memory access": 27,
+    "Arena reference": 1,
+    "Merged duplicate": 17,
+    "Giver site": 32,
+    "Wishwall": 30
+  },
+  "offsetReview": [
+    {
+      "id": "piece:8d77e7abcc9b14739f",
+      "name": "Memory Locket",
+      "scene": "belltown",
+      "xy": [
+        1177.2,
+        1190.7
+      ],
+      "distance": 9.8
+    },
+    {
+      "id": "tools:threefold-pin",
+      "name": "Threefold Pin",
+      "scene": "greymoor_15b",
+      "xy": [
+        2111.2,
+        1109.5
+      ],
+      "distance": 11.41,
+      "comparison": "greymoor_15b:Collectable Item Pickup (1)",
+      "difference": 0.0609
+    },
+    {
+      "id": "tools:voltvessels",
+      "name": "Voltvessels",
+      "scene": "arborium_07",
+      "xy": [
+        1608.8,
+        419.4
+      ],
+      "distance": 31.3,
+      "comparison": "arborium_07:Collectable Item Pickup Battle",
+      "difference": 0.0492
+    },
+    {
+      "id": "extra:32eec1461e7b83a3e5",
+      "name": "Silkeater",
+      "scene": "library_14",
+      "xy": [
+        1749.8,
+        593.2
+      ],
+      "distance": 10.32
+    },
+    {
+      "id": "extra:f388a5cfdd6e3e7b4a",
+      "name": "Shardillard",
+      "scene": "coral_38",
+      "xy": [
+        735.7,
+        838
+      ],
+      "distance": 20.5
+    },
+    {
+      "id": "extra:87afdb1fadbf18fc65",
+      "name": "Rosary Cache",
+      "scene": "bone_east_24",
+      "xy": [
+        2056.6,
+        1277.1
+      ],
+      "distance": 8.84
+    },
+    {
+      "id": "extra:7cb7c9b1846d187018",
+      "name": "Rosary Cache",
+      "scene": "bone_east_24",
+      "xy": [
+        2057.9,
+        1277.1
+      ],
+      "distance": 9.48
+    },
+    {
+      "id": "extra:da216d210deec27e95",
+      "name": "Rosary Cache",
+      "scene": "dock_02",
+      "xy": [
+        1606.8,
+        1546.1
+      ],
+      "distance": 14.6
+    },
+    {
+      "id": "extra:2dda4b7ee6936a8082",
+      "name": "Rosary Cache",
+      "scene": "dock_02",
+      "xy": [
+        1606.1,
+        1546.5
+      ],
+      "distance": 15.01
+    },
+    {
+      "id": "extra:4449047115737d289c",
+      "name": "Rosary Cache",
+      "scene": "greymoor_15b",
+      "xy": [
+        2110.1,
+        1106.9
+      ],
+      "distance": 11.56
+    },
+    {
+      "id": "extra:4a9fcd76598ae831fe",
+      "name": "Rosary Cache",
+      "scene": "greymoor_16",
+      "xy": [
+        1524.5,
+        1237.7
+      ],
+      "distance": 8.0
+    },
+    {
+      "id": "extra:4c6d85413326bc33a0",
+      "name": "Rosary Cache",
+      "scene": "greymoor_16",
+      "xy": [
+        1525.2,
+        1237.2
+      ],
+      "distance": 8.71
+    },
+    {
+      "id": "extra:0c0ac7ab36d69e27a5",
+      "name": "Rosary Cache",
+      "scene": "ward_06",
+      "xy": [
+        1476.7,
+        800
+      ],
+      "distance": 11.81
+    },
+    {
+      "id": "extra:740c9370a45c8d50f0",
+      "name": "Rosary Cache",
+      "scene": "ward_06",
+      "xy": [
+        1476.2,
+        801
+      ],
+      "distance": 12.31
+    },
+    {
+      "id": "extra:79126ada9391db3fb5",
+      "name": "Shell Shards",
+      "scene": "dock_02b",
+      "xy": [
+        1651.4,
+        1568.9
+      ],
+      "distance": 8.21
+    },
+    {
+      "id": "extra:84e73c7fc129fc5a98",
+      "name": "Shell Shards",
+      "scene": "dock_02b",
+      "xy": [
+        1649.5,
+        1568.8
+      ],
+      "distance": 8.7
+    },
+    {
+      "id": "extra:c2b343a26e2d03bb23",
+      "name": "Shell Shards",
+      "scene": "abyss_05",
+      "xy": [
+        1381.8,
+        1869.1
+      ],
+      "distance": 8.71
+    },
+    {
+      "id": "extra:645dd4a42acdd42ec5",
+      "name": "Shell Shards",
+      "scene": "abyss_05",
+      "xy": [
+        1378.2,
+        1871.2
+      ],
+      "distance": 12.3
+    },
+    {
+      "id": "extra:5b0ebfdbd2fa134bb9",
+      "name": "Shell Shards",
+      "scene": "bone_east_24",
+      "xy": [
+        2015.9,
+        1321.3
+      ],
+      "distance": 10.6
+    },
+    {
+      "id": "extra:3c903f786c8d30f8a3",
+      "name": "Shell Shards",
+      "scene": "coral_02",
+      "xy": [
+        421.7,
+        1104.9
+      ],
+      "distance": 14.99
+    },
+    {
+      "id": "extra:53c26b8b8ec229d504",
+      "name": "Shell Shards",
+      "scene": "coral_02",
+      "xy": [
+        424.7,
+        1105.1
+      ],
+      "distance": 12.08
+    },
+    {
+      "id": "extra:a964c73d226836741b",
+      "name": "Shell Shards",
+      "scene": "coral_02",
+      "xy": [
+        426,
+        1106.3
+      ],
+      "distance": 11.17
+    },
+    {
+      "id": "extra:828cf9945c6480c019",
+      "name": "Shell Shards",
+      "scene": "coral_36",
+      "xy": [
+        539.8,
+        895.9
+      ],
+      "distance": 9.6
+    },
+    {
+      "id": "extra:5bf5a1495b76475f3b",
+      "name": "Shell Shards",
+      "scene": "coral_38",
+      "xy": [
+        733.1,
+        837.2
+      ],
+      "distance": 19.7
+    },
+    {
+      "id": "extra:b6d06542b1f91388a6",
+      "name": "Shell Shards",
+      "scene": "coral_38",
+      "xy": [
+        731.5,
+        837.5
+      ],
+      "distance": 19.0
+    },
+    {
+      "id": "extra:4d4d571176abd29227",
+      "name": "Shell Shards",
+      "scene": "coral_38",
+      "xy": [
+        733.2,
+        843.5
+      ],
+      "distance": 19.0
+    },
+    {
+      "id": "extra:5e7b457b6b283c5ac1",
+      "name": "Shell Shards",
+      "scene": "coral_38",
+      "xy": [
+        738.4,
+        840.2
+      ],
+      "distance": 22.3
+    },
+    {
+      "id": "extra:30e0eb97623e29f1df",
+      "name": "Shell Shards",
+      "scene": "cradle_03",
+      "xy": [
+        1398.5,
+        201.4
+      ],
+      "distance": 9.0
+    },
+    {
+      "id": "extra:e7c5cb152b2a403462",
+      "name": "Shell Shards",
+      "scene": "dock_02b",
+      "xy": [
+        1644.5,
+        1564.1
+      ],
+      "distance": 10.01
+    },
+    {
+      "id": "extra:f960c5b7b4b943352f",
+      "name": "Shell Shards",
+      "scene": "dock_02b",
+      "xy": [
+        1647.7,
+        1568.3
+      ],
+      "distance": 9.2
+    },
+    {
+      "id": "extra:a0508df95edbcc2cd0",
+      "name": "Shell Shards",
+      "scene": "dock_02b",
+      "xy": [
+        1643.5,
+        1564.7
+      ],
+      "distance": 9.0
+    },
+    {
+      "id": "extra:a8a05cf8584e9fa42a",
+      "name": "Shell Shards",
+      "scene": "dock_02b",
+      "xy": [
+        1648.2,
+        1564.2
+      ],
+      "distance": 11.7
+    },
+    {
+      "id": "extra:a3d922008ff0442eb6",
+      "name": "Shell Shards",
+      "scene": "hang_09",
+      "xy": [
+        1258.6,
+        441.7
+      ],
+      "distance": 10.22
+    },
+    {
+      "id": "extra:33bfd523e124d78b39",
+      "name": "Shell Shards",
+      "scene": "slab_12",
+      "xy": [
+        811.5,
+        736.9
+      ],
+      "distance": 8.4
+    },
+    {
+      "id": "extra:b01a65e4bd7da9288e",
+      "name": "Shell Shards",
+      "scene": "tut_01",
+      "xy": [
+        629.8,
+        1565.3
+      ],
+      "distance": 11.3
+    },
+    {
+      "id": "extra:01fec8673262b2d605",
+      "name": "Shell Shards",
+      "scene": "wisp_09",
+      "xy": [
+        1278.2,
+        996.2
+      ],
+      "distance": 10.7
+    },
+    {
+      "id": "extra:473149cb80c8e86d23",
+      "name": "Shell Shards",
+      "scene": "wisp_09",
+      "xy": [
+        1278.2,
+        997.9
+      ],
+      "distance": 12.4
+    },
+    {
+      "id": "extra:36f8f5cec098b2cbc2",
+      "name": "Breakable Surface",
+      "scene": "abyss_09",
+      "xy": [
+        1359.2,
+        1685.7
+      ],
+      "distance": 9.1
+    },
+    {
+      "id": "extra:58191b3ab871685e22",
+      "name": "Breakable Surface",
+      "scene": "bone_01b",
+      "xy": [
+        722.3,
+        1409.2
+      ],
+      "distance": 9.2
+    },
+    {
+      "id": "extra:e8811c60b89b565cab",
+      "name": "Breakable Surface",
+      "scene": "dust_10",
+      "xy": [
+        1680.4,
+        1019.7
+      ],
+      "distance": 30.1
+    },
+    {
+      "id": "extra:76397313eb43a11507",
+      "name": "Breakable Surface",
+      "scene": "tube_hub",
+      "xy": [
+        1428.8,
+        228.2
+      ],
+      "distance": 11.3
+    },
+    {
+      "id": "extra:91a14d7faf24c2345a",
+      "name": "Breakable Surface",
+      "scene": "wisp_09",
+      "xy": [
+        1275.1,
+        996.7
+      ],
+      "distance": 11.21
+    },
+    {
+      "id": "extra:9155383ac4e6dcea3b",
+      "name": "Pressure Plate",
+      "scene": "clover_18",
+      "xy": [
+        2621.1,
+        1127.6
+      ],
+      "distance": 11.6
+    },
+    {
+      "id": "extra:8cbbc92284aee71906",
+      "name": "Locked Door",
+      "scene": "slab_03",
+      "xy": [
+        768.9,
+        663.2
+      ],
+      "distance": 22.7
+    },
+    {
+      "id": "extra:c2ecf11fbde63ef71c",
+      "name": "Locked Door",
+      "scene": "slab_03",
+      "xy": [
+        790.8,
+        688.4
+      ],
+      "distance": 10.61
+    },
+    {
+      "id": "extra:593d6d08753f0338f3",
+      "name": "Shortcut",
+      "scene": "bay_ship_08",
+      "xy": [
+        3310.6,
+        1134.8
+      ],
+      "distance": 35.93
+    },
+    {
+      "id": "extra:77ec1f31af94ddcf72",
+      "name": "Shard Bundle",
+      "scene": "library_12",
+      "xy": [
+        1732.9,
+        844.1
+      ],
+      "distance": 25.19
+    },
+    {
+      "id": "extra:0981d86e13ffad03ca",
+      "name": "Shard Bundle",
+      "scene": "shellwood_13",
+      "xy": [
+        1087.2,
+        1075.8
+      ],
+      "distance": 14.7
+    },
+    {
+      "id": "extra:a2879659cdc3a528c6",
+      "name": "Pristine Core",
+      "scene": "cog_07",
+      "xy": [
+        1411.1,
+        629.5
+      ],
+      "distance": 12.01
+    },
+    {
+      "id": "extra:016d4c2ab75a9b6dc3",
+      "name": "Frayed Rosary String",
+      "scene": "slab_22",
+      "xy": [
+        709,
+        460
+      ],
+      "distance": 10.51
+    },
+    {
+      "id": "extra:3237ad91028011d95c",
+      "name": "Rosary Necklace",
+      "scene": "bay_02",
+      "xy": [
+        2398,
+        791.4
+      ],
+      "distance": 8.82
+    },
+    {
+      "id": "extra:b67fe2b34458dd0799",
+      "name": "Pale Rosary Necklace",
+      "scene": "bone_east_24",
+      "xy": [
+        2059,
+        1277.4
+      ],
+      "distance": 9.75
+    },
+    {
+      "id": "extra:653d988b9a9b57a900",
+      "name": "Rosary",
+      "scene": "greymoor_15b",
+      "xy": [
+        2109.1,
+        1111.1
+      ],
+      "distance": 8.78
+    },
+    {
+      "id": "extra:43f8c512fe460ac8f0",
+      "name": "Rosary",
+      "scene": "greymoor_16",
+      "xy": [
+        1523.9,
+        1247.2
+      ],
+      "distance": 8.27
+    },
+    {
+      "id": "extra:4428dd48478310fb02",
+      "name": "Rosary",
+      "scene": "greymoor_16",
+      "xy": [
+        1525.8,
+        1247.3
+      ],
+      "distance": 10.05
+    },
+    {
+      "id": "extra:1689e53012faaf2d64",
+      "name": "Rosary",
+      "scene": "greymoor_16",
+      "xy": [
+        1526.4,
+        1247.3
+      ],
+      "distance": 10.6
+    },
+    {
+      "id": "extra:8b0f561f5297eeca54",
+      "name": "Rosary",
+      "scene": "greymoor_16",
+      "xy": [
+        1527.3,
+        1247.3
+      ],
+      "distance": 11.45
+    },
+    {
+      "id": "extra:000f85b5652d6ff48e",
+      "name": "Silk Cocoon",
+      "scene": "library_14",
+      "xy": [
+        1750.9,
+        598.2
+      ],
+      "distance": 8.71
+    },
+    {
+      "id": "extra:c05ff8b1f63ffb10c8",
+      "name": "Hidden Passage",
+      "scene": "abyss_05",
+      "xy": [
+        1370.4,
+        1866.1
+      ],
+      "distance": 20.24
+    },
+    {
+      "id": "extra:ac4faed2ccd078d330",
+      "name": "Hidden Passage",
+      "scene": "bay_02",
+      "xy": [
+        2392,
+        789.9
+      ],
+      "distance": 10.61
+    },
+    {
+      "id": "extra:f395f846eb331ca6b4",
+      "name": "Hidden Passage",
+      "scene": "bay_island_twins",
+      "xy": [
+        2847.1,
+        729.3
+      ],
+      "distance": 12.21
+    },
+    {
+      "id": "extra:70eca491fffd325cdd",
+      "name": "Hidden Passage",
+      "scene": "belltown",
+      "xy": [
+        1180.3,
+        1188.2
+      ],
+      "distance": 12.3
+    },
+    {
+      "id": "extra:9416109aeffffda0fe",
+      "name": "Hidden Passage",
+      "scene": "bone_east_08",
+      "xy": [
+        1962.8,
+        1506.8
+      ],
+      "distance": 10.38
+    },
+    {
+      "id": "extra:528204e25bff1b0a52",
+      "name": "Hidden Passage",
+      "scene": "coral_02",
+      "xy": [
+        414,
+        1111
+      ],
+      "distance": 24.05
+    },
+    {
+      "id": "extra:2f0489d61c08835776",
+      "name": "Hidden Passage",
+      "scene": "coral_23",
+      "xy": [
+        398,
+        860.6
+      ],
+      "distance": 17.96
+    },
+    {
+      "id": "extra:692b603ad2be9caa41",
+      "name": "Hidden Passage",
+      "scene": "coral_44",
+      "xy": [
+        616.7,
+        766.3
+      ],
+      "distance": 11.2
+    },
+    {
+      "id": "extra:c449ba71fa09ff37e0",
+      "name": "Hidden Passage",
+      "scene": "cradle_03_destroyed",
+      "xy": [
+        1375,
+        123.5
+      ],
+      "distance": 19.01
+    },
+    {
+      "id": "extra:57119d0c5778bc0474",
+      "name": "Hidden Passage",
+      "scene": "dust_10",
+      "xy": [
+        1680.1,
+        1021
+      ],
+      "distance": 30.4
+    },
+    {
+      "id": "extra:9b6385156cce811bda",
+      "name": "Hidden Passage",
+      "scene": "greymoor_15b",
+      "xy": [
+        2110.3,
+        1109
+      ],
+      "distance": 10.78
+    },
+    {
+      "id": "extra:f92d56044442b3a96d",
+      "name": "Hidden Passage",
+      "scene": "hang_16",
+      "xy": [
+        1254.2,
+        479.4
+      ],
+      "distance": 9.1
+    },
+    {
+      "id": "extra:ca938554946f55f244",
+      "name": "Hidden Passage",
+      "scene": "library_03",
+      "xy": [
+        1533.2,
+        639.5
+      ],
+      "distance": 11.0
+    },
+    {
+      "id": "extra:6280dca3ecc21e4ced",
+      "name": "Hidden Passage",
+      "scene": "shellwood_13",
+      "xy": [
+        1080.9,
+        1077.2
+      ],
+      "distance": 14.07
+    },
+    {
+      "id": "extra:a8998d7fa94949457e",
+      "name": "Hidden Passage",
+      "scene": "slab_03",
+      "xy": [
+        775.1,
+        662.3
+      ],
+      "distance": 21.8
+    },
+    {
+      "id": "extra:cca564b2ff9e4114f1",
+      "name": "Hidden Passage",
+      "scene": "slab_06",
+      "xy": [
+        757.6,
+        673.7
+      ],
+      "distance": 10.8
+    },
+    {
+      "id": "extra:75225483b71e156830",
+      "name": "Hidden Passage",
+      "scene": "ward_06",
+      "xy": [
+        1480.4,
+        803.1
+      ],
+      "distance": 8.11
+    },
+    {
+      "id": "extra:54630a90e30d97e7d4",
+      "name": "Hidden Passage",
+      "scene": "wisp_03",
+      "xy": [
+        1316.2,
+        1116.4
+      ],
+      "distance": 8.54
+    },
+    {
+      "id": "extra:20a006cd03fc149691",
+      "name": "Breakable Surface",
+      "scene": "bay_island_clam",
+      "xy": [
+        2861.3,
+        989.9
+      ],
+      "distance": 8.68
+    },
+    {
+      "id": "extra:697c653f558d8c3066",
+      "name": "Breakable Surface",
+      "scene": "bay_island_clam",
+      "xy": [
+        2907.9,
+        948.7
+      ],
+      "distance": 9.6
+    },
+    {
+      "id": "extra:47feede0b31b9dc823",
+      "name": "Shell Shards",
+      "scene": "bay_fort_06",
+      "xy": [
+        3212.8,
+        841.6
+      ],
+      "distance": 8.35
+    },
+    {
+      "id": "extra:68f7277c7808fe01a5",
+      "name": "Shell Shards",
+      "scene": "bay_fort_06",
+      "xy": [
+        3221.3,
+        844.6
+      ],
+      "distance": 8.1
+    },
+    {
+      "id": "extra:9ca9e155bb108a4467",
+      "name": "Rosary Cache",
+      "scene": "bay_island_twins",
+      "xy": [
+        3003.4,
+        747.9
+      ],
+      "distance": 31.9
+    },
+    {
+      "id": "extra:405139ced2a1773a6b",
+      "name": "Shell Shards",
+      "scene": "bay_ship_05",
+      "xy": [
+        3494,
+        1164
+      ],
+      "distance": 8.51
+    },
+    {
+      "id": "gaunt:cogwork-core-3",
+      "name": "Arena Battle",
+      "scene": "cog_07",
+      "xy": [
+        1411.1,
+        629.5
+      ],
+      "distance": 12.01
+    },
+    {
+      "id": "gaunt:memorium",
+      "name": "Arena Battle",
+      "scene": "arborium_07",
+      "xy": [
+        1608.3,
+        417.5
+      ],
+      "distance": 30.8
+    },
+    {
+      "id": "task:fbf521ca9b8c900498",
+      "name": "Groll Egg",
+      "scene": "bay_02",
+      "xy": [
+        2390.7,
+        716.6
+      ],
+      "distance": 16.33
+    },
+    {
+      "id": "task:5e350f6476f2603cd8",
+      "name": "Squib Jig",
+      "scene": "bay_island_twins",
+      "xy": [
+        2850.1,
+        711.7
+      ],
+      "distance": 13.0
+    },
+    {
+      "id": "task:051df503281a46083e",
+      "name": "Return to Pharloom",
+      "scene": "abyss_09",
+      "xy": [
+        1360.9,
+        1570.8
+      ],
+      "distance": 39.72
+    },
+    {
+      "id": "task:a662df5b75fa6839dc",
+      "name": "Pharloom's Crown",
+      "scene": "cradle_01",
+      "xy": [
+        1371.5,
+        302.7
+      ],
+      "distance": 41.2
+    },
+    {
+      "id": "task:73d01e4ad471cc467b",
+      "name": "Silent Halls",
+      "scene": "cog_07",
+      "xy": [
+        1408.9,
+        632.4
+      ],
+      "distance": 9.11
+    }
+  ],
+  "originalReview": [
+    {
+      "id": "piece:85dc81673b3af342dc",
+      "source": "piece:16",
+      "name": "Mask Shard",
+      "scene": "sprintmaster_cave",
+      "original": [
+        2362.2,
+        1356.5
+      ],
+      "approaches": [
+        [
+          "bone_east_18b",
+          [
+            2359.65,
+            1352.21
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 17.6,
+        "aboveBottom": 26.9,
+        "evidence": "SilksongCompletionMap / sprintmaster_cave:Sprintmaster"
+      },
+      "result": "Interior entrance",
+      "position": [
+        2359.65,
+        1352.21
+      ],
+      "evidence": "entrances / sprintmaster_cave"
+    },
+    {
+      "id": "piece:15f9e866fe3f25a2b6",
+      "source": "piece:19",
+      "name": "Mask Shard",
+      "scene": "peak_06",
+      "original": [
+        542.6,
+        500.6
+      ],
+      "approaches": [
+        [
+          "peak_06b",
+          [
+            548.17,
+            505.21
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 55.1,
+        "aboveBottom": 97.1,
+        "evidence": "SilksongCompletionMap / peak_06:Heart Piece"
+      },
+      "result": "Interior entrance",
+      "position": [
+        548.17,
+        505.21
+      ],
+      "evidence": "entrances / peak_06"
+    },
+    {
+      "id": "piece:2652832e8a4fe1bf6b",
+      "source": "piece:32",
+      "name": "Spool Fragment",
+      "scene": "ward_09",
+      "original": [
+        1421.8,
+        772.1
+      ],
+      "approaches": [
+        [
+          "ward_03",
+          [
+            1420.33,
+            770.26
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 40.5,
+        "aboveBottom": 29.4,
+        "evidence": "SilksongCompletionMap / ward_09:Sherma Rescue NPC"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1420.33,
+        770.26
+      ],
+      "evidence": "entrances / ward_09"
+    },
+    {
+      "id": "piece:d0210138352c5f7b52",
+      "source": "piece:38",
+      "name": "Memory Locket",
+      "scene": "bone_east_10_room",
+      "original": [
+        1914.6,
+        1382.3
+      ],
+      "approaches": [
+        [
+          "bone_east_10",
+          [
+            1918.6,
+            1388.67
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1918.6,
+        1388.67
+      ],
+      "evidence": "entrances / bone_east_10_room"
+    },
+    {
+      "id": "piece:19aed070a6fc231202",
+      "source": "piece:41",
+      "name": "Memory Locket",
+      "scene": "halfway_01",
+      "original": [
+        1595.9,
+        1163.3
+      ],
+      "approaches": [
+        [
+          "greymoor_03",
+          [
+            1606.54,
+            1164.54
+          ],
+          "left3"
+        ],
+        [
+          "greymoor_03",
+          [
+            1584.64,
+            1164.54
+          ],
+          "right4"
+        ]
+      ],
+      "local": {
+        "fromLeft": 14.8,
+        "aboveBottom": 40.6,
+        "evidence": "SilksongCompletionMap / halfway_01:Collectable Item Pickup"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1606.54,
+        1164.54
+      ],
+      "evidence": "entrances / halfway_01"
+    },
+    {
+      "id": "piece:2d3753733782be9eff",
+      "source": "piece:83",
+      "name": "Lost Flea",
+      "scene": "slab_cell",
+      "original": [
+        719.8,
+        605.1
+      ],
+      "approaches": [
+        [
+          "slab_13",
+          [
+            716.71,
+            609.65
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 53.5,
+        "aboveBottom": 29.7,
+        "evidence": "pickups / Flea Rescue Activation"
+      },
+      "result": "Interior entrance",
+      "position": [
+        716.71,
+        609.65
+      ],
+      "evidence": "entrances / slab_cell"
+    },
+    {
+      "id": "piece:c0d09f6abd17153121",
+      "source": "piece:103",
+      "name": "Tool Pouch",
+      "scene": "bone_east_10_room",
+      "original": [
+        1914.6,
+        1382.3
+      ],
+      "approaches": [
+        [
+          "bone_east_10",
+          [
+            1918.6,
+            1388.67
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1918.6,
+        1388.67
+      ],
+      "evidence": "entrances / bone_east_10_room"
+    },
+    {
+      "id": "piece:8feabbac1a8d069766",
+      "source": "piece:104",
+      "name": "Tool Pouch",
+      "scene": "bone_12",
+      "original": [
+        1159.6,
+        1417.0
+      ],
+      "approaches": [
+        [
+          "bone_08",
+          [
+            1158.61,
+            1420.66
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 39.7,
+        "aboveBottom": 12.4,
+        "evidence": "SilksongCompletionMap / bone_12:Ladybug Craft Pickup"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1158.61,
+        1420.66
+      ],
+      "evidence": "entrances / bone_12"
+    },
+    {
+      "id": "piece:763b34fa0c6486e21f",
+      "source": "piece:105",
+      "name": "Tool Pouch",
+      "scene": "halfway_01",
+      "original": [
+        1595.9,
+        1163.3
+      ],
+      "approaches": [
+        [
+          "greymoor_03",
+          [
+            1606.54,
+            1164.54
+          ],
+          "left3"
+        ],
+        [
+          "greymoor_03",
+          [
+            1584.64,
+            1164.54
+          ],
+          "right4"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1606.54,
+        1164.54
+      ],
+      "evidence": "entrances / halfway_01"
+    },
+    {
+      "id": "piece:a7a0779ebb92a25e9d",
+      "source": "piece:108",
+      "name": "Crafting Kit",
+      "scene": "halfway_01",
+      "original": [
+        1595.9,
+        1163.3
+      ],
+      "approaches": [
+        [
+          "greymoor_03",
+          [
+            1606.54,
+            1164.54
+          ],
+          "left3"
+        ],
+        [
+          "greymoor_03",
+          [
+            1584.64,
+            1164.54
+          ],
+          "right4"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1606.54,
+        1164.54
+      ],
+      "evidence": "entrances / halfway_01"
+    },
+    {
+      "id": "piece:494ea1b80396b398c6",
+      "source": "piece:114",
+      "name": "Pollen Heart",
+      "scene": "shellwood_11b",
+      "original": [
+        713.3,
+        993.6
+      ],
+      "approaches": [
+        [
+          "shellwood_22",
+          [
+            712.53,
+            995.18
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 18.3,
+        "aboveBottom": 87.6,
+        "evidence": "SilksongCompletionMap / shellwood_11b:Collectable Item Pickup"
+      },
+      "result": "Interior entrance",
+      "position": [
+        712.53,
+        995.18
+      ],
+      "evidence": "entrances / shellwood_11b"
+    },
+    {
+      "id": "piece:98c2f818aeba7db3a5",
+      "source": "piece:115",
+      "name": "Encrusted Heart",
+      "scene": "coral_tower_01",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 59.8,
+        "aboveBottom": 28.9,
+        "evidence": "SilksongCompletionMap / coral_tower_01:Collectable Item Pickup Heart"
+      },
+      "result": "Interior entrance",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "piece:9736f6a5b9cbdd6975",
+      "source": "piece:116",
+      "name": "Hunter's Heart",
+      "scene": "ant_queen",
+      "original": [
+        2155.5,
+        1297.3
+      ],
+      "approaches": [
+        [
+          "bone_east_25",
+          [
+            2157.35,
+            1297.5
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 59.7,
+        "aboveBottom": 59.3,
+        "evidence": "SilksongCompletionMap / ant_queen:Collectable Item Pickup"
+      },
+      "result": "Interior entrance",
+      "position": [
+        2157.35,
+        1297.5
+      ],
+      "evidence": "entrances / ant_queen"
+    },
+    {
+      "id": "piece:e7ae935aadfc744405",
+      "source": "piece:121",
+      "name": "Memory Locket",
+      "scene": "bay_shop",
+      "original": [
+        2395.6,
+        896.6
+      ],
+      "approaches": [
+        [
+          "bay_01",
+          [
+            2393.75,
+            900.47
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        2393.75,
+        900.47
+      ],
+      "evidence": "entrances / bay_shop"
+    },
+    {
+      "id": "piece:1e65ef959450f88147",
+      "source": "piece:122",
+      "name": "Memory Locket",
+      "scene": "bay_fort_sub",
+      "original": [
+        3422.3,
+        884.5
+      ],
+      "approaches": [
+        [
+          "bay_fort_07",
+          [
+            3424.22,
+            883.94
+          ],
+          "bot1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 31.3,
+        "aboveBottom": 36.0,
+        "evidence": "SilksongCompletionMap / bay_fort_sub:Collectable Item Pickup"
+      },
+      "result": "Interior entrance",
+      "position": [
+        3424.22,
+        883.94
+      ],
+      "evidence": "entrances / bay_fort_sub"
+    },
+    {
+      "id": "tools:straight-pin",
+      "source": "tools:straight-pin",
+      "name": "Straight Pin",
+      "scene": "bone_12",
+      "original": [
+        1159.6,
+        1417.0
+      ],
+      "approaches": [
+        [
+          "bone_08",
+          [
+            1158.61,
+            1420.66
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 70.9,
+        "aboveBottom": 64.7,
+        "evidence": "SilksongCompletionMap / bone_12:Collectable Item Pickup Pin"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1158.61,
+        1420.66
+      ],
+      "evidence": "entrances / bone_12"
+    },
+    {
+      "id": "tools:tacks",
+      "source": "tools:tacks",
+      "name": "Tacks",
+      "scene": "dust_shack",
+      "original": [
+        1847.4,
+        1009.4
+      ],
+      "approaches": [
+        [
+          "dust_04",
+          [
+            1846.27,
+            1011.12
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 41.3,
+        "aboveBottom": 18.2,
+        "evidence": "SilksongCompletionMap / dust_shack:Collectable Item Dustpilo"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1846.27,
+        1011.12
+      ],
+      "evidence": "entrances / dust_shack"
+    },
+    {
+      "id": "tools:conchcutter",
+      "source": "tools:conchcutter",
+      "name": "Conchcutter",
+      "scene": "coral_tower_01",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 58.6,
+        "aboveBottom": 33.2,
+        "evidence": "SilksongCompletionMap / coral_tower_01:Collectable Item Pickup Stand"
+      },
+      "result": "Interior entrance",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "tools:rosary-cannon",
+      "source": "tools:rosary-cannon",
+      "name": "Rosary Cannon",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 31.7,
+        "aboveBottom": 26.9,
+        "evidence": "SilksongCompletionMap / hang_06_bank:Rosary Cannon Pickup"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "tools:volt-filament",
+      "source": "tools:volt-filament",
+      "name": "Volt Filament",
+      "scene": "coral_29",
+      "original": [
+        504.1,
+        720.3
+      ],
+      "approaches": [
+        [
+          "coral_35b",
+          [
+            505.16,
+            720.61
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 57.7,
+        "aboveBottom": 34.4,
+        "evidence": "SilksongCompletionMap / coral_29:Collectable Item Pickup"
+      },
+      "result": "Interior entrance",
+      "position": [
+        505.16,
+        720.61
+      ],
+      "evidence": "entrances / coral_29"
+    },
+    {
+      "id": "tools:longclaw",
+      "source": "tools:longclaw",
+      "name": "Longclaw",
+      "scene": "room_huntress",
+      "original": [
+        1919.0,
+        579.8
+      ],
+      "approaches": [
+        [
+          "aqueduct_04",
+          [
+            1925.54,
+            579.68
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1925.54,
+        579.68
+      ],
+      "evidence": "entrances / room_huntress"
+    },
+    {
+      "id": "tools:weighted-belt",
+      "source": "tools:weighted-belt",
+      "name": "Weighted Belt",
+      "scene": "bone_east_10_room",
+      "original": [
+        1914.6,
+        1382.3
+      ],
+      "approaches": [
+        [
+          "bone_east_10",
+          [
+            1918.6,
+            1388.67
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1918.6,
+        1388.67
+      ],
+      "evidence": "entrances / bone_east_10_room"
+    },
+    {
+      "id": "tools:trextant",
+      "source": "tools:trextant",
+      "name": "Trextant",
+      "scene": "bay_shop",
+      "original": [
+        2395.6,
+        896.6
+      ],
+      "approaches": [
+        [
+          "bay_01",
+          [
+            2393.75,
+            900.47
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        2393.75,
+        900.47
+      ],
+      "evidence": "entrances / bay_shop"
+    },
+    {
+      "id": "crests:reaper",
+      "source": "crests:reaper",
+      "name": "Reaper Crest",
+      "scene": "greymoor_20c",
+      "original": [
+        1311.8,
+        1179.5
+      ],
+      "approaches": [
+        [
+          "greymoor_20b",
+          [
+            1312.34,
+            1181.22
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 72.6,
+        "aboveBottom": 87.2,
+        "evidence": "SilksongCompletionMap / greymoor_20c:Crest Get Shrine"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1312.34,
+        1181.22
+      ],
+      "evidence": "entrances / greymoor_20c"
+    },
+    {
+      "id": "crests:wanderer",
+      "source": "crests:wanderer",
+      "name": "Wanderer Crest",
+      "scene": "chapel_wanderer",
+      "original": [
+        344.7,
+        1479.6
+      ],
+      "approaches": [
+        [
+          "bonegrave",
+          [
+            345.26,
+            1481.71
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 50.4,
+        "aboveBottom": 42.7,
+        "evidence": "SilksongCompletionMap / chapel_wanderer:Crest Get Shrine"
+      },
+      "result": "Interior entrance",
+      "position": [
+        345.26,
+        1481.71
+      ],
+      "evidence": "entrances / chapel_wanderer"
+    },
+    {
+      "id": "crests:beast",
+      "source": "crests:beast",
+      "name": "Beast Crest",
+      "scene": "ant_19",
+      "original": [
+        1765.7,
+        1350.0
+      ],
+      "approaches": [
+        [
+          "ant_20",
+          [
+            1758.39,
+            1349.99
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 11.7,
+        "aboveBottom": 32.4,
+        "evidence": "SilksongCompletionMap / ant_19:Crest Get Shrine"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1758.39,
+        1349.99
+      ],
+      "evidence": "entrances / ant_19"
+    },
+    {
+      "id": "crests:architect",
+      "source": "crests:architect",
+      "name": "Architect Crest",
+      "scene": "under_20",
+      "original": [
+        1397.2,
+        847.4
+      ],
+      "approaches": [
+        [
+          "under_17",
+          [
+            1400.44,
+            849.47
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 43.0,
+        "aboveBottom": 36.4,
+        "evidence": "SilksongCompletionMap / under_20:Crest Get Shrine"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1400.44,
+        849.47
+      ],
+      "evidence": "entrances / under_20"
+    },
+    {
+      "id": "crests:shaman",
+      "source": "crests:shaman",
+      "name": "Shaman Crest",
+      "scene": "tut_04",
+      "original": [
+        479.1,
+        1483.9
+      ],
+      "approaches": [
+        [
+          "tut_03",
+          [
+            480.51,
+            1488.16
+          ],
+          "door2"
+        ]
+      ],
+      "local": {
+        "fromLeft": 54.4,
+        "aboveBottom": 17.3,
+        "evidence": "SilksongCompletionMap / tut_04:Crest Get Shrine"
+      },
+      "result": "Interior entrance",
+      "position": [
+        480.51,
+        1488.16
+      ],
+      "evidence": "entrances / tut_04"
+    },
+    {
+      "id": "arts:needle-strike",
+      "source": "arts:needle-strike",
+      "name": "Needle Strike",
+      "scene": "room_pinstress",
+      "original": [
+        303.5,
+        1005.6
+      ],
+      "approaches": [
+        [
+          "coral_34",
+          [
+            302.08,
+            1009.24
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 61.4,
+        "aboveBottom": 28.1,
+        "evidence": "SilksongCompletionMap / room_pinstress:Pinstress"
+      },
+      "result": "Interior entrance",
+      "position": [
+        302.08,
+        1009.24
+      ],
+      "evidence": "entrances / room_pinstress"
+    },
+    {
+      "id": "arts:drifters-cloak",
+      "source": "arts:drifters-cloak",
+      "name": "Drifter's Cloak",
+      "scene": "bone_east_umbrella",
+      "original": [
+        2019.1,
+        1513.6
+      ],
+      "approaches": [
+        [
+          "bone_east_09",
+          [
+            2015.95,
+            1512.39
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 50.2,
+        "aboveBottom": 32.2,
+        "evidence": "SilksongCompletionMap / bone_east_umbrella:Seamstress"
+      },
+      "result": "Interior entrance",
+      "position": [
+        2015.95,
+        1512.39
+      ],
+      "evidence": "entrances / bone_east_umbrella"
+    },
+    {
+      "id": "arts:beastling-call",
+      "source": "arts:beastling-call",
+      "name": "Beastling Call",
+      "scene": "belltown_basement",
+      "original": [
+        1196.6,
+        1242.4
+      ],
+      "approaches": [
+        [
+          "belltown",
+          [
+            1198.23,
+            1238.74
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1198.23,
+        1238.74
+      ],
+      "evidence": "entrances / belltown_basement"
+    },
+    {
+      "id": "arts:elegy-of-the-deep",
+      "source": "arts:elegy-of-the-deep",
+      "name": "Elegy of the Deep",
+      "scene": "tut_04",
+      "original": [
+        479.1,
+        1483.9
+      ],
+      "approaches": [
+        [
+          "tut_03",
+          [
+            480.51,
+            1488.16
+          ],
+          "door2"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        480.51,
+        1488.16
+      ],
+      "evidence": "entrances / tut_04"
+    },
+    {
+      "id": "skills:cross-stitch",
+      "source": "skills:cross-stitch",
+      "name": "Cross Stitch",
+      "scene": "organ_01",
+      "original": [
+        1727.2,
+        917.3
+      ],
+      "approaches": [
+        [
+          "dust_09",
+          [
+            1719.92,
+            904.77
+          ],
+          "door1"
+        ],
+        [
+          "dust_09",
+          [
+            1720.68,
+            930.15
+          ],
+          "door2"
+        ],
+        [
+          "library_12",
+          [
+            1727.09,
+            785.69
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 48.4,
+        "aboveBottom": 45.5,
+        "evidence": "SilksongCompletionMap / organ_01:Phantom"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1719.92,
+        904.77
+      ],
+      "evidence": "entrances / organ_01"
+    },
+    {
+      "id": "skills:rune-rage",
+      "source": "skills:rune-rage",
+      "name": "Rune Rage",
+      "scene": "slab_10b",
+      "original": [
+        842.3,
+        712.4
+      ],
+      "approaches": [
+        [
+          "slab_10c",
+          [
+            842.48,
+            709.73
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 64.1,
+        "aboveBottom": 31.7,
+        "evidence": "SilksongCompletionMap / slab_10b:Shrine First Weaver NPC"
+      },
+      "result": "Interior entrance",
+      "position": [
+        842.48,
+        709.73
+      ],
+      "evidence": "entrances / slab_10b"
+    },
+    {
+      "id": "everbloom",
+      "source": "everbloom",
+      "name": "Everbloom",
+      "scene": "tut_04",
+      "original": [
+        479.1,
+        1483.9
+      ],
+      "approaches": [
+        [
+          "tut_03",
+          [
+            480.51,
+            1488.16
+          ],
+          "door2"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        480.51,
+        1488.16
+      ],
+      "evidence": "entrances / tut_04"
+    },
+    {
+      "id": "extra:6f466f293eaae16ae3",
+      "source": "extra:31",
+      "name": "Silkeater",
+      "scene": "organ_01",
+      "original": [
+        1727.2,
+        917.3
+      ],
+      "approaches": [
+        [
+          "dust_09",
+          [
+            1719.92,
+            904.77
+          ],
+          "door1"
+        ],
+        [
+          "dust_09",
+          [
+            1720.68,
+            930.15
+          ],
+          "door2"
+        ],
+        [
+          "library_12",
+          [
+            1727.09,
+            785.69
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 84.7,
+        "aboveBottom": 17.6,
+        "evidence": "pickups / Silk Grub Large Cocoon"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1719.92,
+        904.77
+      ],
+      "evidence": "entrances / organ_01"
+    },
+    {
+      "id": "extra:adf65e779b66f767e9",
+      "source": "extra:39",
+      "name": "Surface Memento",
+      "scene": "abandoned_town",
+      "original": [
+        1372.5,
+        112.0
+      ],
+      "local": {
+        "fromLeft": 97.1,
+        "aboveBottom": 10.4,
+        "evidence": "SilksongCompletionMap / abandoned_town:Collectable Item Pickup"
+      },
+      "result": "Room anchor",
+      "position": [
+        1372.5,
+        112.0
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "extra:d66ba98c8d06e69906",
+      "source": "extra:40",
+      "name": "Hunter's Memento",
+      "scene": "halfway_01",
+      "original": [
+        1595.9,
+        1163.3
+      ],
+      "approaches": [
+        [
+          "greymoor_03",
+          [
+            1606.54,
+            1164.54
+          ],
+          "left3"
+        ],
+        [
+          "greymoor_03",
+          [
+            1584.64,
+            1164.54
+          ],
+          "right4"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1606.54,
+        1164.54
+      ],
+      "evidence": "entrances / halfway_01"
+    },
+    {
+      "id": "extra:ce519003435beed5f3",
+      "source": "extra:42",
+      "name": "Sprintmaster Memento",
+      "scene": "sprintmaster_cave",
+      "original": [
+        2362.2,
+        1356.5
+      ],
+      "approaches": [
+        [
+          "bone_east_18b",
+          [
+            2359.65,
+            1352.21
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        2359.65,
+        1352.21
+      ],
+      "evidence": "entrances / sprintmaster_cave"
+    },
+    {
+      "id": "extra:2983c927ea31b7cf2e",
+      "source": "extra:52",
+      "name": "Rhinogrund",
+      "scene": "bone_east_10_church",
+      "original": [
+        1938.75,
+        1383.15
+      ],
+      "result": "Projected object",
+      "position": [
+        1968.57,
+        1385.66
+      ],
+      "evidence": "pickups / NAME_RHINO"
+    },
+    {
+      "id": "extra:77989685046de0c2c5",
+      "source": "extra:146",
+      "name": "Rosary Cache",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 56.8,
+        "aboveBottom": 59.6,
+        "evidence": "pickups / Chest"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:8fb1160e1f751ed1e2",
+      "source": "extra:147",
+      "name": "Rosary Cache",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 72.1,
+        "aboveBottom": 59.6,
+        "evidence": "pickups / Chest (1)"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:5ce10ce15c6c0f8c80",
+      "source": "extra:148",
+      "name": "Rosary Cache",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 69.3,
+        "aboveBottom": 43.0,
+        "evidence": "pickups / Chest (2)"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:eb7c64a6b0fc84d3f7",
+      "source": "extra:156",
+      "name": "Rosary Cache",
+      "scene": "tut_04",
+      "original": [
+        479.1,
+        1483.9
+      ],
+      "approaches": [
+        [
+          "tut_03",
+          [
+            480.51,
+            1488.16
+          ],
+          "door2"
+        ]
+      ],
+      "local": {
+        "fromLeft": 17.0,
+        "aboveBottom": 26.8,
+        "evidence": "pickups / churchkeeper_rosary"
+      },
+      "result": "Interior entrance",
+      "position": [
+        480.51,
+        1488.16
+      ],
+      "evidence": "entrances / tut_04"
+    },
+    {
+      "id": "extra:cec44e677d20f0927e",
+      "source": "extra:213",
+      "name": "Rosary Cache",
+      "scene": "chapel_wanderer",
+      "original": [
+        344.7,
+        1479.6
+      ],
+      "approaches": [
+        [
+          "bonegrave",
+          [
+            345.26,
+            1481.71
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        345.26,
+        1481.71
+      ],
+      "evidence": "entrances / chapel_wanderer"
+    },
+    {
+      "id": "extra:7dc2fb8542623730bb",
+      "source": "extra:214",
+      "name": "Rosary Cache",
+      "scene": "chapel_wanderer",
+      "original": [
+        344.7,
+        1479.6
+      ],
+      "approaches": [
+        [
+          "bonegrave",
+          [
+            345.26,
+            1481.71
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        345.26,
+        1481.71
+      ],
+      "evidence": "entrances / chapel_wanderer"
+    },
+    {
+      "id": "extra:bf803bb9df36a05f99",
+      "source": "extra:215",
+      "name": "Rosary Cache",
+      "scene": "chapel_wanderer",
+      "original": [
+        344.7,
+        1479.6
+      ],
+      "approaches": [
+        [
+          "bonegrave",
+          [
+            345.26,
+            1481.71
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        345.26,
+        1481.71
+      ],
+      "evidence": "entrances / chapel_wanderer"
+    },
+    {
+      "id": "extra:b96849063cf27d0666",
+      "source": "extra:216",
+      "name": "Rosary Cache",
+      "scene": "chapel_wanderer",
+      "original": [
+        344.7,
+        1479.6
+      ],
+      "approaches": [
+        [
+          "bonegrave",
+          [
+            345.26,
+            1481.71
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        345.26,
+        1481.71
+      ],
+      "evidence": "entrances / chapel_wanderer"
+    },
+    {
+      "id": "extra:2b725ea6652ac2fcd2",
+      "source": "extra:249",
+      "name": "Rosary Cache",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:aaf0c8143ebefb8345",
+      "source": "extra:250",
+      "name": "Rosary Cache",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:8a41dab7ccad0c21b7",
+      "source": "extra:251",
+      "name": "Rosary Cache",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:37ed7594803eb53bbf",
+      "source": "extra:252",
+      "name": "Rosary Cache",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:a790638d47aa7b649e",
+      "source": "extra:253",
+      "name": "Rosary Cache",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:b9df58ce3f117e0bfa",
+      "source": "extra:254",
+      "name": "Rosary Cache",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:564c900718600a9536",
+      "source": "extra:426",
+      "name": "Shell Shards",
+      "scene": "peak_06",
+      "original": [
+        542.6,
+        500.6
+      ],
+      "approaches": [
+        [
+          "peak_06b",
+          [
+            548.17,
+            505.21
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 20.9,
+        "aboveBottom": 19.5,
+        "evidence": "pickups / Shell Shard Fossil Tiny Front"
+      },
+      "result": "Interior entrance",
+      "position": [
+        548.17,
+        505.21
+      ],
+      "evidence": "entrances / peak_06"
+    },
+    {
+      "id": "extra:b29acf33635eca0a85",
+      "source": "extra:427",
+      "name": "Shell Shards",
+      "scene": "peak_06",
+      "original": [
+        542.6,
+        500.6
+      ],
+      "approaches": [
+        [
+          "peak_06b",
+          [
+            548.17,
+            505.21
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 17.4,
+        "aboveBottom": 19.0,
+        "evidence": "pickups / Shell Shard Fossil Tiny Egg"
+      },
+      "result": "Interior entrance",
+      "position": [
+        548.17,
+        505.21
+      ],
+      "evidence": "entrances / peak_06"
+    },
+    {
+      "id": "extra:a6da757545b498d6b3",
+      "source": "extra:548",
+      "name": "Breakable Surface",
+      "scene": "chapel_wanderer",
+      "original": [
+        344.7,
+        1479.6
+      ],
+      "approaches": [
+        [
+          "bonegrave",
+          [
+            345.26,
+            1481.71
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 23.4,
+        "aboveBottom": 71.7,
+        "evidence": "pickups / One Way Wall"
+      },
+      "result": "Interior entrance",
+      "position": [
+        345.26,
+        1481.71
+      ],
+      "evidence": "entrances / chapel_wanderer"
+    },
+    {
+      "id": "extra:7f415e4b1c936ad884",
+      "source": "extra:619",
+      "name": "Breakable Surface",
+      "scene": "cradle_destroyed_challenge_bench",
+      "original": [
+        1372.5,
+        126.0
+      ],
+      "local": {
+        "fromLeft": 64.0,
+        "aboveBottom": 75.0,
+        "evidence": "pickups / plank_wall_cluster"
+      },
+      "result": "Room anchor",
+      "position": [
+        1372.5,
+        126.0
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "extra:5a59a138991611c082",
+      "source": "extra:657",
+      "name": "Breakable Surface",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 39.5,
+        "aboveBottom": 56.4,
+        "evidence": "pickups / Breakable Wall"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:596a4131124f0bafeb",
+      "source": "extra:658",
+      "name": "Breakable Surface",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 54.2,
+        "aboveBottom": 11.8,
+        "evidence": "pickups / Breakable Wall (1)"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:ca1396b67bcecdd164",
+      "source": "extra:661",
+      "name": "Breakable Surface",
+      "scene": "hang_14",
+      "original": [
+        1255.9,
+        484.4
+      ],
+      "approaches": [
+        [
+          "hang_16",
+          [
+            1253.38,
+            483.46
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 85.2,
+        "aboveBottom": 39.7,
+        "evidence": "pickups / Breakable Wall"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1253.38,
+        483.46
+      ],
+      "evidence": "entrances / hang_14"
+    },
+    {
+      "id": "extra:e37ea7f92442e2640d",
+      "source": "extra:670",
+      "name": "Breakable Surface",
+      "scene": "peak_06",
+      "original": [
+        542.6,
+        500.6
+      ],
+      "approaches": [
+        [
+          "peak_06b",
+          [
+            548.17,
+            505.21
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 55.3,
+        "aboveBottom": 97.5,
+        "evidence": "pickups / charm_break_wall"
+      },
+      "result": "Interior entrance",
+      "position": [
+        548.17,
+        505.21
+      ],
+      "evidence": "entrances / peak_06"
+    },
+    {
+      "id": "extra:4a942909be27932132",
+      "source": "extra:742",
+      "name": "Breakable Surface",
+      "scene": "under_20",
+      "original": [
+        1397.2,
+        847.4
+      ],
+      "approaches": [
+        [
+          "under_17",
+          [
+            1400.44,
+            849.47
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 57.6,
+        "aboveBottom": 56.6,
+        "evidence": "pickups / Breakable Wall"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1400.44,
+        849.47
+      ],
+      "evidence": "entrances / under_20"
+    },
+    {
+      "id": "extra:2d984d22865de3b903",
+      "source": "extra:758",
+      "name": "Lever",
+      "scene": "ant_19",
+      "original": [
+        1765.7,
+        1350.0
+      ],
+      "approaches": [
+        [
+          "ant_20",
+          [
+            1758.39,
+            1349.99
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1758.39,
+        1349.99
+      ],
+      "evidence": "entrances / ant_19"
+    },
+    {
+      "id": "extra:51939c5fc7c835be04",
+      "source": "extra:794",
+      "name": "Lever",
+      "scene": "cog_bench",
+      "original": [
+        1352.2,
+        555.6
+      ],
+      "approaches": [
+        [
+          "cog_04",
+          [
+            1351.12,
+            552.85
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1351.12,
+        552.85
+      ],
+      "evidence": "entrances / cog_bench"
+    },
+    {
+      "id": "extra:25e2344f9f7619f74c",
+      "source": "extra:818",
+      "name": "Lever",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:eba01fa9b18a2a325a",
+      "source": "extra:862",
+      "name": "Pressure Plate",
+      "scene": "cog_bench",
+      "original": [
+        1352.2,
+        555.6
+      ],
+      "approaches": [
+        [
+          "cog_04",
+          [
+            1351.12,
+            552.85
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1351.12,
+        552.85
+      ],
+      "evidence": "entrances / cog_bench"
+    },
+    {
+      "id": "extra:9305e464765d76f40d",
+      "source": "extra:866",
+      "name": "Pressure Plate",
+      "scene": "halfway_01",
+      "original": [
+        1595.9,
+        1163.3
+      ],
+      "approaches": [
+        [
+          "greymoor_03",
+          [
+            1606.54,
+            1164.54
+          ],
+          "left3"
+        ],
+        [
+          "greymoor_03",
+          [
+            1584.64,
+            1164.54
+          ],
+          "right4"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1606.54,
+        1164.54
+      ],
+      "evidence": "entrances / halfway_01"
+    },
+    {
+      "id": "extra:a7125889ac2fa25cff",
+      "source": "extra:889",
+      "name": "Gate",
+      "scene": "room_diving_bell_abyss",
+      "original": [
+        1600.1,
+        1778.8
+      ],
+      "approaches": [
+        [
+          "abyss_03",
+          [
+            1604.01,
+            1781.28
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1604.01,
+        1781.28
+      ],
+      "evidence": "entrances / room_diving_bell_abyss"
+    },
+    {
+      "id": "extra:28fb25d0f5ab1a2be4",
+      "source": "extra:904",
+      "name": "Gate",
+      "scene": "under_13",
+      "original": [
+        1359.0,
+        905.2
+      ],
+      "result": "Projected object",
+      "position": [
+        1358.62,
+        891.3
+      ],
+      "evidence": "pickups / Innerworks Trap Bridge Large"
+    },
+    {
+      "id": "extra:de0119c86ea80c8f58",
+      "source": "extra:925",
+      "name": "Shortcut",
+      "scene": "aqueduct_04",
+      "original": [
+        1925.0,
+        567.2
+      ],
+      "result": "Room anchor",
+      "position": [
+        1925.0,
+        567.2
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "extra:3b138cbc6ba2736a2a",
+      "source": "extra:937",
+      "name": "Shortcut",
+      "scene": "greymoor_20c",
+      "original": [
+        1311.8,
+        1179.5
+      ],
+      "approaches": [
+        [
+          "greymoor_20b",
+          [
+            1312.34,
+            1181.22
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1312.34,
+        1181.22
+      ],
+      "evidence": "entrances / greymoor_20c"
+    },
+    {
+      "id": "extra:0f26447106bb1422a9",
+      "source": "extra:950",
+      "name": "Breakable Surface",
+      "scene": "bone_12",
+      "original": [
+        1159.6,
+        1417.0
+      ],
+      "approaches": [
+        [
+          "bone_08",
+          [
+            1158.61,
+            1420.66
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1158.61,
+        1420.66
+      ],
+      "evidence": "entrances / bone_12"
+    },
+    {
+      "id": "extra:60cebad3d01d96cb9c",
+      "source": "extra:951",
+      "name": "Breakable Surface",
+      "scene": "bone_12",
+      "original": [
+        1159.6,
+        1417.0
+      ],
+      "approaches": [
+        [
+          "bone_08",
+          [
+            1158.61,
+            1420.66
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1158.61,
+        1420.66
+      ],
+      "evidence": "entrances / bone_12"
+    },
+    {
+      "id": "extra:701de992c3fcfd687e",
+      "source": "extra:975",
+      "name": "Cogwork Core Map",
+      "scene": "cog_bench",
+      "original": [
+        1352.2,
+        555.6
+      ],
+      "approaches": [
+        [
+          "cog_04",
+          [
+            1351.12,
+            552.85
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1351.12,
+        552.85
+      ],
+      "evidence": "entrances / cog_bench"
+    },
+    {
+      "id": "extra:e35d7d18a7ce449b3f",
+      "source": "extra:982",
+      "name": "Pharloom Bay Map",
+      "scene": "bay_shop",
+      "original": [
+        2395.6,
+        896.6
+      ],
+      "approaches": [
+        [
+          "bay_01",
+          [
+            2393.75,
+            900.47
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        2393.75,
+        900.47
+      ],
+      "evidence": "entrances / bay_shop"
+    },
+    {
+      "id": "extra:1fd80b6627b493da31",
+      "source": "extra:983",
+      "name": "Island Maps",
+      "scene": "bay_shop",
+      "original": [
+        2395.6,
+        896.6
+      ],
+      "approaches": [
+        [
+          "bay_01",
+          [
+            2393.75,
+            900.47
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        2393.75,
+        900.47
+      ],
+      "evidence": "entrances / bay_shop"
+    },
+    {
+      "id": "extra:199d6288b479c2c676",
+      "source": "extra:1037",
+      "name": "Pale Rosary Necklace",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:7bdfeece9c6885f7d5",
+      "source": "extra:1103",
+      "name": "Rosary",
+      "scene": "bone_east_10_room",
+      "original": [
+        1914.6,
+        1382.3
+      ],
+      "approaches": [
+        [
+          "bone_east_10",
+          [
+            1918.6,
+            1388.67
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1918.6,
+        1388.67
+      ],
+      "evidence": "entrances / bone_east_10_room"
+    },
+    {
+      "id": "extra:74d5e37a7b4d97dcd5",
+      "source": "extra:1104",
+      "name": "Rosary",
+      "scene": "bone_east_10_room",
+      "original": [
+        1914.6,
+        1382.3
+      ],
+      "approaches": [
+        [
+          "bone_east_10",
+          [
+            1918.6,
+            1388.67
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1918.6,
+        1388.67
+      ],
+      "evidence": "entrances / bone_east_10_room"
+    },
+    {
+      "id": "extra:af24fb951f12f70f7f",
+      "source": "extra:1105",
+      "name": "Rosary",
+      "scene": "bone_east_10_room",
+      "original": [
+        1914.6,
+        1382.3
+      ],
+      "approaches": [
+        [
+          "bone_east_10",
+          [
+            1918.6,
+            1388.67
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1918.6,
+        1388.67
+      ],
+      "evidence": "entrances / bone_east_10_room"
+    },
+    {
+      "id": "extra:7649ff706a79a68e62",
+      "source": "extra:1116",
+      "name": "Rosary",
+      "scene": "chapel_wanderer",
+      "original": [
+        344.7,
+        1479.6
+      ],
+      "approaches": [
+        [
+          "bonegrave",
+          [
+            345.26,
+            1481.71
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        345.26,
+        1481.71
+      ],
+      "evidence": "entrances / chapel_wanderer"
+    },
+    {
+      "id": "extra:254e85e6adff205706",
+      "source": "extra:1117",
+      "name": "Rosary",
+      "scene": "chapel_wanderer",
+      "original": [
+        344.7,
+        1479.6
+      ],
+      "approaches": [
+        [
+          "bonegrave",
+          [
+            345.26,
+            1481.71
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        345.26,
+        1481.71
+      ],
+      "evidence": "entrances / chapel_wanderer"
+    },
+    {
+      "id": "extra:0dcca5729d641417ff",
+      "source": "extra:1118",
+      "name": "Rosary",
+      "scene": "chapel_wanderer",
+      "original": [
+        344.7,
+        1479.6
+      ],
+      "approaches": [
+        [
+          "bonegrave",
+          [
+            345.26,
+            1481.71
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        345.26,
+        1481.71
+      ],
+      "evidence": "entrances / chapel_wanderer"
+    },
+    {
+      "id": "extra:0bd0e3176ca88efa55",
+      "source": "extra:1146",
+      "name": "Rosary",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:d16f74fe9d91c4ede1",
+      "source": "extra:1147",
+      "name": "Rosary",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:6d753b2199730752cd",
+      "source": "extra:1148",
+      "name": "Rosary",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:429c07730e0a8c86e3",
+      "source": "extra:1149",
+      "name": "Rosary",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:008863533a21db501a",
+      "source": "extra:1150",
+      "name": "Rosary",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:662300ef39b52bff44",
+      "source": "extra:1151",
+      "name": "Rosary",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:1157fc23b82b052f2f",
+      "source": "extra:1152",
+      "name": "Rosary",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:5d9dc22e200210ae2b",
+      "source": "extra:1153",
+      "name": "Rosary",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:9a09b3fe0e33b59036",
+      "source": "extra:1154",
+      "name": "Rosary",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:8a48604de056ddfe1b",
+      "source": "extra:1184",
+      "name": "Silk Cocoon",
+      "scene": "organ_01",
+      "original": [
+        1727.2,
+        917.3
+      ],
+      "approaches": [
+        [
+          "dust_09",
+          [
+            1719.92,
+            904.77
+          ],
+          "door1"
+        ],
+        [
+          "dust_09",
+          [
+            1720.68,
+            930.15
+          ],
+          "door2"
+        ],
+        [
+          "library_12",
+          [
+            1727.09,
+            785.69
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1719.92,
+        904.77
+      ],
+      "evidence": "entrances / organ_01"
+    },
+    {
+      "id": "extra:8e45aedb1b38cd594b",
+      "source": "extra:1185",
+      "name": "Silk Cocoon",
+      "scene": "organ_01",
+      "original": [
+        1727.2,
+        917.3
+      ],
+      "approaches": [
+        [
+          "dust_09",
+          [
+            1719.92,
+            904.77
+          ],
+          "door1"
+        ],
+        [
+          "dust_09",
+          [
+            1720.68,
+            930.15
+          ],
+          "door2"
+        ],
+        [
+          "library_12",
+          [
+            1727.09,
+            785.69
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1719.92,
+        904.77
+      ],
+      "evidence": "entrances / organ_01"
+    },
+    {
+      "id": "extra:7beb26f951d12f2ad9",
+      "source": "extra:1199",
+      "name": "Hidden Passage",
+      "scene": "abandoned_town",
+      "original": [
+        1372.5,
+        112.0
+      ],
+      "result": "Room anchor",
+      "position": [
+        1372.5,
+        112.0
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "extra:8a8d43616643d177e1",
+      "source": "extra:1204",
+      "name": "Hidden Passage",
+      "scene": "ant_19",
+      "original": [
+        1765.7,
+        1350.0
+      ],
+      "approaches": [
+        [
+          "ant_20",
+          [
+            1758.39,
+            1349.99
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1758.39,
+        1349.99
+      ],
+      "evidence": "entrances / ant_19"
+    },
+    {
+      "id": "extra:cb49e202f83a8a85d3",
+      "source": "extra:1242",
+      "name": "Hidden Passage",
+      "scene": "belltown_basement",
+      "original": [
+        1196.6,
+        1242.4
+      ],
+      "approaches": [
+        [
+          "belltown",
+          [
+            1198.23,
+            1238.74
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1198.23,
+        1238.74
+      ],
+      "evidence": "entrances / belltown_basement"
+    },
+    {
+      "id": "extra:7e125ce63db4f98319",
+      "source": "extra:1273",
+      "name": "Hidden Passage",
+      "scene": "chapel_wanderer",
+      "original": [
+        344.7,
+        1479.6
+      ],
+      "approaches": [
+        [
+          "bonegrave",
+          [
+            345.26,
+            1481.71
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 23.4,
+        "aboveBottom": 71.7,
+        "evidence": "pickups / One Way Wall"
+      },
+      "result": "Interior entrance",
+      "position": [
+        345.26,
+        1481.71
+      ],
+      "evidence": "entrances / chapel_wanderer"
+    },
+    {
+      "id": "extra:18b9de43ce1fe50cf6",
+      "source": "extra:1275",
+      "name": "Hidden Passage",
+      "scene": "clover_10",
+      "original": [
+        2383.1,
+        1050.3
+      ],
+      "result": "Room anchor",
+      "position": [
+        2383.1,
+        1050.3
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "extra:ba56c95e021aa5f17f",
+      "source": "extra:1285",
+      "name": "Hidden Passage",
+      "scene": "coral_29",
+      "original": [
+        504.1,
+        720.3
+      ],
+      "approaches": [
+        [
+          "coral_35b",
+          [
+            505.16,
+            720.61
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        505.16,
+        720.61
+      ],
+      "evidence": "entrances / coral_29"
+    },
+    {
+      "id": "extra:8f84327fd19e5bcc06",
+      "source": "extra:1290",
+      "name": "Hidden Passage",
+      "scene": "coral_tower_01",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "extra:b08ff58f7536b759c7",
+      "source": "extra:1293",
+      "name": "Hidden Passage",
+      "scene": "cradle_destroyed_challenge_01",
+      "original": [
+        1372.5,
+        132.8
+      ],
+      "result": "Room anchor",
+      "position": [
+        1372.5,
+        132.8
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "extra:24da7f2a8494947479",
+      "source": "extra:1316",
+      "name": "Hidden Passage",
+      "scene": "halfway_01",
+      "original": [
+        1595.9,
+        1163.3
+      ],
+      "approaches": [
+        [
+          "greymoor_03",
+          [
+            1606.54,
+            1164.54
+          ],
+          "left3"
+        ],
+        [
+          "greymoor_03",
+          [
+            1584.64,
+            1164.54
+          ],
+          "right4"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1606.54,
+        1164.54
+      ],
+      "evidence": "entrances / halfway_01"
+    },
+    {
+      "id": "extra:bc0538a1a300dce699",
+      "source": "extra:1317",
+      "name": "Hidden Passage",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "extra:c4b5fd1d828eaab187",
+      "source": "extra:1320",
+      "name": "Hidden Passage",
+      "scene": "hang_14",
+      "original": [
+        1255.9,
+        484.4
+      ],
+      "approaches": [
+        [
+          "hang_16",
+          [
+            1253.38,
+            483.46
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1253.38,
+        483.46
+      ],
+      "evidence": "entrances / hang_14"
+    },
+    {
+      "id": "extra:3d57118efb45a43708",
+      "source": "extra:1337",
+      "name": "Hidden Passage",
+      "scene": "memory_coral_tower",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Memory access",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "extra:cd6e0643f3bff62226",
+      "source": "extra:1340",
+      "name": "Hidden Passage",
+      "scene": "organ_01",
+      "original": [
+        1727.2,
+        917.3
+      ],
+      "approaches": [
+        [
+          "dust_09",
+          [
+            1719.92,
+            904.77
+          ],
+          "door1"
+        ],
+        [
+          "dust_09",
+          [
+            1720.68,
+            930.15
+          ],
+          "door2"
+        ],
+        [
+          "library_12",
+          [
+            1727.09,
+            785.69
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1719.92,
+        904.77
+      ],
+      "evidence": "entrances / organ_01"
+    },
+    {
+      "id": "extra:73cda04f71b788ce73",
+      "source": "extra:1345",
+      "name": "Hidden Passage",
+      "scene": "peak_06",
+      "original": [
+        542.6,
+        500.6
+      ],
+      "approaches": [
+        [
+          "peak_06b",
+          [
+            548.17,
+            505.21
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        548.17,
+        505.21
+      ],
+      "evidence": "entrances / peak_06"
+    },
+    {
+      "id": "extra:1d8a4bb68ec60219e7",
+      "source": "extra:1360",
+      "name": "Hidden Passage",
+      "scene": "shellwood_11b_memory",
+      "original": [
+        713.3,
+        993.6
+      ],
+      "approaches": [
+        [
+          "shellwood_22",
+          [
+            712.53,
+            995.18
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Memory access",
+      "position": [
+        712.53,
+        995.18
+      ],
+      "evidence": "entrances / shellwood_11b"
+    },
+    {
+      "id": "extra:f77be922f574a41024",
+      "source": "extra:1393",
+      "name": "Hidden Passage",
+      "scene": "tut_04",
+      "original": [
+        479.1,
+        1483.9
+      ],
+      "approaches": [
+        [
+          "tut_03",
+          [
+            480.51,
+            1488.16
+          ],
+          "door2"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        480.51,
+        1488.16
+      ],
+      "evidence": "entrances / tut_04"
+    },
+    {
+      "id": "extra:174fe353bb9c272a0c",
+      "source": "extra:1403",
+      "name": "Hidden Passage",
+      "scene": "under_13",
+      "original": [
+        1359.0,
+        905.2
+      ],
+      "result": "Room anchor",
+      "position": [
+        1359.0,
+        905.2
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "extra:b04a0903a5ec5ee2cf",
+      "source": "extra:1408",
+      "name": "Hidden Passage",
+      "scene": "under_20",
+      "original": [
+        1397.2,
+        847.4
+      ],
+      "approaches": [
+        [
+          "under_17",
+          [
+            1400.44,
+            849.47
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1400.44,
+        849.47
+      ],
+      "evidence": "entrances / under_20"
+    },
+    {
+      "id": "extra:4cbd3ad9d9f53f4afe",
+      "source": "extra:1433",
+      "name": "Rosary Necklace",
+      "scene": "sprintmaster_cave",
+      "original": [
+        2362.2,
+        1356.5
+      ],
+      "approaches": [
+        [
+          "bone_east_18b",
+          [
+            2359.65,
+            1352.21
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        2359.65,
+        1352.21
+      ],
+      "evidence": "entrances / sprintmaster_cave"
+    },
+    {
+      "id": "extra:3653e33dec5011f4e4",
+      "source": "extra:1434",
+      "name": "Beast Shard",
+      "scene": "sprintmaster_cave",
+      "original": [
+        2362.2,
+        1356.5
+      ],
+      "approaches": [
+        [
+          "bone_east_18b",
+          [
+            2359.65,
+            1352.21
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        2359.65,
+        1352.21
+      ],
+      "evidence": "entrances / sprintmaster_cave"
+    },
+    {
+      "id": "boss:savage-beastfly-chapel-of-the-beast",
+      "source": "boss:savage-beastfly-chapel-of-the-beast",
+      "name": "Savage Beastfly",
+      "scene": "ant_19",
+      "original": [
+        1765.7,
+        1350.0
+      ],
+      "approaches": [
+        [
+          "ant_20",
+          [
+            1758.39,
+            1349.99
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1758.39,
+        1349.99
+      ],
+      "evidence": "entrances / ant_19"
+    },
+    {
+      "id": "boss:last-judge",
+      "source": "boss:last-judge",
+      "name": "Last Judge",
+      "scene": "coral_judge_arena",
+      "original": [
+        777.45,
+        897.8
+      ],
+      "result": "Room anchor",
+      "position": [
+        777.45,
+        897.8
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "boss:phantom",
+      "source": "boss:phantom",
+      "name": "Phantom",
+      "scene": "organ_01",
+      "original": [
+        1727.2,
+        917.3
+      ],
+      "approaches": [
+        [
+          "dust_09",
+          [
+            1719.92,
+            904.77
+          ],
+          "door1"
+        ],
+        [
+          "dust_09",
+          [
+            1720.68,
+            930.15
+          ],
+          "door2"
+        ],
+        [
+          "library_12",
+          [
+            1727.09,
+            785.69
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 48.4,
+        "aboveBottom": 45.5,
+        "evidence": "SilksongCompletionMap / organ_01:Phantom"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1719.92,
+        904.77
+      ],
+      "evidence": "entrances / organ_01"
+    },
+    {
+      "id": "boss:cogwork-dancers",
+      "source": "boss:cogwork-dancers",
+      "name": "Cogwork Dancers",
+      "scene": "cog_dancers",
+      "original": [
+        1373.1,
+        526.7
+      ],
+      "result": "Room anchor",
+      "position": [
+        1373.1,
+        526.7
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "boss:forebrothers-signis-and-gron",
+      "source": "boss:forebrothers-signis-and-gron",
+      "name": "Forebrothers Signis & Gron",
+      "scene": "dock_09",
+      "original": [
+        1493.8,
+        1587.6
+      ],
+      "result": "Room anchor",
+      "position": [
+        1493.8,
+        1587.6
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "boss:voltvyrm",
+      "source": "boss:voltvyrm",
+      "name": "Voltvyrm",
+      "scene": "coral_29",
+      "original": [
+        504.1,
+        720.3
+      ],
+      "approaches": [
+        [
+          "coral_35b",
+          [
+            505.16,
+            720.61
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        505.16,
+        720.61
+      ],
+      "evidence": "entrances / coral_29"
+    },
+    {
+      "id": "boss:first-sinner",
+      "source": "boss:first-sinner",
+      "name": "First Sinner",
+      "scene": "slab_10b",
+      "original": [
+        842.3,
+        712.4
+      ],
+      "approaches": [
+        [
+          "slab_10c",
+          [
+            842.48,
+            709.73
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        842.48,
+        709.73
+      ],
+      "evidence": "entrances / slab_10b"
+    },
+    {
+      "id": "boss:broodmother",
+      "source": "boss:broodmother",
+      "name": "Broodmother",
+      "scene": "slab_16b",
+      "original": [
+        716.4,
+        526.4
+      ],
+      "approaches": [
+        [
+          "slab_16",
+          [
+            710.77,
+            532.63
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        710.77,
+        532.63
+      ],
+      "evidence": "entrances / slab_16b"
+    },
+    {
+      "id": "boss:bell-eater",
+      "source": "boss:bell-eater",
+      "name": "Bell Eater",
+      "scene": "belltown_basement",
+      "original": [
+        1196.6,
+        1242.4
+      ],
+      "approaches": [
+        [
+          "belltown",
+          [
+            1198.23,
+            1238.74
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1198.23,
+        1238.74
+      ],
+      "evidence": "entrances / belltown_basement"
+    },
+    {
+      "id": "boss:clover-dancers",
+      "source": "boss:clover-dancers",
+      "name": "Clover Dancers",
+      "scene": "clover_10",
+      "original": [
+        2383.1,
+        1050.3
+      ],
+      "result": "Room anchor",
+      "position": [
+        2383.1,
+        1050.3
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "boss:nyleth",
+      "source": "boss:nyleth",
+      "name": "Nyleth",
+      "scene": "shellwood_11b_memory",
+      "original": [
+        713.3,
+        993.6
+      ],
+      "approaches": [
+        [
+          "shellwood_22",
+          [
+            712.53,
+            995.18
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Memory access",
+      "position": [
+        712.53,
+        995.18
+      ],
+      "evidence": "entrances / shellwood_11b"
+    },
+    {
+      "id": "boss:skarrsinger-karmelita",
+      "source": "boss:skarrsinger-karmelita",
+      "name": "Skarrsinger Karmelita",
+      "scene": "memory_ant_queen",
+      "original": [
+        2155.5,
+        1297.3
+      ],
+      "approaches": [
+        [
+          "bone_east_25",
+          [
+            2157.35,
+            1297.5
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Memory access",
+      "position": [
+        2157.35,
+        1297.5
+      ],
+      "evidence": "entrances / ant_queen"
+    },
+    {
+      "id": "boss:crust-king-khann",
+      "source": "boss:crust-king-khann",
+      "name": "Crust King Khann",
+      "scene": "memory_coral_tower",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Memory access",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "boss:savage-beastfly-far-fields",
+      "source": "boss:savage-beastfly-far-fields",
+      "name": "Savage Beastfly",
+      "scene": "bone_east_08",
+      "original": [
+        1921.55,
+        1515.3
+      ],
+      "result": "Room anchor",
+      "position": [
+        1921.55,
+        1515.3
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "gaunt:bone-bottom",
+      "source": "gaunt:bone-bottom",
+      "name": "Chapel of the Wanderer",
+      "scene": "chapel_wanderer",
+      "original": [
+        344.7,
+        1479.6
+      ],
+      "approaches": [
+        [
+          "bonegrave",
+          [
+            345.26,
+            1481.71
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        345.26,
+        1481.71
+      ],
+      "evidence": "entrances / chapel_wanderer"
+    },
+    {
+      "id": "gaunt:karmelita",
+      "source": "gaunt:karmelita",
+      "name": "Arena Battle",
+      "scene": "memory_ant_queen",
+      "original": [
+        2155.5,
+        1297.3
+      ],
+      "approaches": [
+        [
+          "bone_east_25",
+          [
+            2157.35,
+            1297.5
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Memory access",
+      "position": [
+        2157.35,
+        1297.5
+      ],
+      "evidence": "entrances / ant_queen"
+    },
+    {
+      "id": "gaunt:greymoor-4",
+      "source": "gaunt:greymoor-4",
+      "name": "Halfway Home",
+      "scene": "ant_08",
+      "original": [
+        1595.7,
+        1184.3
+      ],
+      "result": "Room anchor",
+      "position": [
+        1595.7,
+        1184.3
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "gaunt:greymoor-5",
+      "source": "gaunt:greymoor-5",
+      "name": "Chapel of the Reaper",
+      "scene": "greymoor_20c",
+      "original": [
+        1311.8,
+        1179.5
+      ],
+      "approaches": [
+        [
+          "greymoor_20b",
+          [
+            1312.34,
+            1181.22
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1312.34,
+        1181.22
+      ],
+      "evidence": "entrances / greymoor_20c"
+    },
+    {
+      "id": "gaunt:coral-tower-1",
+      "source": "gaunt:coral-tower-1",
+      "name": "Coral Tower",
+      "scene": "memory_coral_tower",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Memory access",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "gaunt:coral-tower-2",
+      "source": "gaunt:coral-tower-2",
+      "name": "Coral Tower",
+      "scene": "memory_coral_tower",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Memory access",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "gaunt:coral-tower-3",
+      "source": "gaunt:coral-tower-3",
+      "name": "Coral Tower",
+      "scene": "memory_coral_tower",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Memory access",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "gaunt:khann",
+      "source": "gaunt:khann",
+      "name": "Coral Tower",
+      "scene": "memory_coral_tower",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Memory access",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "gaunt:sinners-road-1",
+      "source": "gaunt:sinners-road-1",
+      "name": "Arena Battle",
+      "scene": "dust_06",
+      "original": [
+        1932.0,
+        982.3
+      ],
+      "result": "Room anchor",
+      "position": [
+        1932.0,
+        982.3
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "gaunt:whiteward-1",
+      "source": "gaunt:whiteward-1",
+      "name": "Arena Battle",
+      "scene": "ward_09",
+      "original": [
+        1421.8,
+        772.1
+      ],
+      "approaches": [
+        [
+          "ward_03",
+          [
+            1420.33,
+            770.26
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1420.33,
+        770.26
+      ],
+      "evidence": "entrances / ward_09"
+    },
+    {
+      "id": "gaunt:unravelled",
+      "source": "gaunt:unravelled",
+      "name": "Arena Battle",
+      "scene": "ward_02_boss",
+      "original": [
+        1204.25,
+        795.8
+      ],
+      "result": "Arena reference",
+      "position": [
+        1184.8,
+        822.6
+      ],
+      "evidence": "boss:the-unravelled and piece:112 / Ward_02_Boss"
+    },
+    {
+      "id": "journal:savage-beastfly",
+      "source": "journal:savage-beastfly",
+      "name": "Savage Beastfly",
+      "scene": "ant_19",
+      "original": [
+        1765.7,
+        1350.0
+      ],
+      "approaches": [
+        [
+          "ant_20",
+          [
+            1758.39,
+            1349.99
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 26.0,
+        "aboveBottom": 34.8,
+        "evidence": "pickups / NAME_BONE_FLYER_GIANT"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1758.39,
+        1349.99
+      ],
+      "evidence": "entrances / ant_19"
+    },
+    {
+      "id": "journal:vicious-caranid",
+      "source": "journal:vicious-caranid",
+      "name": "Vicious Caranid",
+      "scene": "ant_19",
+      "original": [
+        1765.7,
+        1350.0
+      ],
+      "approaches": [
+        [
+          "ant_20",
+          [
+            1758.39,
+            1349.99
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 60.8,
+        "aboveBottom": 54.1,
+        "evidence": "pickups / NAME_BONE_CIRCLER_VICIOUS"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1758.39,
+        1349.99
+      ],
+      "evidence": "entrances / ant_19"
+    },
+    {
+      "id": "journal:winged-pilgrim",
+      "source": "journal:winged-pilgrim",
+      "name": "Winged Pilgrim",
+      "scene": "chapel_wanderer",
+      "original": [
+        344.7,
+        1479.6
+      ],
+      "approaches": [
+        [
+          "bonegrave",
+          [
+            345.26,
+            1481.71
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 48.4,
+        "aboveBottom": 57.7,
+        "evidence": "pickups / NAME_PILGRIM_FLY"
+      },
+      "result": "Interior entrance",
+      "position": [
+        345.26,
+        1481.71
+      ],
+      "evidence": "entrances / chapel_wanderer"
+    },
+    {
+      "id": "journal:forebrothers-signis-and-gron",
+      "source": "journal:forebrothers-signis-and-gron",
+      "name": "Forebrothers Signis & Gron",
+      "scene": "dock_09",
+      "original": [
+        1493.8,
+        1587.6
+      ],
+      "result": "Room anchor",
+      "position": [
+        1493.8,
+        1587.6
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "journal:skarrlid",
+      "source": "journal:skarrlid",
+      "name": "Skarrlid",
+      "scene": "ant_08",
+      "original": [
+        1595.7,
+        1184.3
+      ],
+      "local": {
+        "fromLeft": 39.0,
+        "aboveBottom": 60.9,
+        "evidence": "pickups / NAME_BONE_HUNTER_TINY"
+      },
+      "result": "Room anchor",
+      "position": [
+        1595.7,
+        1184.3
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "journal:last-claw",
+      "source": "journal:last-claw",
+      "name": "Last Claw",
+      "scene": "memory_ant_queen",
+      "original": [
+        2155.5,
+        1297.3
+      ],
+      "approaches": [
+        [
+          "bone_east_25",
+          [
+            2157.35,
+            1297.5
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 78.1,
+        "aboveBottom": 39.7,
+        "evidence": "pickups / NAME_BONE_HUNTER_CHIEF"
+      },
+      "result": "Memory access",
+      "position": [
+        2157.35,
+        1297.5
+      ],
+      "evidence": "entrances / ant_queen"
+    },
+    {
+      "id": "journal:skarrsinger-karmelita",
+      "source": "journal:skarrsinger-karmelita",
+      "name": "Skarrsinger Karmelita",
+      "scene": "memory_ant_queen",
+      "original": [
+        2155.5,
+        1297.3
+      ],
+      "approaches": [
+        [
+          "bone_east_25",
+          [
+            2157.35,
+            1297.5
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 74.5,
+        "aboveBottom": 43.0,
+        "evidence": "pickups / NAME_HUNTER_QUEEN"
+      },
+      "result": "Memory access",
+      "position": [
+        2157.35,
+        1297.5
+      ],
+      "evidence": "entrances / ant_queen"
+    },
+    {
+      "id": "journal:mite",
+      "source": "journal:mite",
+      "name": "Mite",
+      "scene": "ant_08",
+      "original": [
+        1595.7,
+        1184.3
+      ],
+      "local": {
+        "fromLeft": 48.7,
+        "aboveBottom": 54.5,
+        "evidence": "pickups / NAME_MITE"
+      },
+      "result": "Room anchor",
+      "position": [
+        1595.7,
+        1184.3
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "journal:wraith",
+      "source": "journal:wraith",
+      "name": "Wraith",
+      "scene": "dust_maze_01",
+      "original": [
+        1587.9,
+        973.3
+      ],
+      "result": "Room anchor",
+      "position": [
+        1587.9,
+        973.3
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "journal:shellwood-gnat",
+      "source": "journal:shellwood-gnat",
+      "name": "Shellwood Gnat",
+      "scene": "shellwood_01",
+      "original": [
+        1038.75,
+        1206.85
+      ],
+      "result": "Room anchor",
+      "position": [
+        1038.75,
+        1206.85
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "journal:nyleth",
+      "source": "journal:nyleth",
+      "name": "Nyleth",
+      "scene": "shellwood_11b_memory",
+      "original": [
+        713.3,
+        993.6
+      ],
+      "approaches": [
+        [
+          "shellwood_22",
+          [
+            712.53,
+            995.18
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 8.4,
+        "aboveBottom": 68.2,
+        "evidence": "pickups / NAME_FLOWER_QUEEN"
+      },
+      "result": "Memory access",
+      "position": [
+        712.53,
+        995.18
+      ],
+      "evidence": "entrances / shellwood_11b"
+    },
+    {
+      "id": "journal:last-judge",
+      "source": "journal:last-judge",
+      "name": "Last Judge",
+      "scene": "coral_judge_arena",
+      "original": [
+        777.45,
+        897.8
+      ],
+      "result": "Room anchor",
+      "position": [
+        777.45,
+        897.8
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "journal:driznarga",
+      "source": "journal:driznarga",
+      "name": "Driznarga",
+      "scene": "memory_coral_tower",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 55.6,
+        "aboveBottom": 64.1,
+        "evidence": "pickups / NAME_CORAL_CONCH_SHOOTER_HEAVY"
+      },
+      "result": "Memory access",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "journal:crustcrawler",
+      "source": "journal:crustcrawler",
+      "name": "Crustcrawler",
+      "scene": "memory_coral_tower",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 57.5,
+        "aboveBottom": 54.3,
+        "evidence": "pickups / NAME_CORAL_GOOMBAS"
+      },
+      "result": "Memory access",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "journal:kai",
+      "source": "journal:kai",
+      "name": "Kai",
+      "scene": "memory_coral_tower",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 49.2,
+        "aboveBottom": 59.2,
+        "evidence": "pickups / NAME_CORAL_SWIMMER_FAT"
+      },
+      "result": "Memory access",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "journal:spinebeak-kai",
+      "source": "journal:spinebeak-kai",
+      "name": "Spinebeak Kai",
+      "scene": "memory_coral_tower",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 47.8,
+        "aboveBottom": 64.9,
+        "evidence": "pickups / NAME_POKE_SWIMMER"
+      },
+      "result": "Memory access",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "journal:steelspine-kai",
+      "source": "journal:steelspine-kai",
+      "name": "Steelspine Kai",
+      "scene": "memory_coral_tower",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 51.2,
+        "aboveBottom": 51.2,
+        "evidence": "pickups / NAME_SPIKE_SWIMMER"
+      },
+      "result": "Memory access",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "journal:yuma",
+      "source": "journal:yuma",
+      "name": "Yuma",
+      "scene": "memory_coral_tower",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 84.9,
+        "aboveBottom": 46.0,
+        "evidence": "pickups / NAME_CORAL_SWIMMER_SMALL"
+      },
+      "result": "Memory access",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "journal:yumama",
+      "source": "journal:yumama",
+      "name": "Yumama",
+      "scene": "memory_coral_tower",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 56.4,
+        "aboveBottom": 59.9,
+        "evidence": "pickups / NAME_CORAL_BIG_JELLYFISH"
+      },
+      "result": "Memory access",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "journal:karaka",
+      "source": "journal:karaka",
+      "name": "Karaka",
+      "scene": "memory_coral_tower",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 56.2,
+        "aboveBottom": 50.8,
+        "evidence": "pickups / NAME_CORAL_WARRIOR"
+      },
+      "result": "Memory access",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "journal:kakri",
+      "source": "journal:kakri",
+      "name": "Kakri",
+      "scene": "memory_coral_tower",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 38.3,
+        "aboveBottom": 51.8,
+        "evidence": "pickups / NAME_CORAL_FLYER"
+      },
+      "result": "Memory access",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "journal:yago",
+      "source": "journal:yago",
+      "name": "Yago",
+      "scene": "memory_coral_tower",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 50.5,
+        "aboveBottom": 60.3,
+        "evidence": "pickups / NAME_CORAL_FLYER_THROW"
+      },
+      "result": "Memory access",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "journal:karak-gor",
+      "source": "journal:karak-gor",
+      "name": "Karak Gor",
+      "scene": "memory_coral_tower",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 59.6,
+        "aboveBottom": 51.2,
+        "evidence": "pickups / NAME_CORAL_BRAWLER"
+      },
+      "result": "Memory access",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "journal:alita",
+      "source": "journal:alita",
+      "name": "Alita",
+      "scene": "memory_coral_tower",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 37.8,
+        "aboveBottom": 60.2,
+        "evidence": "pickups / NAME_CORAL_HUNTER"
+      },
+      "result": "Memory access",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "journal:corrcrust-karaka",
+      "source": "journal:corrcrust-karaka",
+      "name": "Corrcrust Karaka",
+      "scene": "memory_coral_tower",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 49.4,
+        "aboveBottom": 65.0,
+        "evidence": "pickups / NAME_CORAL_BUBBLE_BRUTE"
+      },
+      "result": "Memory access",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "journal:crust-king-khann",
+      "source": "journal:crust-king-khann",
+      "name": "Crust King Khann",
+      "scene": "memory_coral_tower",
+      "original": [
+        283.4,
+        741.6
+      ],
+      "approaches": [
+        [
+          "coral_28",
+          [
+            287.0,
+            742.28
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 55.2,
+        "aboveBottom": 97.9,
+        "evidence": "pickups / NAME_CORAL_KING"
+      },
+      "result": "Memory access",
+      "position": [
+        287.0,
+        742.28
+      ],
+      "evidence": "entrances / coral_tower_01"
+    },
+    {
+      "id": "journal:voltvyrm",
+      "source": "journal:voltvyrm",
+      "name": "Voltvyrm",
+      "scene": "coral_29",
+      "original": [
+        504.1,
+        720.3
+      ],
+      "approaches": [
+        [
+          "coral_35b",
+          [
+            505.16,
+            720.61
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 57.3,
+        "aboveBottom": 36.0,
+        "evidence": "pickups / NAME_ZAP_CORE_ENEMY"
+      },
+      "result": "Interior entrance",
+      "position": [
+        505.16,
+        720.61
+      ],
+      "evidence": "entrances / coral_29"
+    },
+    {
+      "id": "journal:giant-drapemite",
+      "source": "journal:giant-drapemite",
+      "name": "Giant Drapemite",
+      "scene": "hang_06_bank",
+      "original": [
+        1234.6,
+        507.6
+      ],
+      "approaches": [
+        [
+          "hang_06",
+          [
+            1234.73,
+            507.36
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 82.0,
+        "aboveBottom": 24.3,
+        "evidence": "pickups / NAME_UNDERSTORE_MITE_GIANT"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1234.73,
+        507.36
+      ],
+      "evidence": "entrances / hang_06_bank"
+    },
+    {
+      "id": "journal:clawmaiden",
+      "source": "journal:clawmaiden",
+      "name": "Clawmaiden",
+      "scene": "hang_14",
+      "original": [
+        1255.9,
+        484.4
+      ],
+      "approaches": [
+        [
+          "hang_16",
+          [
+            1253.38,
+            483.46
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 24.6,
+        "aboveBottom": 22.4,
+        "evidence": "pickups / NAME_SONG_HANDMAIDEN"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1253.38,
+        483.46
+      ],
+      "evidence": "entrances / hang_14"
+    },
+    {
+      "id": "journal:surgeon",
+      "source": "journal:surgeon",
+      "name": "Surgeon",
+      "scene": "ward_09",
+      "original": [
+        1421.8,
+        772.1
+      ],
+      "approaches": [
+        [
+          "ward_03",
+          [
+            1420.33,
+            770.26
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 34.7,
+        "aboveBottom": 22.9,
+        "evidence": "pickups / NAME_SONG_PILGRIM_02"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1420.33,
+        770.26
+      ],
+      "evidence": "entrances / ward_09"
+    },
+    {
+      "id": "journal:cogwork-underfly",
+      "source": "journal:cogwork-underfly",
+      "name": "Cogwork Underfly",
+      "scene": "under_13",
+      "original": [
+        1359.0,
+        905.2
+      ],
+      "result": "Projected object",
+      "position": [
+        1354.05,
+        869.29
+      ],
+      "evidence": "pickups / NAME_UNDERSTORE_AUTOMATON"
+    },
+    {
+      "id": "journal:cogwork-dancers",
+      "source": "journal:cogwork-dancers",
+      "name": "Cogwork Dancers",
+      "scene": "cog_dancers",
+      "original": [
+        1373.1,
+        526.7
+      ],
+      "result": "Room anchor",
+      "position": [
+        1373.1,
+        526.7
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "journal:freshfly",
+      "source": "journal:freshfly",
+      "name": "Freshfly",
+      "scene": "slab_16b",
+      "original": [
+        716.4,
+        526.4
+      ],
+      "approaches": [
+        [
+          "slab_16",
+          [
+            710.77,
+            532.63
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 76.1,
+        "aboveBottom": 48.4,
+        "evidence": "pickups / NAME_SLAB_FLY_SMALL_FRESH"
+      },
+      "result": "Interior entrance",
+      "position": [
+        710.77,
+        532.63
+      ],
+      "evidence": "entrances / slab_16b"
+    },
+    {
+      "id": "journal:broodmother",
+      "source": "journal:broodmother",
+      "name": "Broodmother",
+      "scene": "slab_16b",
+      "original": [
+        716.4,
+        526.4
+      ],
+      "approaches": [
+        [
+          "slab_16",
+          [
+            710.77,
+            532.63
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        710.77,
+        532.63
+      ],
+      "evidence": "entrances / slab_16b"
+    },
+    {
+      "id": "journal:mnemonord",
+      "source": "journal:mnemonord",
+      "name": "Mnemonord",
+      "scene": "peak_06",
+      "original": [
+        542.6,
+        500.6
+      ],
+      "approaches": [
+        [
+          "peak_06b",
+          [
+            548.17,
+            505.21
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        548.17,
+        505.21
+      ],
+      "evidence": "entrances / peak_06"
+    },
+    {
+      "id": "journal:winged-lifeseed",
+      "source": "journal:winged-lifeseed",
+      "name": "Winged Lifeseed",
+      "scene": "bay_island_basement_03",
+      "original": [
+        3240.4,
+        455.9
+      ],
+      "result": "Room anchor",
+      "position": [
+        3240.4,
+        455.9
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "journal:clover-dancers",
+      "source": "journal:clover-dancers",
+      "name": "Clover Dancers",
+      "scene": "clover_10",
+      "original": [
+        2383.1,
+        1050.3
+      ],
+      "result": "Room anchor",
+      "position": [
+        2383.1,
+        1050.3
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "journal:gloomsac",
+      "source": "journal:gloomsac",
+      "name": "Gloomsac",
+      "scene": "abyss_02",
+      "original": [
+        1477.45,
+        1804.55
+      ],
+      "result": "Room anchor",
+      "position": [
+        1477.45,
+        1804.55
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "journal:wingmould",
+      "source": "journal:wingmould",
+      "name": "Wingmould",
+      "scene": "tut_04",
+      "original": [
+        479.1,
+        1483.9
+      ],
+      "approaches": [
+        [
+          "tut_03",
+          [
+            480.51,
+            1488.16
+          ],
+          "door2"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        480.51,
+        1488.16
+      ],
+      "evidence": "entrances / tut_04"
+    },
+    {
+      "id": "journal:garpid",
+      "source": "journal:garpid",
+      "name": "Garpid",
+      "scene": "cradle_destroyed_challenge_01",
+      "original": [
+        1372.5,
+        132.8
+      ],
+      "result": "Room anchor",
+      "position": [
+        1372.5,
+        132.8
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "journal:imoba",
+      "source": "journal:imoba",
+      "name": "Imoba",
+      "scene": "cradle_destroyed_challenge_01",
+      "original": [
+        1372.5,
+        132.8
+      ],
+      "local": {
+        "fromLeft": 68.5,
+        "aboveBottom": 78.8,
+        "evidence": "pickups / NAME_SPIKE_LAZY_FLYER"
+      },
+      "result": "Room anchor",
+      "position": [
+        1372.5,
+        132.8
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "journal:skrill",
+      "source": "journal:skrill",
+      "name": "Skrill",
+      "scene": "abandoned_town",
+      "original": [
+        1372.5,
+        112.0
+      ],
+      "local": {
+        "fromLeft": 44.9,
+        "aboveBottom": 19.4,
+        "evidence": "pickups / NAME_SURFACE_SCUTTLER"
+      },
+      "result": "Room anchor",
+      "position": [
+        1372.5,
+        112.0
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "journal:bell-eater",
+      "source": "journal:bell-eater",
+      "name": "Bell Eater",
+      "scene": "belltown_basement",
+      "original": [
+        1196.6,
+        1242.4
+      ],
+      "approaches": [
+        [
+          "belltown",
+          [
+            1198.23,
+            1238.74
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1198.23,
+        1238.74
+      ],
+      "evidence": "entrances / belltown_basement"
+    },
+    {
+      "id": "journal:first-sinner",
+      "source": "journal:first-sinner",
+      "name": "First Sinner",
+      "scene": "slab_10b",
+      "original": [
+        842.3,
+        712.4
+      ],
+      "approaches": [
+        [
+          "slab_10c",
+          [
+            842.48,
+            709.73
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        842.48,
+        709.73
+      ],
+      "evidence": "entrances / slab_10b"
+    },
+    {
+      "id": "journal:phantom",
+      "source": "journal:phantom",
+      "name": "Phantom",
+      "scene": "organ_01",
+      "original": [
+        1727.2,
+        917.3
+      ],
+      "approaches": [
+        [
+          "dust_09",
+          [
+            1719.92,
+            904.77
+          ],
+          "door1"
+        ],
+        [
+          "dust_09",
+          [
+            1720.68,
+            930.15
+          ],
+          "door2"
+        ],
+        [
+          "library_12",
+          [
+            1727.09,
+            785.69
+          ],
+          "door1"
+        ]
+      ],
+      "local": {
+        "fromLeft": 48.4,
+        "aboveBottom": 45.5,
+        "evidence": "pickups / NAME_PHANTOM"
+      },
+      "result": "Interior entrance",
+      "position": [
+        1719.92,
+        904.77
+      ],
+      "evidence": "entrances / organ_01"
+    },
+    {
+      "id": "npc:gilly:ant_queen:None",
+      "source": "npc:gilly:ant_queen:None",
+      "name": "Gilly",
+      "scene": "ant_queen",
+      "original": [
+        2155.5,
+        1297.3
+      ],
+      "approaches": [
+        [
+          "bone_east_25",
+          [
+            2157.35,
+            1297.5
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        2157.35,
+        1297.5
+      ],
+      "evidence": "entrances / ant_queen"
+    },
+    {
+      "id": "npc:hh-patron-left:halfway_01:None",
+      "source": "npc:hh-patron-left:halfway_01:None",
+      "name": "Aged Pilgrim",
+      "scene": "halfway_01",
+      "original": [
+        1595.9,
+        1163.3
+      ],
+      "approaches": [
+        [
+          "greymoor_03",
+          [
+            1606.54,
+            1164.54
+          ],
+          "left3"
+        ],
+        [
+          "greymoor_03",
+          [
+            1584.64,
+            1164.54
+          ],
+          "right4"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1606.54,
+        1164.54
+      ],
+      "evidence": "entrances / halfway_01"
+    },
+    {
+      "id": "npc:hh-patron-right:halfway_01:None",
+      "source": "npc:hh-patron-right:halfway_01:None",
+      "name": "Exhausted Pilgrim",
+      "scene": "halfway_01",
+      "original": [
+        1595.9,
+        1163.3
+      ],
+      "approaches": [
+        [
+          "greymoor_03",
+          [
+            1606.54,
+            1164.54
+          ],
+          "left3"
+        ],
+        [
+          "greymoor_03",
+          [
+            1584.64,
+            1164.54
+          ],
+          "right4"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1606.54,
+        1164.54
+      ],
+      "evidence": "entrances / halfway_01"
+    },
+    {
+      "id": "npc:hunter-fan:coral_29:None",
+      "source": "npc:hunter-fan:coral_29:None",
+      "name": "Nuu",
+      "scene": "coral_29",
+      "original": [
+        504.1,
+        720.3
+      ],
+      "approaches": [
+        [
+          "coral_35b",
+          [
+            505.16,
+            720.61
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        505.16,
+        720.61
+      ],
+      "evidence": "entrances / coral_29"
+    },
+    {
+      "id": "npc:huntress-runt:room_huntress:None",
+      "source": "npc:huntress-runt:room_huntress:None",
+      "name": "Runt",
+      "scene": "room_huntress",
+      "original": [
+        1919.0,
+        579.8
+      ],
+      "approaches": [
+        [
+          "aqueduct_04",
+          [
+            1925.54,
+            579.68
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1925.54,
+        579.68
+      ],
+      "evidence": "entrances / room_huntress"
+    },
+    {
+      "id": "npc:little-pilgrim-n:bone_east_10_room:None",
+      "source": "npc:little-pilgrim-n:bone_east_10_room:None",
+      "name": "Pilby",
+      "scene": "bone_east_10_room",
+      "original": [
+        1914.6,
+        1382.3
+      ],
+      "approaches": [
+        [
+          "bone_east_10",
+          [
+            1918.6,
+            1388.67
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1918.6,
+        1388.67
+      ],
+      "evidence": "entrances / bone_east_10_room"
+    },
+    {
+      "id": "npc:mask-maker:peak_mask_maker:None",
+      "source": "npc:mask-maker:peak_mask_maker:None",
+      "name": "Mask Maker",
+      "scene": "peak_mask_maker",
+      "original": [
+        295.5,
+        351.7
+      ],
+      "approaches": [
+        [
+          "peak_05d",
+          [
+            296.92,
+            352.38
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        296.92,
+        352.38
+      ],
+      "evidence": "entrances / peak_mask_maker"
+    },
+    {
+      "id": "npc:mr-mushroom:cradle_destroyed_challenge_01:None",
+      "source": "npc:mr-mushroom:cradle_destroyed_challenge_01:None",
+      "name": "Mister Mushroom",
+      "scene": "cradle_destroyed_challenge_01",
+      "original": [
+        1372.5,
+        132.8
+      ],
+      "local": {
+        "fromLeft": 60.7,
+        "aboveBottom": 93.6,
+        "evidence": "SilksongCompletionMap / cradle_destroyed_challenge_01:Mr Mushroom NPC"
+      },
+      "result": "Room anchor",
+      "position": [
+        1372.5,
+        132.8
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "npc:sherma:ward_09:None",
+      "source": "npc:sherma:ward_09:None",
+      "name": "Sherma",
+      "scene": "ward_09",
+      "original": [
+        1421.8,
+        772.1
+      ],
+      "approaches": [
+        [
+          "ward_03",
+          [
+            1420.33,
+            770.26
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1420.33,
+        770.26
+      ],
+      "evidence": "entrances / ward_09"
+    },
+    {
+      "id": "npc:sherma-pilgrim:halfway_01:None",
+      "source": "npc:sherma-pilgrim:halfway_01:None",
+      "name": "Weary Pilgrim",
+      "scene": "halfway_01",
+      "original": [
+        1595.9,
+        1163.3
+      ],
+      "approaches": [
+        [
+          "greymoor_03",
+          [
+            1606.54,
+            1164.54
+          ],
+          "left3"
+        ],
+        [
+          "greymoor_03",
+          [
+            1584.64,
+            1164.54
+          ],
+          "right4"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1606.54,
+        1164.54
+      ],
+      "evidence": "entrances / halfway_01"
+    },
+    {
+      "id": "npc:slab-prisoner:slab_cell_creature:None",
+      "source": "npc:slab-prisoner:slab_cell_creature:None",
+      "name": "Old Penitent",
+      "scene": "slab_cell_creature",
+      "original": [
+        816.5,
+        605.5
+      ],
+      "approaches": [
+        [
+          "slab_23",
+          [
+            820.69,
+            609.88
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        820.69,
+        609.88
+      ],
+      "evidence": "entrances / slab_cell_creature"
+    },
+    {
+      "id": "npc:snail-shamans:tut_04:None",
+      "source": "npc:snail-shamans:tut_04:None",
+      "name": "Snail Shamans",
+      "scene": "tut_04",
+      "original": [
+        479.1,
+        1483.9
+      ],
+      "approaches": [
+        [
+          "tut_03",
+          [
+            480.51,
+            1488.16
+          ],
+          "door2"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        480.51,
+        1488.16
+      ],
+      "evidence": "entrances / tut_04"
+    },
+    {
+      "id": "person:pinstress",
+      "source": "person:pinstress",
+      "name": "Pinstress",
+      "scene": "room_pinstress",
+      "original": [
+        303.5,
+        1005.6
+      ],
+      "approaches": [
+        [
+          "coral_34",
+          [
+            302.08,
+            1009.24
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        302.08,
+        1009.24
+      ],
+      "evidence": "entrances / room_pinstress"
+    },
+    {
+      "id": "person:loddie",
+      "source": "person:loddie",
+      "name": "Loddie",
+      "scene": "bone_12",
+      "original": [
+        1159.6,
+        1417.0
+      ],
+      "approaches": [
+        [
+          "bone_08",
+          [
+            1158.61,
+            1420.66
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1158.61,
+        1420.66
+      ],
+      "evidence": "entrances / bone_12"
+    },
+    {
+      "id": "shop:mort:0",
+      "source": "shop:mort:0",
+      "name": "Mort",
+      "scene": "bone_east_10_room",
+      "original": [
+        1914.6,
+        1382.3
+      ],
+      "approaches": [
+        [
+          "bone_east_10",
+          [
+            1918.6,
+            1388.67
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1918.6,
+        1388.67
+      ],
+      "evidence": "entrances / bone_east_10_room"
+    },
+    {
+      "id": "shop:shakra:0",
+      "source": "shop:shakra:0",
+      "name": "Shakra",
+      "scene": "ant_04_mid",
+      "original": [
+        1402.1,
+        1355.45
+      ],
+      "retained": "shakra:0",
+      "result": "Merged duplicate",
+      "position": [
+        1462.3,
+        1358.7
+      ],
+      "evidence": "shakra:0"
+    },
+    {
+      "id": "shop:shakra:1",
+      "source": "shop:shakra:1",
+      "name": "Shakra",
+      "scene": "ant_20",
+      "original": [
+        1707.6,
+        1357.55
+      ],
+      "retained": "shakra:1",
+      "result": "Merged duplicate",
+      "position": [
+        1682.7,
+        1370.4
+      ],
+      "evidence": "shakra:1"
+    },
+    {
+      "id": "shop:shakra:2",
+      "source": "shop:shakra:2",
+      "name": "Shakra",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "retained": "shakra:2",
+      "result": "Merged duplicate",
+      "position": [
+        1214.3,
+        1225.8
+      ],
+      "evidence": "shakra:2"
+    },
+    {
+      "id": "shop:shakra:3",
+      "source": "shop:shakra:3",
+      "name": "Shakra",
+      "scene": "bone_04",
+      "original": [
+        821.55,
+        1385.3
+      ],
+      "retained": "shakra:3",
+      "result": "Merged duplicate",
+      "position": [
+        773.5,
+        1386
+      ],
+      "evidence": "shakra:3"
+    },
+    {
+      "id": "shop:shakra:4",
+      "source": "shop:shakra:4",
+      "name": "Shakra",
+      "scene": "bone_east_01",
+      "original": [
+        1401.45,
+        1461.2
+      ],
+      "retained": "shakra:4",
+      "result": "Merged duplicate",
+      "position": [
+        1396.9,
+        1486.3
+      ],
+      "evidence": "shakra:4"
+    },
+    {
+      "id": "shop:shakra:5",
+      "source": "shop:shakra:5",
+      "name": "Shakra",
+      "scene": "bone_east_21",
+      "original": [
+        1878.7,
+        1487.8
+      ],
+      "retained": "shakra:5",
+      "result": "Merged duplicate",
+      "position": [
+        1877.7,
+        1492.3
+      ],
+      "evidence": "shakra:5"
+    },
+    {
+      "id": "shop:shakra:6",
+      "source": "shop:shakra:6",
+      "name": "Shakra",
+      "scene": "bonetown",
+      "original": [
+        583.15,
+        1437.65
+      ],
+      "retained": "shakra:6",
+      "result": "Merged duplicate",
+      "position": [
+        701.9,
+        1454.4
+      ],
+      "evidence": "shakra:6"
+    },
+    {
+      "id": "shop:shakra:7",
+      "source": "shop:shakra:7",
+      "name": "Shakra",
+      "scene": "coral_12",
+      "original": [
+        656.3,
+        1042.2
+      ],
+      "retained": "shakra:7",
+      "result": "Merged duplicate",
+      "position": [
+        671.7,
+        1064.1
+      ],
+      "evidence": "shakra:7"
+    },
+    {
+      "id": "shop:shakra:8",
+      "source": "shop:shakra:8",
+      "name": "Shakra",
+      "scene": "coral_40",
+      "original": [
+        471.0,
+        832.15
+      ],
+      "retained": "shakra:8",
+      "result": "Merged duplicate",
+      "position": [
+        458.6,
+        833.6
+      ],
+      "evidence": "shakra:8"
+    },
+    {
+      "id": "shop:shakra:9",
+      "source": "shop:shakra:9",
+      "name": "Shakra",
+      "scene": "crawl_01",
+      "original": [
+        509.55,
+        1299.6
+      ],
+      "retained": "shakra:9",
+      "result": "Merged duplicate",
+      "position": [
+        475.8,
+        1304.8
+      ],
+      "evidence": "shakra:9"
+    },
+    {
+      "id": "shop:shakra:10",
+      "source": "shop:shakra:10",
+      "name": "Shakra",
+      "scene": "dust_10",
+      "original": [
+        1688.25,
+        1036.15
+      ],
+      "retained": "shakra:10",
+      "result": "Merged duplicate",
+      "position": [
+        1713.1,
+        1032.4
+      ],
+      "evidence": "shakra:10"
+    },
+    {
+      "id": "shop:shakra:11",
+      "source": "shop:shakra:11",
+      "name": "Shakra",
+      "scene": "greymoor_02",
+      "original": [
+        1926.65,
+        1125.65
+      ],
+      "retained": "shakra:11",
+      "result": "Merged duplicate",
+      "position": [
+        1944.4,
+        1179.6
+      ],
+      "evidence": "shakra:11"
+    },
+    {
+      "id": "shop:shakra:12",
+      "source": "shop:shakra:12",
+      "name": "Shakra",
+      "scene": "greymoor_08",
+      "original": [
+        1344.9,
+        1229.75
+      ],
+      "retained": "shakra:12",
+      "result": "Merged duplicate",
+      "position": [
+        1310.9,
+        1240.8
+      ],
+      "evidence": "shakra:12"
+    },
+    {
+      "id": "shop:shakra:13",
+      "source": "shop:shakra:13",
+      "name": "Shakra",
+      "scene": "peak_02",
+      "original": [
+        565.75,
+        615.5
+      ],
+      "retained": "shakra:13",
+      "result": "Merged duplicate",
+      "position": [
+        575.3,
+        693
+      ],
+      "evidence": "shakra:13"
+    },
+    {
+      "id": "shop:shakra:14",
+      "source": "shop:shakra:14",
+      "name": "Shakra",
+      "scene": "shadow_23",
+      "original": [
+        2020.3,
+        847.75
+      ],
+      "retained": "shakra:14",
+      "result": "Merged duplicate",
+      "position": [
+        2028.9,
+        849.4
+      ],
+      "evidence": "shakra:14"
+    },
+    {
+      "id": "shop:shakra:15",
+      "source": "shop:shakra:15",
+      "name": "Shakra",
+      "scene": "shellwood_01",
+      "original": [
+        1038.75,
+        1206.85
+      ],
+      "retained": "shakra:15",
+      "result": "Merged duplicate",
+      "position": [
+        1078.1,
+        1239.4
+      ],
+      "evidence": "shakra:15"
+    },
+    {
+      "id": "shop:shakra:16",
+      "source": "shop:shakra:16",
+      "name": "Shakra",
+      "scene": "shellwood_16",
+      "original": [
+        890.65,
+        1227.3
+      ],
+      "retained": "shakra:16",
+      "result": "Merged duplicate",
+      "position": [
+        892.2,
+        1228
+      ],
+      "evidence": "shakra:16"
+    },
+    {
+      "id": "shop:squill:0",
+      "source": "shop:squill:0",
+      "name": "Squill",
+      "scene": "bay_shop",
+      "original": [
+        2395.6,
+        896.6
+      ],
+      "approaches": [
+        [
+          "bay_01",
+          [
+            2393.75,
+            900.47
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        2393.75,
+        900.47
+      ],
+      "evidence": "entrances / bay_shop"
+    },
+    {
+      "id": "bell:bellShrineEnclave",
+      "source": "bell:bellShrineEnclave",
+      "name": "Bell Shrine",
+      "scene": "bellshrine_enclave",
+      "original": [
+        1659.2,
+        550.7
+      ],
+      "approaches": [
+        [
+          "song_enclave",
+          [
+            1658.69,
+            552.91
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1658.69,
+        552.91
+      ],
+      "evidence": "entrances / bellshrine_enclave"
+    },
+    {
+      "id": "giver:Bone_East_Umbrella",
+      "source": "giver:Bone_East_Umbrella",
+      "name": "Seamstress",
+      "scene": "bone_east_umbrella",
+      "original": [
+        2019.1,
+        1513.6
+      ],
+      "approaches": [
+        [
+          "bone_east_09",
+          [
+            2015.95,
+            1512.39
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        2015.95,
+        1512.39
+      ],
+      "evidence": "entrances / bone_east_umbrella"
+    },
+    {
+      "id": "giver:Belltown_Room_doctor",
+      "source": "giver:Belltown_Room_doctor",
+      "name": "Yarnaby",
+      "scene": "belltown_room_doctor",
+      "original": [
+        1317.75,
+        1119.55
+      ],
+      "result": "Giver site",
+      "position": [
+        1283.1,
+        1135.5
+      ],
+      "evidence": "spots.XY / giver:belltown_room_doctor"
+    },
+    {
+      "id": "giver:Crawl_08",
+      "source": "giver:Crawl_08",
+      "name": "Alchemist Zylotol",
+      "scene": "crawl_08",
+      "original": [
+        369.7,
+        1288.5
+      ],
+      "result": "Giver site",
+      "position": [
+        370,
+        1289.2
+      ],
+      "evidence": "spots.XY / giver:crawl_08"
+    },
+    {
+      "id": "giver:Song_09b",
+      "source": "giver:Song_09b",
+      "name": "Loyal Mergwin",
+      "scene": "song_09b",
+      "original": [
+        1285.25,
+        647.35
+      ],
+      "result": "Giver site",
+      "position": [
+        1304.9,
+        615.7
+      ],
+      "evidence": "spots.XY / giver:song_09b"
+    },
+    {
+      "id": "giver:Room_Huntress",
+      "source": "giver:Room_Huntress",
+      "name": "Huntress",
+      "scene": "room_huntress",
+      "original": [
+        1919.0,
+        579.8
+      ],
+      "approaches": [
+        [
+          "aqueduct_04",
+          [
+            1925.54,
+            579.68
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1925.54,
+        579.68
+      ],
+      "evidence": "entrances / room_huntress"
+    },
+    {
+      "id": "giver:Dust_Shack",
+      "source": "giver:Dust_Shack",
+      "name": "Crull And Benjin",
+      "scene": "dust_shack",
+      "original": [
+        1847.4,
+        1009.4
+      ],
+      "approaches": [
+        [
+          "dust_04",
+          [
+            1846.27,
+            1011.12
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1846.27,
+        1011.12
+      ],
+      "evidence": "entrances / dust_shack"
+    },
+    {
+      "id": "giver:Bone_10",
+      "source": "giver:Bone_10",
+      "name": "Fleamaster Mooshka",
+      "scene": "bone_10",
+      "original": [
+        987.25,
+        1414.9
+      ],
+      "result": "Giver site",
+      "position": [
+        973.4,
+        1428
+      ],
+      "evidence": "spots.XY / giver:bone_10"
+    },
+    {
+      "id": "giver:Room_Witch",
+      "source": "giver:Room_Witch",
+      "name": "Greyroot",
+      "scene": "room_witch",
+      "original": [
+        902.25,
+        1189.7
+      ],
+      "result": "Giver site",
+      "position": [
+        895.5,
+        1197.2
+      ],
+      "evidence": "spots.XY / giver:room_witch"
+    },
+    {
+      "id": "giver:Song_Enclave",
+      "source": "giver:Song_Enclave",
+      "name": "Caretaker",
+      "scene": "song_enclave",
+      "original": [
+        1654.15,
+        544.45
+      ],
+      "result": "Giver site",
+      "position": [
+        1654.1,
+        552
+      ],
+      "evidence": "spots.XY / giver:song_enclave"
+    },
+    {
+      "id": "giver:Sprintmaster_Cave",
+      "source": "giver:Sprintmaster_Cave",
+      "name": "Sprintmaster Swift",
+      "scene": "sprintmaster_cave",
+      "original": [
+        2362.2,
+        1356.5
+      ],
+      "approaches": [
+        [
+          "bone_east_18b",
+          [
+            2359.65,
+            1352.21
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        2359.65,
+        1352.21
+      ],
+      "evidence": "entrances / sprintmaster_cave"
+    },
+    {
+      "id": "giver:Coral_37",
+      "source": "giver:Coral_37",
+      "name": "Steel Seer Zi",
+      "scene": "coral_37",
+      "original": [
+        726.45,
+        1041.6
+      ],
+      "result": "Giver site",
+      "position": [
+        750.9,
+        1043.4
+      ],
+      "evidence": "spots.XY / giver:coral_37"
+    },
+    {
+      "id": "giver:Bone_Steel_Servant",
+      "source": "giver:Bone_Steel_Servant",
+      "name": "Sula",
+      "scene": "bone_steel_servant",
+      "original": [
+        251.95,
+        1487.4
+      ],
+      "result": "Giver site",
+      "position": [
+        215.7,
+        1499.8
+      ],
+      "evidence": "spots.XY / giver:bone_steel_servant"
+    },
+    {
+      "id": "giver:Bay_Fort_12",
+      "source": "giver:Bay_Fort_12",
+      "name": "Meego",
+      "scene": "bay_fort_12",
+      "original": [
+        3293.9,
+        669.2
+      ],
+      "result": "Giver site",
+      "position": [
+        3305,
+        667.2
+      ],
+      "evidence": "spots.XY / giver:bay_fort_12"
+    },
+    {
+      "id": "giver:Bay_Island_Tavern",
+      "source": "giver:Bay_Island_Tavern",
+      "name": "Peep",
+      "scene": "bay_island_tavern",
+      "original": [
+        2899.95,
+        461.0
+      ],
+      "result": "Giver site",
+      "position": [
+        2887.1,
+        462.4
+      ],
+      "evidence": "spots.XY / giver:bay_island_tavern"
+    },
+    {
+      "id": "giver:Halfway_01:hunter_fan",
+      "source": "giver:Halfway_01:hunter_fan",
+      "name": "Nuu",
+      "scene": "halfway_01",
+      "original": [
+        1595.9,
+        1163.3
+      ],
+      "approaches": [
+        [
+          "greymoor_03",
+          [
+            1606.54,
+            1164.54
+          ],
+          "left3"
+        ],
+        [
+          "greymoor_03",
+          [
+            1584.64,
+            1164.54
+          ],
+          "right4"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1606.54,
+        1164.54
+      ],
+      "evidence": "entrances / halfway_01"
+    },
+    {
+      "id": "task:b9f45ca4f1cc27a913",
+      "source": "task:9",
+      "name": "Broodmother's Eye",
+      "scene": "slab_16b",
+      "original": [
+        716.4,
+        526.4
+      ],
+      "approaches": [
+        [
+          "slab_16",
+          [
+            710.77,
+            532.63
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        710.77,
+        532.63
+      ],
+      "evidence": "entrances / slab_16b"
+    },
+    {
+      "id": "task:ad46af7e250168448b",
+      "source": "task:12",
+      "name": "Steel Spines",
+      "scene": "dust_shack",
+      "original": [
+        1847.4,
+        1009.4
+      ],
+      "approaches": [
+        [
+          "dust_04",
+          [
+            1846.27,
+            1011.12
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1846.27,
+        1011.12
+      ],
+      "evidence": "entrances / dust_shack"
+    },
+    {
+      "id": "task:4d851d6421afcfd327",
+      "source": "task:50",
+      "name": "Seeker's Soul",
+      "scene": "shadow_bilehaven_room",
+      "original": [
+        2029.3,
+        621.8
+      ],
+      "approaches": [
+        [
+          "shadow_18",
+          [
+            2023.66,
+            623.09
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        2023.66,
+        623.09
+      ],
+      "evidence": "entrances / shadow_bilehaven_room"
+    },
+    {
+      "id": "task:a911187c59c53bcfb5",
+      "source": "task:51",
+      "name": "Vintage Nectar",
+      "scene": "ant_08",
+      "original": [
+        1595.7,
+        1184.3
+      ],
+      "local": {
+        "fromLeft": 52.8,
+        "aboveBottom": 27.7,
+        "evidence": "SilksongCompletionMap / ant_08:Collectable Item Pickup"
+      },
+      "result": "Room anchor",
+      "position": [
+        1595.7,
+        1184.3
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "task:89cf3d1799203cbfc1",
+      "source": "task:108",
+      "name": "Passing of the Age",
+      "scene": "cradle_destroyed_challenge_01",
+      "original": [
+        1372.5,
+        132.8
+      ],
+      "result": "Room anchor",
+      "position": [
+        1372.5,
+        132.8
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "task:c77379c5a33c78d1bf",
+      "source": "task:116",
+      "name": "Balm for the Wounded",
+      "scene": "ward_09",
+      "original": [
+        1421.8,
+        772.1
+      ],
+      "approaches": [
+        [
+          "ward_03",
+          [
+            1420.33,
+            770.26
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1420.33,
+        770.26
+      ],
+      "evidence": "entrances / ward_09"
+    },
+    {
+      "id": "wish:Save the Fleas",
+      "source": "wish:Save the Fleas",
+      "name": "The Lost Fleas",
+      "scene": "bone_10",
+      "original": [
+        987.25,
+        1414.9
+      ],
+      "result": "Giver site",
+      "position": [
+        973.4,
+        1428
+      ],
+      "evidence": "spots.XY / giver:bone_10"
+    },
+    {
+      "id": "wish:Save Courier Short",
+      "source": "wish:Save Courier Short",
+      "name": "My Missing Courier",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "result": "Wishwall",
+      "position": [
+        1169,
+        1239.2
+      ],
+      "evidence": "spots.XY / board:belltown"
+    },
+    {
+      "id": "wish:Save City Merchant",
+      "source": "wish:Save City Merchant",
+      "name": "The Wandering Merchant",
+      "scene": "song_enclave",
+      "original": [
+        1654.15,
+        544.45
+      ],
+      "result": "Wishwall",
+      "position": [
+        1663.4,
+        553.5
+      ],
+      "evidence": "spots.XY / board:song_enclave"
+    },
+    {
+      "id": "wish:Wood Witch Curse",
+      "source": "wish:Wood Witch Curse",
+      "name": "Rite of Rebirth",
+      "scene": "room_witch",
+      "original": [
+        902.25,
+        1189.7
+      ],
+      "result": "Giver site",
+      "position": [
+        895.5,
+        1197.2
+      ],
+      "evidence": "spots.XY / giver:room_witch"
+    },
+    {
+      "id": "wish:Save Courier Tall",
+      "source": "wish:Save Courier Tall",
+      "name": "My Missing Brother",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "result": "Wishwall",
+      "position": [
+        1169,
+        1239.2
+      ],
+      "evidence": "spots.XY / board:belltown"
+    },
+    {
+      "id": "wish:Doctor Curse Cure",
+      "source": "wish:Doctor Curse Cure",
+      "name": "Infestation Operation",
+      "scene": "belltown_room_doctor",
+      "original": [
+        1317.75,
+        1119.55
+      ],
+      "result": "Giver site",
+      "position": [
+        1283.1,
+        1135.5
+      ],
+      "evidence": "spots.XY / giver:belltown_room_doctor"
+    },
+    {
+      "id": "wish:Save Sherma",
+      "source": "wish:Save Sherma",
+      "name": "Balm for the Wounded",
+      "scene": "song_enclave",
+      "original": [
+        1654.15,
+        544.45
+      ],
+      "result": "Wishwall",
+      "position": [
+        1663.4,
+        553.5
+      ],
+      "evidence": "spots.XY / board:song_enclave"
+    },
+    {
+      "id": "wish:Shakra Final Quest",
+      "source": "wish:Shakra Final Quest",
+      "name": "Trail's End",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "result": "Wishwall",
+      "position": [
+        1169,
+        1239.2
+      ],
+      "evidence": "spots.XY / board:belltown"
+    },
+    {
+      "id": "wish:Save City Merchant Bridge",
+      "source": "wish:Save City Merchant Bridge",
+      "name": "The Lost Merchant",
+      "scene": "song_enclave",
+      "original": [
+        1654.15,
+        544.45
+      ],
+      "result": "Wishwall",
+      "position": [
+        1663.4,
+        553.5
+      ],
+      "evidence": "spots.XY / board:song_enclave"
+    },
+    {
+      "id": "wish:Song Knight",
+      "source": "wish:Song Knight",
+      "name": "Final Audience",
+      "scene": "song_enclave",
+      "original": [
+        1654.15,
+        544.45
+      ],
+      "result": "Wishwall",
+      "position": [
+        1663.4,
+        553.5
+      ],
+      "evidence": "spots.XY / board:song_enclave"
+    },
+    {
+      "id": "wish:Pinstress Battle",
+      "source": "wish:Pinstress Battle",
+      "name": "Fatal Resolve",
+      "scene": "room_pinstress",
+      "original": [
+        303.5,
+        1005.6
+      ],
+      "approaches": [
+        [
+          "coral_34",
+          [
+            302.08,
+            1009.24
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        302.08,
+        1009.24
+      ],
+      "evidence": "entrances / room_pinstress"
+    },
+    {
+      "id": "wish:Garmond Black Threaded",
+      "source": "wish:Garmond Black Threaded",
+      "name": "Hero's Call",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "result": "Wishwall",
+      "position": [
+        1169,
+        1239.2
+      ],
+      "evidence": "spots.XY / board:belltown"
+    },
+    {
+      "id": "wish:Tormented Trobbio",
+      "source": "wish:Tormented Trobbio",
+      "name": "Pain, Anguish and Misery",
+      "scene": "song_enclave",
+      "original": [
+        1654.15,
+        544.45
+      ],
+      "result": "Wishwall",
+      "position": [
+        1663.4,
+        553.5
+      ],
+      "evidence": "spots.XY / board:song_enclave"
+    },
+    {
+      "id": "wish:Bay Final Treasure Final",
+      "source": "wish:Bay Final Treasure Final",
+      "name": "Sea of Sorrow",
+      "scene": "bay_fort_12",
+      "original": [
+        3293.9,
+        669.2
+      ],
+      "result": "Giver site",
+      "position": [
+        3305,
+        667.2
+      ],
+      "evidence": "spots.XY / giver:bay_fort_12"
+    },
+    {
+      "id": "wish:Obtain Lightning Shield",
+      "source": "wish:Obtain Lightning Shield",
+      "name": "Bugs Adrift",
+      "scene": "bay_island_tavern",
+      "original": [
+        2899.95,
+        461.0
+      ],
+      "result": "Giver site",
+      "position": [
+        2887.1,
+        462.4
+      ],
+      "evidence": "spots.XY / giver:bay_island_tavern"
+    },
+    {
+      "id": "wish:Courier Bay Access Pt2",
+      "source": "wish:Courier Bay Access Pt2",
+      "name": "The Forgotten Sea",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "result": "Giver site",
+      "position": [
+        1165.2,
+        1226.9
+      ],
+      "evidence": "spots.XY / giver:belltown"
+    },
+    {
+      "id": "wish:Mossberry Collection 1",
+      "source": "wish:Mossberry Collection 1",
+      "name": "Berry Picking",
+      "scene": "mosstown_02c",
+      "original": [
+        781.45,
+        1341.1
+      ],
+      "result": "Giver site",
+      "position": [
+        795.1,
+        1342.8
+      ],
+      "evidence": "spots.XY / giver:mosstown_02c"
+    },
+    {
+      "id": "wish:Shell Flowers",
+      "source": "wish:Shell Flowers",
+      "name": "Rite of the Pollip",
+      "scene": "room_witch",
+      "original": [
+        902.25,
+        1189.7
+      ],
+      "result": "Giver site",
+      "position": [
+        895.5,
+        1197.2
+      ],
+      "evidence": "spots.XY / giver:room_witch"
+    },
+    {
+      "id": "wish:Shiny Bell Goomba",
+      "source": "wish:Shiny Bell Goomba",
+      "name": "Silver Bells",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "result": "Wishwall",
+      "position": [
+        1169,
+        1239.2
+      ],
+      "evidence": "spots.XY / board:belltown"
+    },
+    {
+      "id": "wish:Extractor Blue",
+      "source": "wish:Extractor Blue",
+      "name": "Alchemist's Assistant",
+      "scene": "crawl_08",
+      "original": [
+        369.7,
+        1288.5
+      ],
+      "result": "Giver site",
+      "position": [
+        370,
+        1289.2
+      ],
+      "evidence": "spots.XY / giver:crawl_08"
+    },
+    {
+      "id": "wish:Great Gourmand",
+      "source": "wish:Great Gourmand",
+      "name": "Great Taste of Pharloom",
+      "scene": "song_09b",
+      "original": [
+        1285.25,
+        647.35
+      ],
+      "result": "Giver site",
+      "position": [
+        1304.9,
+        615.7
+      ],
+      "evidence": "spots.XY / giver:song_09b"
+    },
+    {
+      "id": "wish:Extractor Blue Worms",
+      "source": "wish:Extractor Blue Worms",
+      "name": "Advanced Alchemy",
+      "scene": "crawl_08",
+      "original": [
+        369.7,
+        1288.5
+      ],
+      "result": "Giver site",
+      "position": [
+        370,
+        1289.2
+      ],
+      "evidence": "spots.XY / giver:crawl_08"
+    },
+    {
+      "id": "wish:Bay Gull Eggs",
+      "source": "wish:Bay Gull Eggs",
+      "name": "Egg Gathering",
+      "scene": "bay_01",
+      "original": [
+        2408.45,
+        866.55
+      ],
+      "result": "Wishwall",
+      "position": [
+        2386.8,
+        898.3
+      ],
+      "evidence": "spots.XY / board:bay_01"
+    },
+    {
+      "id": "wish:Retrieve Fishing Hooks",
+      "source": "wish:Retrieve Fishing Hooks",
+      "name": "Retrieve Squib Jigs",
+      "scene": "bay_01",
+      "original": [
+        2408.45,
+        866.55
+      ],
+      "result": "Wishwall",
+      "position": [
+        2386.8,
+        898.3
+      ],
+      "evidence": "spots.XY / board:bay_01"
+    },
+    {
+      "id": "wish:Building Materials",
+      "source": "wish:Building Materials",
+      "name": "Bone Bottom Repairs",
+      "scene": "bonetown",
+      "original": [
+        583.15,
+        1437.65
+      ],
+      "result": "Wishwall",
+      "position": [
+        693.4,
+        1470.1
+      ],
+      "evidence": "spots.XY / board:bonetown"
+    },
+    {
+      "id": "wish:Building Materials (Bridge)",
+      "source": "wish:Building Materials (Bridge)",
+      "name": "A Lifesaving Bridge",
+      "scene": "bonetown",
+      "original": [
+        583.15,
+        1437.65
+      ],
+      "result": "Wishwall",
+      "position": [
+        693.4,
+        1470.1
+      ],
+      "evidence": "spots.XY / board:bonetown"
+    },
+    {
+      "id": "wish:Belltown House Start",
+      "source": "wish:Belltown House Start",
+      "name": "Restoration of Bellhart",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "result": "Wishwall",
+      "position": [
+        1169,
+        1239.2
+      ],
+      "evidence": "spots.XY / board:belltown"
+    },
+    {
+      "id": "wish:Belltown House Mid",
+      "source": "wish:Belltown House Mid",
+      "name": "Bellhart's Glory",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "result": "Wishwall",
+      "position": [
+        1169,
+        1239.2
+      ],
+      "evidence": "spots.XY / board:belltown"
+    },
+    {
+      "id": "wish:Building Materials (Statue)",
+      "source": "wish:Building Materials (Statue)",
+      "name": "An Icon of Hope",
+      "scene": "bonetown",
+      "original": [
+        583.15,
+        1437.65
+      ],
+      "result": "Wishwall",
+      "position": [
+        693.4,
+        1470.1
+      ],
+      "evidence": "spots.XY / board:bonetown"
+    },
+    {
+      "id": "wish:Songclave Donation 1",
+      "source": "wish:Songclave Donation 1",
+      "name": "Building Up Songclave",
+      "scene": "song_enclave",
+      "original": [
+        1654.15,
+        544.45
+      ],
+      "result": "Wishwall",
+      "position": [
+        1663.4,
+        553.5
+      ],
+      "evidence": "spots.XY / board:song_enclave"
+    },
+    {
+      "id": "wish:Songclave Donation 2",
+      "source": "wish:Songclave Donation 2",
+      "name": "Strengthening Songclave",
+      "scene": "song_enclave",
+      "original": [
+        1654.15,
+        544.45
+      ],
+      "result": "Wishwall",
+      "position": [
+        1663.4,
+        553.5
+      ],
+      "evidence": "spots.XY / board:song_enclave"
+    },
+    {
+      "id": "wish:Bay Donation 1",
+      "source": "wish:Bay Donation 1",
+      "name": "Mercy for the Scoured",
+      "scene": "bay_01",
+      "original": [
+        2408.45,
+        866.55
+      ],
+      "result": "Wishwall",
+      "position": [
+        2386.8,
+        898.3
+      ],
+      "evidence": "spots.XY / board:bay_01"
+    },
+    {
+      "id": "wish:Pilgrim Rags",
+      "source": "wish:Pilgrim Rags",
+      "name": "Garb of the Pilgrims",
+      "scene": "bonetown",
+      "original": [
+        583.15,
+        1437.65
+      ],
+      "result": "Wishwall",
+      "position": [
+        693.4,
+        1470.1
+      ],
+      "evidence": "spots.XY / board:bonetown"
+    },
+    {
+      "id": "wish:Brolly Get",
+      "source": "wish:Brolly Get",
+      "name": "Flexile Spines",
+      "scene": "bone_east_umbrella",
+      "original": [
+        2019.1,
+        1513.6
+      ],
+      "approaches": [
+        [
+          "bone_east_09",
+          [
+            2015.95,
+            1512.39
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        2015.95,
+        1512.39
+      ],
+      "evidence": "entrances / bone_east_umbrella"
+    },
+    {
+      "id": "wish:Crow Feathers",
+      "source": "wish:Crow Feathers",
+      "name": "Crawbug Clearing",
+      "scene": "halfway_01",
+      "original": [
+        1595.9,
+        1163.3
+      ],
+      "approaches": [
+        [
+          "greymoor_03",
+          [
+            1606.54,
+            1164.54
+          ],
+          "left3"
+        ],
+        [
+          "greymoor_03",
+          [
+            1584.64,
+            1164.54
+          ],
+          "right4"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1606.54,
+        1164.54
+      ],
+      "evidence": "entrances / halfway_01"
+    },
+    {
+      "id": "wish:Rock Rollers",
+      "source": "wish:Rock Rollers",
+      "name": "Volatile Flintbeetles",
+      "scene": "bonetown",
+      "original": [
+        583.15,
+        1437.65
+      ],
+      "result": "Wishwall",
+      "position": [
+        693.4,
+        1470.1
+      ],
+      "evidence": "spots.XY / board:bonetown"
+    },
+    {
+      "id": "wish:Roach Killing",
+      "source": "wish:Roach Killing",
+      "name": "Roach Guts",
+      "scene": "dust_shack",
+      "original": [
+        1847.4,
+        1009.4
+      ],
+      "approaches": [
+        [
+          "dust_04",
+          [
+            1846.27,
+            1011.12
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1846.27,
+        1011.12
+      ],
+      "evidence": "entrances / dust_shack"
+    },
+    {
+      "id": "wish:Fine Pins",
+      "source": "wish:Fine Pins",
+      "name": "Fine Pins",
+      "scene": "song_enclave",
+      "original": [
+        1654.15,
+        544.45
+      ],
+      "result": "Wishwall",
+      "position": [
+        1663.4,
+        553.5
+      ],
+      "evidence": "spots.XY / board:song_enclave"
+    },
+    {
+      "id": "wish:Song Pilgrim Cloaks",
+      "source": "wish:Song Pilgrim Cloaks",
+      "name": "Cloaks of the Choir",
+      "scene": "song_enclave",
+      "original": [
+        1654.15,
+        544.45
+      ],
+      "result": "Wishwall",
+      "position": [
+        1663.4,
+        553.5
+      ],
+      "evidence": "spots.XY / board:song_enclave"
+    },
+    {
+      "id": "wish:Huntress Quest",
+      "source": "wish:Huntress Quest",
+      "name": "Broodfeast",
+      "scene": "room_huntress",
+      "original": [
+        1919.0,
+        579.8
+      ],
+      "approaches": [
+        [
+          "aqueduct_04",
+          [
+            1925.54,
+            579.68
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1925.54,
+        579.68
+      ],
+      "evidence": "entrances / room_huntress"
+    },
+    {
+      "id": "wish:Skull King",
+      "source": "wish:Skull King",
+      "name": "The Terrible Tyrant",
+      "scene": "bonetown",
+      "original": [
+        583.15,
+        1437.65
+      ],
+      "result": "Wishwall",
+      "position": [
+        693.4,
+        1470.1
+      ],
+      "evidence": "spots.XY / board:bonetown"
+    },
+    {
+      "id": "wish:Beastfly Hunt",
+      "source": "wish:Beastfly Hunt",
+      "name": "Savage Beastfly",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "result": "Wishwall",
+      "position": [
+        1169,
+        1239.2
+      ],
+      "evidence": "spots.XY / board:belltown"
+    },
+    {
+      "id": "wish:Broodmother Hunt",
+      "source": "wish:Broodmother Hunt",
+      "name": "The Wailing Mother",
+      "scene": "song_enclave",
+      "original": [
+        1654.15,
+        544.45
+      ],
+      "result": "Wishwall",
+      "position": [
+        1663.4,
+        553.5
+      ],
+      "evidence": "spots.XY / board:song_enclave"
+    },
+    {
+      "id": "wish:Destroy Thread Cores",
+      "source": "wish:Destroy Thread Cores",
+      "name": "Dark Hearts",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "result": "Wishwall",
+      "position": [
+        1169,
+        1239.2
+      ],
+      "evidence": "spots.XY / board:belltown"
+    },
+    {
+      "id": "wish:Ant Trapper",
+      "source": "wish:Ant Trapper",
+      "name": "The Hidden Hunter",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "result": "Wishwall",
+      "position": [
+        1169,
+        1239.2
+      ],
+      "evidence": "spots.XY / board:belltown"
+    },
+    {
+      "id": "wish:Giant Gull Hunt",
+      "source": "wish:Giant Gull Hunt",
+      "name": "Abersham the Insatiable",
+      "scene": "bay_island_tavern_interior",
+      "original": [
+        2888.95,
+        506.85
+      ],
+      "result": "Giver site",
+      "position": [
+        2888.9,
+        514.2
+      ],
+      "evidence": "spots.XY / giver:bay_island_tavern_interior"
+    },
+    {
+      "id": "wish:Courier Delivery Bonebottom",
+      "source": "wish:Courier Delivery Bonebottom",
+      "name": "Bone Bottom Supplies",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "result": "Giver site",
+      "position": [
+        1165.2,
+        1226.9
+      ],
+      "evidence": "spots.XY / giver:belltown"
+    },
+    {
+      "id": "wish:Courier Delivery Pilgrims Rest",
+      "source": "wish:Courier Delivery Pilgrims Rest",
+      "name": "Pilgrim's Rest Supplies",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "result": "Giver site",
+      "position": [
+        1165.2,
+        1226.9
+      ],
+      "evidence": "spots.XY / giver:belltown"
+    },
+    {
+      "id": "wish:Courier Delivery Fleatopia",
+      "source": "wish:Courier Delivery Fleatopia",
+      "name": "Fleatopia Supplies",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "result": "Giver site",
+      "position": [
+        1165.2,
+        1226.9
+      ],
+      "evidence": "spots.XY / giver:belltown"
+    },
+    {
+      "id": "wish:Courier Delivery Songclave",
+      "source": "wish:Courier Delivery Songclave",
+      "name": "Songclave Supplies",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "result": "Giver site",
+      "position": [
+        1165.2,
+        1226.9
+      ],
+      "evidence": "spots.XY / giver:belltown"
+    },
+    {
+      "id": "wish:Courier Delivery Dustpens Slave",
+      "source": "wish:Courier Delivery Dustpens Slave",
+      "name": "Queen's Egg",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "result": "Giver site",
+      "position": [
+        1165.2,
+        1226.9
+      ],
+      "evidence": "spots.XY / giver:belltown"
+    },
+    {
+      "id": "wish:Courier Delivery Mask Maker",
+      "source": "wish:Courier Delivery Mask Maker",
+      "name": "Liquid Lacquer",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "result": "Giver site",
+      "position": [
+        1165.2,
+        1226.9
+      ],
+      "evidence": "spots.XY / giver:belltown"
+    },
+    {
+      "id": "wish:Courier Delivery Fixer",
+      "source": "wish:Courier Delivery Fixer",
+      "name": "Survivor's Camp Supplies",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "result": "Giver site",
+      "position": [
+        1165.2,
+        1226.9
+      ],
+      "evidence": "spots.XY / giver:belltown"
+    },
+    {
+      "id": "wish:Courier Delivery Bay",
+      "source": "wish:Courier Delivery Bay",
+      "name": "Pharloom Bay Supplies",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "result": "Giver site",
+      "position": [
+        1165.2,
+        1226.9
+      ],
+      "evidence": "spots.XY / giver:belltown"
+    },
+    {
+      "id": "wish:Journal",
+      "source": "wish:Journal",
+      "name": "Bugs of Pharloom",
+      "scene": "halfway_01",
+      "original": [
+        1595.9,
+        1163.3
+      ],
+      "approaches": [
+        [
+          "greymoor_03",
+          [
+            1606.54,
+            1164.54
+          ],
+          "left3"
+        ],
+        [
+          "greymoor_03",
+          [
+            1584.64,
+            1164.54
+          ],
+          "right4"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        1606.54,
+        1164.54
+      ],
+      "evidence": "entrances / halfway_01"
+    },
+    {
+      "id": "wish:Soul Snare Pre",
+      "source": "wish:Soul Snare Pre",
+      "name": "Silk and Soul",
+      "scene": "belltown",
+      "original": [
+        1173.3,
+        1213.85
+      ],
+      "result": "Wishwall",
+      "position": [
+        1169,
+        1239.2
+      ],
+      "evidence": "spots.XY / board:belltown"
+    },
+    {
+      "id": "wish:Sprintmaster Race",
+      "source": "wish:Sprintmaster Race",
+      "name": "Fastest in Pharloom",
+      "scene": "sprintmaster_cave",
+      "original": [
+        2362.2,
+        1356.5
+      ],
+      "approaches": [
+        [
+          "bone_east_18b",
+          [
+            2359.65,
+            1352.21
+          ],
+          "door1"
+        ]
+      ],
+      "result": "Interior entrance",
+      "position": [
+        2359.65,
+        1352.21
+      ],
+      "evidence": "entrances / sprintmaster_cave"
+    },
+    {
+      "id": "wish:Mr Mushroom",
+      "source": "wish:Mr Mushroom",
+      "name": "Passing of the Age",
+      "scene": "aqueduct_05",
+      "original": [
+        2352.35,
+        542.6
+      ],
+      "result": "Giver site",
+      "position": [
+        2409.8,
+        515
+      ],
+      "evidence": "spots.XY / giver:aqueduct_05"
+    },
+    {
+      "id": "wish:Steel Sentinel Pt2",
+      "source": "wish:Steel Sentinel Pt2",
+      "name": "A Vassal Lost",
+      "scene": "bone_steel_servant",
+      "original": [
+        251.95,
+        1487.4
+      ],
+      "result": "Giver site",
+      "position": [
+        215.7,
+        1499.8
+      ],
+      "evidence": "spots.XY / giver:bone_steel_servant"
+    },
+    {
+      "id": "cocoon:Bonegrave",
+      "source": "cocoon:Bonegrave",
+      "name": "Plasmium Cocoon",
+      "scene": "bonegrave",
+      "original": [
+        309.8,
+        1452.2
+      ],
+      "result": "Room anchor",
+      "position": [
+        309.8,
+        1452.2
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "cocoon:Crawl_03",
+      "source": "cocoon:Crawl_03",
+      "name": "Plasmium Cocoon",
+      "scene": "crawl_03",
+      "original": [
+        353.3,
+        1328.95
+      ],
+      "result": "Room anchor",
+      "position": [
+        353.3,
+        1328.95
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    },
+    {
+      "id": "cocoon:Crawl_09",
+      "source": "cocoon:Crawl_09",
+      "name": "Plasmium Cocoon",
+      "scene": "crawl_09",
+      "original": [
+        314.2,
+        1399.7
+      ],
+      "result": "Room anchor",
+      "position": [
+        314.2,
+        1399.7
+      ],
+      "evidence": "No unique target measured. Retained original room reference."
+    }
+  ],
+  "newMarkers": [
+    {
+      "id": "poi:ruined-chapel",
+      "category": "Point of Interest",
+      "name": "Ruined Chapel",
+      "basis": "SEATS / tut_03 / RestBench",
+      "accuracy": "Bench reference",
+      "points": [
+        [
+          542.4,
+          1498.2
+        ]
+      ]
+    },
+    {
+      "id": "poi:belltown_room_spare",
+      "category": "Point of Interest",
+      "name": "Bellhome",
+      "basis": "entrances / belltown_room_spare",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          1178.5,
+          1211.72
+        ]
+      ]
+    },
+    {
+      "id": "poi:halfway_01",
+      "category": "Point of Interest",
+      "name": "Halfway Home",
+      "basis": "entrances / halfway_01",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          1606.54,
+          1164.54
+        ],
+        [
+          1584.64,
+          1164.54
+        ]
+      ]
+    },
+    {
+      "id": "poi:bone_east_10_room",
+      "category": "Point of Interest",
+      "name": "Pilgrim’s Rest",
+      "basis": "entrances / bone_east_10_room",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          1918.6,
+          1388.67
+        ]
+      ]
+    },
+    {
+      "id": "poi:room_pinstress",
+      "category": "Point of Interest",
+      "name": "Pinstress’s home",
+      "basis": "entrances / room_pinstress",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          302.08,
+          1009.24
+        ]
+      ]
+    },
+    {
+      "id": "poi:chapel_wanderer",
+      "category": "Point of Interest",
+      "name": "Chapel of the Wanderer",
+      "basis": "entrances / chapel_wanderer",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          345.26,
+          1481.71
+        ]
+      ]
+    },
+    {
+      "id": "poi:ant_19",
+      "category": "Point of Interest",
+      "name": "Chapel of the Beast",
+      "basis": "entrances / ant_19",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          1758.39,
+          1349.99
+        ]
+      ]
+    },
+    {
+      "id": "poi:greymoor_20c",
+      "category": "Point of Interest",
+      "name": "Chapel of the Reaper",
+      "basis": "entrances / greymoor_20c",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          1312.34,
+          1181.22
+        ]
+      ]
+    },
+    {
+      "id": "poi:under_20",
+      "category": "Point of Interest",
+      "name": "Chapel of the Architect",
+      "basis": "entrances / under_20",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          1400.44,
+          849.47
+        ]
+      ]
+    },
+    {
+      "id": "poi:organ_01",
+      "category": "Point of Interest",
+      "name": "Exhaust Organ",
+      "basis": "entrances / organ_01",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          1719.92,
+          904.77
+        ],
+        [
+          1720.68,
+          930.15
+        ],
+        [
+          1727.09,
+          785.69
+        ]
+      ]
+    },
+    {
+      "id": "poi:coral_tower_01",
+      "category": "Point of Interest",
+      "name": "Coral Tower",
+      "basis": "entrances / coral_tower_01",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          287.0,
+          742.28
+        ]
+      ]
+    },
+    {
+      "id": "poi:tut_04",
+      "category": "Point of Interest",
+      "name": "Snail Shamans",
+      "basis": "entrances / tut_04",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          480.51,
+          1488.16
+        ]
+      ]
+    },
+    {
+      "id": "lore:flame",
+      "category": "Lore",
+      "name": "Flickering Flame",
+      "basis": "entrances / tut_04",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          480.51,
+          1488.16
+        ]
+      ]
+    },
+    {
+      "id": "lore:aura",
+      "category": "Lore",
+      "name": "Anguished Aura",
+      "basis": "entrances / tut_04",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          480.51,
+          1488.16
+        ]
+      ]
+    },
+    {
+      "id": "lore:diet",
+      "category": "Lore",
+      "name": "Halfway Home scroll",
+      "basis": "entrances / halfway_01",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          1606.54,
+          1164.54
+        ],
+        [
+          1584.64,
+          1164.54
+        ]
+      ]
+    },
+    {
+      "id": "lore:birth",
+      "category": "Lore",
+      "name": "Coral Tower verse",
+      "basis": "entrances / coral_tower_01",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          287.0,
+          742.28
+        ]
+      ]
+    },
+    {
+      "id": "lore:cindril",
+      "category": "Lore",
+      "name": "Routes beyond Pharloom",
+      "basis": "door:Bone_East_14b",
+      "accuracy": "Projected gate",
+      "points": [
+        [
+          2300.319,
+          1537.968
+        ]
+      ]
+    },
+    {
+      "id": "lore:murglin",
+      "category": "Lore",
+      "name": "Weaver tools",
+      "basis": "door:Shadow_09",
+      "accuracy": "Projected gate",
+      "points": [
+        [
+          2225.022,
+          957.731
+        ]
+      ]
+    },
+    {
+      "id": "secret:trobbio",
+      "category": "Easter Egg",
+      "name": "Trobbio’s curtain call",
+      "basis": "boss:trobbio",
+      "accuracy": "Related site",
+      "points": [
+        [
+          1566.5,
+          693
+        ]
+      ]
+    },
+    {
+      "id": "misc:bed",
+      "category": "Miscellaneous",
+      "name": "Bellhome bed",
+      "basis": "entrances / belltown_room_spare",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          1178.5,
+          1211.72
+        ]
+      ]
+    },
+    {
+      "id": "misc:spa",
+      "category": "Miscellaneous",
+      "name": "Bellhome spa",
+      "basis": "entrances / belltown_room_spare",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          1178.5,
+          1211.72
+        ]
+      ]
+    },
+    {
+      "id": "misc:gramophone",
+      "category": "Miscellaneous",
+      "name": "Gramophone distortion",
+      "basis": "entrances / belltown_room_spare",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          1178.5,
+          1211.72
+        ]
+      ]
+    },
+    {
+      "id": "misc:display",
+      "category": "Miscellaneous",
+      "name": "Memento display",
+      "basis": "entrances / belltown_room_spare",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          1178.5,
+          1211.72
+        ]
+      ]
+    },
+    {
+      "id": "misc:pole:belltown",
+      "category": "Miscellaneous",
+      "name": "Shakra call pole",
+      "basis": "pickups / Mapper Call Pole",
+      "accuracy": "Projected object",
+      "points": [
+        [
+          1207.68,
+          1225.98
+        ]
+      ]
+    },
+    {
+      "id": "misc:pole:bonetown",
+      "category": "Miscellaneous",
+      "name": "Shakra call pole",
+      "basis": "pickups / Mapper Call Pole",
+      "accuracy": "Projected object",
+      "points": [
+        [
+          701.57,
+          1454.76
+        ]
+      ]
+    },
+    {
+      "id": "achievement:liberated",
+      "category": "Achievement",
+      "name": "Liberated",
+      "basis": "boss:bell-beast",
+      "accuracy": "Related site",
+      "points": [
+        [
+          796.5,
+          1371.8
+        ]
+      ]
+    },
+    {
+      "id": "achievement:pharloom-s-welcome",
+      "category": "Achievement",
+      "name": "Pharloom's Welcome",
+      "basis": "boss:lace",
+      "accuracy": "Related site",
+      "points": [
+        [
+          1487.9,
+          1484.3
+        ]
+      ]
+    },
+    {
+      "id": "achievement:servant",
+      "category": "Achievement",
+      "name": "Servant",
+      "basis": "boss:fourth-chorus",
+      "accuracy": "Related site",
+      "points": [
+        [
+          1926.5,
+          1526
+        ]
+      ]
+    },
+    {
+      "id": "achievement:fanatic",
+      "category": "Achievement",
+      "name": "Fanatic",
+      "basis": "boss:widow",
+      "accuracy": "Related site",
+      "points": [
+        [
+          1188.5,
+          1163.6
+        ]
+      ]
+    },
+    {
+      "id": "achievement:judge",
+      "category": "Achievement",
+      "name": "Judge",
+      "basis": "boss:last-judge",
+      "accuracy": "Room anchor",
+      "points": [
+        [
+          777.45,
+          897.8
+        ]
+      ]
+    },
+    {
+      "id": "achievement:last-dance",
+      "category": "Achievement",
+      "name": "Last Dance",
+      "basis": "boss:cogwork-dancers",
+      "accuracy": "Room anchor",
+      "points": [
+        [
+          1373.1,
+          526.7
+        ]
+      ]
+    },
+    {
+      "id": "achievement:tragedian",
+      "category": "Achievement",
+      "name": "Tragedian",
+      "basis": "boss:trobbio",
+      "accuracy": "Related site",
+      "points": [
+        [
+          1566.5,
+          693
+        ]
+      ]
+    },
+    {
+      "id": "achievement:white-knight",
+      "category": "Achievement",
+      "name": "White Knight",
+      "basis": "boss:lace-the-cradle",
+      "accuracy": "Related site",
+      "points": [
+        [
+          1374.8,
+          304.2
+        ]
+      ]
+    },
+    {
+      "id": "achievement:grey-ghost",
+      "category": "Achievement",
+      "name": "Grey Ghost",
+      "basis": "boss:phantom",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          1719.92,
+          904.77
+        ],
+        [
+          1720.68,
+          930.15
+        ],
+        [
+          1727.09,
+          785.69
+        ]
+      ]
+    },
+    {
+      "id": "achievement:heretic",
+      "category": "Achievement",
+      "name": "Heretic",
+      "basis": "boss:first-sinner",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          842.48,
+          709.73
+        ]
+      ]
+    },
+    {
+      "id": "achievement:tyrant",
+      "category": "Achievement",
+      "name": "Tyrant",
+      "basis": "boss:crust-king-khann",
+      "accuracy": "Memory access",
+      "points": [
+        [
+          287.0,
+          742.28
+        ]
+      ]
+    },
+    {
+      "id": "achievement:seed",
+      "category": "Achievement",
+      "name": "Seed",
+      "basis": "boss:nyleth",
+      "accuracy": "Memory access",
+      "points": [
+        [
+          712.53,
+          995.18
+        ]
+      ]
+    },
+    {
+      "id": "achievement:diva",
+      "category": "Achievement",
+      "name": "Diva",
+      "basis": "boss:skarrsinger-karmelita",
+      "accuracy": "Memory access",
+      "points": [
+        [
+          2157.35,
+          1297.5
+        ]
+      ]
+    },
+    {
+      "id": "achievement:lamenter",
+      "category": "Achievement",
+      "name": "Lamenter",
+      "basis": "boss:clover-dancers",
+      "accuracy": "Room anchor",
+      "points": [
+        [
+          2383.1,
+          1050.3
+        ]
+      ]
+    },
+    {
+      "id": "achievement:hero-s-call",
+      "category": "Achievement",
+      "name": "Hero's Call",
+      "basis": "boss:lost-garmond",
+      "accuracy": "Related site",
+      "points": [
+        [
+          371.1,
+          965
+        ]
+      ]
+    },
+    {
+      "id": "achievement:fatal-resolve",
+      "category": "Achievement",
+      "name": "Fatal Resolve",
+      "basis": "boss:pinstress",
+      "accuracy": "Related site",
+      "points": [
+        [
+          642.7,
+          432.9
+        ]
+      ]
+    },
+    {
+      "id": "achievement:daughter-of-the-depths",
+      "category": "Achievement",
+      "name": "Daughter of the Depths",
+      "basis": "boss:plasmidia",
+      "accuracy": "Related site",
+      "points": [
+        [
+          2989.8,
+          1986.8
+        ]
+      ]
+    },
+    {
+      "id": "achievement:bonded",
+      "category": "Achievement",
+      "name": "Bonded",
+      "basis": "arts:beastling-call",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          1198.23,
+          1238.74
+        ]
+      ]
+    },
+    {
+      "id": "achievement:glutton",
+      "category": "Achievement",
+      "name": "Glutton",
+      "basis": "task:84",
+      "accuracy": "Related site",
+      "points": [
+        [
+          1317,
+          611.8
+        ]
+      ]
+    },
+    {
+      "id": "achievement:trail-s-end",
+      "category": "Achievement",
+      "name": "Trail's End",
+      "basis": "boss:shakra",
+      "accuracy": "Related site",
+      "points": [
+        [
+          1312.8,
+          1240.9
+        ]
+      ]
+    },
+    {
+      "id": "achievement:entwined",
+      "category": "Achievement",
+      "name": "Entwined",
+      "basis": "person:eva",
+      "accuracy": "Related site",
+      "points": [
+        [
+          831.8,
+          1595.4
+        ]
+      ]
+    },
+    {
+      "id": "achievement:resident",
+      "category": "Achievement",
+      "name": "Resident",
+      "basis": "extra:1429",
+      "accuracy": "Related site",
+      "points": [
+        [
+          1191.7,
+          1237.6
+        ]
+      ]
+    },
+    {
+      "id": "achievement:remembrance",
+      "category": "Achievement",
+      "name": "Remembrance",
+      "basis": "everbloom",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          480.51,
+          1488.16
+        ]
+      ]
+    },
+    {
+      "id": "achievement:keen-hunter",
+      "category": "Achievement",
+      "name": "Keen Hunter",
+      "basis": "giver:Halfway_01:hunter_fan",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          1606.54,
+          1164.54
+        ],
+        [
+          1584.64,
+          1164.54
+        ]
+      ]
+    },
+    {
+      "id": "achievement:true-hunter",
+      "category": "Achievement",
+      "name": "True Hunter",
+      "basis": "extra:40",
+      "accuracy": "Interior entrance",
+      "points": [
+        [
+          1606.54,
+          1164.54
+        ],
+        [
+          1584.64,
+          1164.54
+        ]
+      ]
+    },
+    {
+      "id": "achievement:weaver-queen",
+      "category": "Achievement",
+      "name": "Weaver Queen",
+      "basis": "boss:grand-mother-silk",
+      "accuracy": "Related site",
+      "points": [
+        [
+          1379,
+          156.1
+        ]
+      ]
+    },
+    {
+      "id": "achievement:snared-silk",
+      "category": "Achievement",
+      "name": "Snared Silk",
+      "basis": "boss:grand-mother-silk",
+      "accuracy": "Related site",
+      "points": [
+        [
+          1379,
+          156.1
+        ]
+      ]
+    },
+    {
+      "id": "achievement:twisted-child",
+      "category": "Achievement",
+      "name": "Twisted Child",
+      "basis": "boss:grand-mother-silk",
+      "accuracy": "Related site",
+      "points": [
+        [
+          1379,
+          156.1
+        ]
+      ]
+    },
+    {
+      "id": "achievement:sister-of-the-void",
+      "category": "Achievement",
+      "name": "Sister of the Void",
+      "basis": "boss:lost-lace",
+      "accuracy": "Related site",
+      "points": [
+        [
+          1371.9,
+          1917.4
+        ]
+      ]
+    },
+    {
+      "id": "achievement:angler",
+      "category": "Achievement",
+      "name": "Angler",
+      "basis": "extra:1450",
+      "accuracy": "Related site",
+      "points": [
+        [
+          2868,
+          1455.5
+        ]
+      ]
+    }
+  ],
+  "checklistOnly": [
+    {
+      "id": "achievement:equipped",
+      "name": "Equipped",
+      "description": "Get a tool.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:arsenal",
+      "name": "Arsenal",
+      "description": "Complete the tool collection.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:bound",
+      "name": "Bound",
+      "description": "Learn a Silk Skill.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:woven",
+      "name": "Woven",
+      "description": "Learn every Silk Skill.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:protected",
+      "name": "Protected",
+      "description": "Collect four Mask Shards.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:masked",
+      "name": "Masked",
+      "description": "Complete the Mask Shard collection.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:restored",
+      "name": "Restored",
+      "description": "Collect two Spool Fragments.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:extended",
+      "name": "Extended",
+      "description": "Collect every Spool Fragment.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:claimed",
+      "name": "Claimed",
+      "description": "Get a crest.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:consumed",
+      "name": "Consumed",
+      "description": "Complete the crest collection.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:regenerated",
+      "name": "Regenerated",
+      "description": "Find every Silk Heart.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:flea-finder",
+      "name": "Flea Finder",
+      "description": "Rescue half of the lost fleas.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:fleafriend",
+      "name": "Fleafriend",
+      "description": "Save every flea and collect the last reward.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:connected",
+      "name": "Connected",
+      "description": "Unlock the entire Bellway network.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:transported",
+      "name": "Transported",
+      "description": "Activate every Ventrica station.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:cartographer",
+      "name": "Cartographer",
+      "description": "Obtain every area map.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:granted",
+      "name": "Granted",
+      "description": "Fulfil a wish.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:harmonious",
+      "name": "Harmonious",
+      "description": "Assemble the Threefold Song.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:completion",
+      "name": "Completion",
+      "description": "Finish with 100% completion.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:speed-completion",
+      "name": "Speed Completion",
+      "description": "Finish with 100% in less than 30 hours.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:speedrunner",
+      "name": "Speedrunner",
+      "description": "Finish before the five-hour mark.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:steel-soul",
+      "name": "Steel Soul",
+      "description": "Complete a Steel Soul run.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:steel-heart",
+      "name": "Steel Heart",
+      "description": "Complete a Steel Soul run at 100%.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:passing-of-the-age",
+      "name": "Passing of the Age",
+      "description": "Complete the Herald’s wish before finishing.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:voyager",
+      "name": "Voyager",
+      "description": "Obtain the Seaswimmer.",
+      "mapped": false
+    },
+    {
+      "id": "achievement:marauder",
+      "name": "Marauder",
+      "description": "Win against Captain Blueblood.",
+      "mapped": false
+    }
+  ]
+}
